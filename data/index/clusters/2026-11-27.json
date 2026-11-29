@@ -59,7 +59,8 @@
     "https://nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab": "clu_18fd768642",
     "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research": "clu_f760f9a987",
     "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers": "clu_1727af1d70",
-    "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in": "clu_69585b3048"
+    "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in": "clu_69585b3048",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604": "clu_c5414590d7"
   },
   "by_hash": {
     "9ae201091a56f58ef67ca9c0d1dfc859a99a5664bc983a9417736d1387316acf": "clu_319761e1e2",
@@ -120,7 +121,8 @@
     "b6dfa0ef6e4814a5534a3925b5fb6850591d79d24e9c30f7318ceadec3902259": "clu_18fd768642",
     "ed8db1d910d4fbb5baf11f66f2ee03878b04988ee99bac75751dfb2eebecb235": "clu_f760f9a987",
     "6bec6984625ed987c447540fc54cceeee0d4a13f2e3f01e7e99e3ca8d82df876": "clu_1727af1d70",
-    "4f56fc5b7d96a107329e11dfb18d9c121c143b0217ff3ed8e4809730f532d790": "clu_69585b3048"
+    "4f56fc5b7d96a107329e11dfb18d9c121c143b0217ff3ed8e4809730f532d790": "clu_69585b3048",
+    "aac2c0e7df6f69863dcd96ac19a89d2daa01207b2b46d278873c666cbb43e950": "clu_c5414590d7"
   },
   "by_key": {
     "office of the federal register::endangered species; file no. 29909::2026-11-27": "clu_319761e1e2",
@@ -181,7 +183,8 @@
     "nasa::artemis iii astronaut andre douglas visits vab::2026-11-27": "clu_18fd768642",
     "nasa::nasa’s ng-25 mission to launch pioneering space crops research::2026-11-27": "clu_f760f9a987",
     "nasa::apod: 2026 november 27 – the moon watchers::2026-11-27": "clu_1727af1d70",
-    "nasa::shivelyuch socked in::2026-11-27": "clu_69585b3048"
+    "nasa::shivelyuch socked in::2026-11-27": "clu_69585b3048",
+    "european commission::commission prepares for temporary flexibility for plug-in hybrid electric vehicles::2026-11-27": "clu_c5414590d7"
   },
   "clusters": {
     "clu_319761e1e2": {
@@ -713,6 +716,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_c5414590d7": {
+      "primary_event_id": "evt_20261129_aac2c0e7df",
+      "event_ids": [
+        "evt_20261129_aac2c0e7df"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
