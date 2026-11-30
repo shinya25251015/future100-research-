@@ -49,7 +49,10 @@
     "https://federalregister.gov/documents/2026/11/30/2026-24315/notice-of-intended-repatriation-rochester-museum-and-science-center-rochester-ny": "clu_78920fb1e8",
     "https://federalregister.gov/documents/2026/11/30/2026-24286/mandatory-survey-of-us-ownership-of-foreign-securities-as-of-december-31-2026": "clu_aee35c474c",
     "https://federalregister.gov/documents/2026/11/30/2026-24294/self-regulatory-organizations-nyse-texas-inc-notice-of-filing-and-immediate-effectiveness-of": "clu_4be5ebd168",
-    "https://federalregister.gov/documents/2026/11/30/2026-24288/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-and-immediate": "clu_ab5d445abd"
+    "https://federalregister.gov/documents/2026/11/30/2026-24288/self-regulatory-organizations-new-york-stock-exchange-llc-notice-of-filing-and-immediate": "clu_ab5d445abd",
+    "http://boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf": "clu_7485ffd462",
+    "http://boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm": "clu_5e2801d1a0",
+    "http://boj.or.jp/about/press/koen_2026/ko261130a.htm": "clu_f92d1e0bba"
   },
   "by_hash": {
     "6fd09c970fc79cd353ea1743cbc8c2dceec4b0b6e6e4eb869f6d7fc68daeba7f": "clu_b203c806fd",
@@ -99,7 +102,10 @@
     "df25b471a0ca685f8e5fa17042ba9a42b8938cd5b6e1c3bd2dd20a6b367b2953": "clu_78920fb1e8",
     "c768e6b38a070dbe2ba5387f66bfbe7db5ea6633c17d8d04667c39a1c14d8103": "clu_aee35c474c",
     "220069196f389f37811b95f301ed09ac95abc91382d11a8f3f3383a33a612888": "clu_4be5ebd168",
-    "c7548b45153ba35fe9b569b204bf04efd65b2edf96088dbdd2eb3ff93300d398": "clu_ab5d445abd"
+    "c7548b45153ba35fe9b569b204bf04efd65b2edf96088dbdd2eb3ff93300d398": "clu_ab5d445abd",
+    "32bb0adb3e05538ffe821e1efa917310c72ea0415937fad78b996d10b0b2bb26": "clu_7485ffd462",
+    "f678ef9b94767c8306288e7535ed089d60818215b5f3e38e69d9630264732537": "clu_5e2801d1a0",
+    "743caba145977f311e93de1d3edd260ebea3dd8e8f424e89c00d247e8ad5921c": "clu_f92d1e0bba"
   },
   "by_key": {
     "office of the federal register::notice of inventory completion: texas archeological research laboratory, university of texas at austin, austin, tx, and university of texas at san antonio center for archaeological research, san antonio, tx::2026-11-30": "clu_b203c806fd",
@@ -148,7 +154,10 @@
     "office of the federal register::notice of intended repatriation: rochester museum & science center, rochester, ny::2026-11-30": "clu_78920fb1e8",
     "office of the federal register::mandatory survey of u.s. ownership of foreign securities as of december 31, 2026::2026-11-30": "clu_aee35c474c",
     "office of the federal register::self-regulatory organizations; nyse texas, inc.; notice of filing and immediate effectiveness of proposed rule change to amend rule 7.18 trading halts::2026-11-30": "clu_4be5ebd168",
-    "office of the federal register::self-regulatory organizations; new york stock exchange llc; notice of filing and immediate effectiveness of proposed rule change to amend rule 7.11 limit up-limit down and trading pauses in individual securities due to extraordinary market volatility::2026-11-30": "clu_ab5d445abd"
+    "office of the federal register::self-regulatory organizations; new york stock exchange llc; notice of filing and immediate effectiveness of proposed rule change to amend rule 7.11 limit up-limit down and trading pauses in individual securities due to extraordinary market volatility::2026-11-30": "clu_ab5d445abd",
+    "日本銀行::決済動向(10月)::2026-11-30": "clu_7485ffd462",
+    "日本銀行::学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について::2026-11-30": "clu_5e2801d1a0",
+    "日本銀行::【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」(名古屋)::2026-11-30": "clu_f92d1e0bba"
   },
   "clusters": {
     "clu_b203c806fd": {
@@ -581,6 +590,33 @@
       ],
       "source_ids": [
         "src_us_federal_register"
+      ]
+    },
+    "clu_7485ffd462": {
+      "primary_event_id": "evt_20261130_32bb0adb3e",
+      "event_ids": [
+        "evt_20261130_32bb0adb3e"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_5e2801d1a0": {
+      "primary_event_id": "evt_20261130_f678ef9b94",
+      "event_ids": [
+        "evt_20261130_f678ef9b94"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_f92d1e0bba": {
+      "primary_event_id": "evt_20261130_743caba145",
+      "event_ids": [
+        "evt_20261130_743caba145"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }
