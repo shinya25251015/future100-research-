@@ -1,15 +1,27 @@
 {
   "by_url": {
     "https://nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25": "clu_5eac1515f4",
-    "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud": "clu_6f4175fef9"
+    "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud": "clu_6f4175fef9",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608": "clu_2e43792e86",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607": "clu_f956a7ceb4",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2637": "clu_40c25c2524",
+    "https://spectrum.ieee.org/hands-on-diy-2678501503": "clu_68e02fa549"
   },
   "by_hash": {
     "2b9bd85f5e6c100d14e08861e229ff770653ed9f30b27143e60814196ec486d0": "clu_5eac1515f4",
-    "181d4dd7be006e52571f89ec27001112b5d395537453639e8f3954d81de30add": "clu_6f4175fef9"
+    "181d4dd7be006e52571f89ec27001112b5d395537453639e8f3954d81de30add": "clu_6f4175fef9",
+    "3bcf0e04ccfe85a7e0f4de8fa3298a678d348fdb0c5317051d5ee85604f78597": "clu_2e43792e86",
+    "96411fc1947e6a7726971c711cc165d08c4a9963f56b850067968b18d18f74d8": "clu_f956a7ceb4",
+    "9e14ce9f6cb30a47f02cf028b2bdee95f532f033baa80856532ad454ac6f9c32": "clu_40c25c2524",
+    "7a49877f0b9212d924d332a4d30b70817db8f2ba126dfea84b7c5b4f73da9d7a": "clu_68e02fa549"
   },
   "by_key": {
     "nasa::nasa science, cargo launch aboard northrop grumman crs-25::2026-11-29": "clu_5eac1515f4",
-    "nasa::apod: 2026 november 29 – barnard 68: dark molecular cloud::2026-11-29": "clu_6f4175fef9"
+    "nasa::apod: 2026 november 29 – barnard 68: dark molecular cloud::2026-11-29": "clu_6f4175fef9",
+    "european commission::commission approves €500 million dutch state aid to mobilise private investment in innovative scale-ups::2026-11-29": "clu_2e43792e86",
+    "european commission::commission approves €5.5 billion finnish state aid scheme to support clean industrial investments::2026-11-29": "clu_f956a7ceb4",
+    "european commission::speech by commissioner kos - joint hearing by the senate's european affairs committee and the foreign affairs, defence and armed forces committee in paris::2026-11-29": "clu_40c25c2524",
+    "ieee::our 10 favorite diy hands on projects, 2026 edition::2026-11-29": "clu_68e02fa549"
   },
   "clusters": {
     "clu_5eac1515f4": {
@@ -28,6 +40,42 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_2e43792e86": {
+      "primary_event_id": "evt_20261201_3bcf0e04cc",
+      "event_ids": [
+        "evt_20261201_3bcf0e04cc"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_f956a7ceb4": {
+      "primary_event_id": "evt_20261201_96411fc194",
+      "event_ids": [
+        "evt_20261201_96411fc194"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_40c25c2524": {
+      "primary_event_id": "evt_20261201_9e14ce9f6c",
+      "event_ids": [
+        "evt_20261201_9e14ce9f6c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_68e02fa549": {
+      "primary_event_id": "evt_20261201_7a49877f0b",
+      "event_ids": [
+        "evt_20261201_7a49877f0b"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
       ]
     }
   }
