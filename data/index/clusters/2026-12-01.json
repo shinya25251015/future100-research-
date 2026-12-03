@@ -927,7 +927,12 @@
     "https://science.nasa.gov/science-research/biological-foundation-model-open-source": "clu_d0313be219",
     "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa": "clu_5173c428b8",
     "https://nasa.gov/image-article/hubble-spots-sea-of-stars": "clu_35d693228b",
-    "https://war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026": "clu_37abc7870e"
+    "https://war.gov/News/Contracts/Contract/Article/4662062/contracts-for-dec-1-2026": "clu_37abc7870e",
+    "https://boj.or.jp/paym/bond/bond_list/bond2611.pdf": "clu_60b7646cfc",
+    "https://boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf": "clu_5ad0203d9a",
+    "https://boj.or.jp/intl_finance/cooperate/coop261201a.pdf": "clu_31443e78d4",
+    "https://boj.or.jp/about/press/kaiken_2026/kk261201a.pdf": "clu_dc844eff4b",
+    "https://boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx": "clu_f7f94a0ac3"
   },
   "by_hash": {
     "e7e495a51cb875cb45613ba15244c717a0e4a75d3048365d230c4ea26a826a12": "clu_8c59cffd29",
@@ -11081,6 +11086,51 @@
       ],
       "source_ids": [
         "src_us_defense_contracts"
+      ]
+    },
+    "clu_60b7646cfc": {
+      "primary_event_id": "evt_20261203_ba195b0514",
+      "event_ids": [
+        "evt_20261203_ba195b0514"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_5ad0203d9a": {
+      "primary_event_id": "evt_20261203_38b85fe1d4",
+      "event_ids": [
+        "evt_20261203_38b85fe1d4"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_31443e78d4": {
+      "primary_event_id": "evt_20261203_4f2f9339c8",
+      "event_ids": [
+        "evt_20261203_4f2f9339c8"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_dc844eff4b": {
+      "primary_event_id": "evt_20261203_a05837b365",
+      "event_ids": [
+        "evt_20261203_a05837b365"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_f7f94a0ac3": {
+      "primary_event_id": "evt_20261203_0cdc5f58cf",
+      "event_ids": [
+        "evt_20261203_0cdc5f58cf"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }

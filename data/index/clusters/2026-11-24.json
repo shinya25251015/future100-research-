@@ -794,7 +794,12 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2576": "clu_68c288ac91",
     "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2580": "clu_07cf06f959",
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2573": "clu_fcb535b15c",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2574": "clu_6a293b5809"
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2574": "clu_6a293b5809",
+    "https://boj.or.jp/about/bcp/fso/fso261124a.pdf": "clu_d0c1775982",
+    "https://boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf": "clu_156781a88e",
+    "https://boj.or.jp/finsys/intlact_fs/kisei/kis261124a.htm": "clu_0ce73c08d9",
+    "https://boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2610.htm": "clu_687afcaa00",
+    "https://boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf": "clu_bbf32a4e4a"
   },
   "by_hash": {
     "fcc6e42be917d9e17ffd879ac90349972b0205f77981e490756b406598b8ea98": "clu_e5911964b3",
@@ -9463,6 +9468,51 @@
       ],
       "source_ids": [
         "src_eu_commission_press"
+      ]
+    },
+    "clu_d0c1775982": {
+      "primary_event_id": "evt_20261203_fcc6e42be9",
+      "event_ids": [
+        "evt_20261203_fcc6e42be9"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_156781a88e": {
+      "primary_event_id": "evt_20261203_95f81737bf",
+      "event_ids": [
+        "evt_20261203_95f81737bf"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_0ce73c08d9": {
+      "primary_event_id": "evt_20261203_006b15d951",
+      "event_ids": [
+        "evt_20261203_006b15d951"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_687afcaa00": {
+      "primary_event_id": "evt_20261203_0c446efc0f",
+      "event_ids": [
+        "evt_20261203_0c446efc0f"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_bbf32a4e4a": {
+      "primary_event_id": "evt_20261203_29180a90eb",
+      "event_ids": [
+        "evt_20261203_29180a90eb"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }

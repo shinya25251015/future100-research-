@@ -1,0 +1,72 @@
+{
+  "window_id": "sig_semiconductor_20261203",
+  "as_of": "2026-12-03T21:07:28Z",
+  "window": {
+    "start": "2026-11-27",
+    "end": "2026-12-03",
+    "baseline_start": "2026-10-30",
+    "baseline_end": "2026-11-26"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 17,
+      "baseline_count": 29.0,
+      "event_ids": [
+        "evt_20261201_50a65be7a1",
+        "evt_20261201_fea5b9c55c",
+        "evt_20261201_fb83fa2b24",
+        "evt_20261202_ae01b525f9",
+        "evt_20261202_1c065ec3dd",
+        "evt_20261202_a31aca6552",
+        "evt_20261202_79291c3afc",
+        "evt_20261202_f836d96369",
+        "evt_20261202_a9ea402a26",
+        "evt_20261203_2043eddf16",
+        "evt_20261203_5e2d0d2815",
+        "evt_20261203_a0a795352e",
+        "evt_20261203_962402d5fe",
+        "evt_20261203_3490c9640c",
+        "evt_20261203_a7777b7d81",
+        "evt_20261203_811aa8ba0d",
+        "evt_20261203_c6f49af199"
+      ],
+      "delta_ratio": -0.414
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}

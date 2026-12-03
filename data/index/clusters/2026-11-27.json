@@ -60,7 +60,8 @@
     "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research": "clu_f760f9a987",
     "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers": "clu_1727af1d70",
     "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in": "clu_69585b3048",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604": "clu_c5414590d7"
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604": "clu_c5414590d7",
+    "https://boj.or.jp/about/press/kaiken_2026/kk261127a.pdf": "clu_d51690f751"
   },
   "by_hash": {
     "9ae201091a56f58ef67ca9c0d1dfc859a99a5664bc983a9417736d1387316acf": "clu_319761e1e2",
@@ -725,6 +726,15 @@
       ],
       "source_ids": [
         "src_eu_commission_press"
+      ]
+    },
+    "clu_d51690f751": {
+      "primary_event_id": "evt_20261203_b8a573416e",
+      "event_ids": [
+        "evt_20261203_b8a573416e"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }

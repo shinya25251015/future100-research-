@@ -71,7 +71,10 @@
     "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster": "clu_9f87ec442c",
     "https://war.gov/News/Contracts/Contract/Article/4661220/contracts-for-nov-30-2026": "clu_e7ed103320",
     "https://nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way": "clu_5cbd4d2035",
-    "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold": "clu_122acf1d97"
+    "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold": "clu_122acf1d97",
+    "https://boj.or.jp/statistics/set/kess/release/2026/kess2610.pdf": "clu_1113c7727c",
+    "https://boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261130a.pdf": "clu_05545db176",
+    "https://boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm": "clu_a6d3fdeb70"
   },
   "by_hash": {
     "6fd09c970fc79cd353ea1743cbc8c2dceec4b0b6e6e4eb869f6d7fc68daeba7f": "clu_b203c806fd",
@@ -845,6 +848,33 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_1113c7727c": {
+      "primary_event_id": "evt_20261203_32bb0adb3e",
+      "event_ids": [
+        "evt_20261203_32bb0adb3e"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_05545db176": {
+      "primary_event_id": "evt_20261203_407603ec29",
+      "event_ids": [
+        "evt_20261203_407603ec29"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_a6d3fdeb70": {
+      "primary_event_id": "evt_20261203_f678ef9b94",
+      "event_ids": [
+        "evt_20261203_f678ef9b94"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }
