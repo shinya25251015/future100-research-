@@ -595,7 +595,8 @@
     "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": "clu_11eee23235",
     "https://nasa.gov/image-article/approach-above-africa": "clu_baa16a7050",
     "https://nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth": "clu_c817bd4e1b",
-    "https://war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026": "clu_c1ec2c660c"
+    "https://war.gov/News/Contracts/Contract/Article/4662936/contracts-for-dec-2-2026": "clu_c1ec2c660c",
+    "http://boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx": "clu_444935d336"
   },
   "by_hash": {
     "d70cdd1b18c090a530abb9f1044892f7c2a86a8f91faf55c3162b6a13af5e62f": "clu_de923f907f",
@@ -7138,6 +7139,15 @@
       ],
       "source_ids": [
         "src_us_defense_contracts"
+      ]
+    },
+    "clu_444935d336": {
+      "primary_event_id": "evt_20261204_aa06765ae6",
+      "event_ids": [
+        "evt_20261204_aa06765ae6"
+      ],
+      "source_ids": [
+        "src_jp_boj"
       ]
     }
   }

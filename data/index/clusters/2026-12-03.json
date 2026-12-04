@@ -450,7 +450,12 @@
     "https://nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project": "clu_b7c058c307",
     "https://nasa.gov/image-article/astronaut-installs-irosa": "clu_1b46e8d145",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-01&series=debt_held_public_amt": "clu_533c63665a",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-01&series=tot_pub_debt_out_amt": "clu_56d416d850"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-01&series=tot_pub_debt_out_amt": "clu_56d416d850",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2692": "clu_41a5c6f799",
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": "clu_d9a580b094",
+    "https://blogs.nvidia.com/blog/grid-data-centers": "clu_09c28d1f4a",
+    "https://war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026": "clu_d6b51a9aba",
+    "https://nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years": "clu_70e998c62a"
   },
   "by_hash": {
     "abf4f5a42ac75d135813d53cac2666424258c4292c10f9d538637fabc1f57010": "clu_73d47d1ce2",
@@ -903,7 +908,12 @@
     "95911954232ac57e3204dd5da80769297ebdcfa1e6f74f15ae5b636c0f1a6155": "clu_b7c058c307",
     "cd731afa8683db7715735c323f482e1a3ba201924b1889d0ce2776d70fa549e5": "clu_1b46e8d145",
     "11eb91af0088e38bbc3aede2b432e9ff785748aba7cd61200408c8cb6a68e113": "clu_533c63665a",
-    "4bf60fcc7cf26c712b9c37d758efe820cecfa33f98ec99977ddd3e51cf54e505": "clu_56d416d850"
+    "4bf60fcc7cf26c712b9c37d758efe820cecfa33f98ec99977ddd3e51cf54e505": "clu_56d416d850",
+    "bce446c3d1680bf0e0be7135ca72ee56767f3ead14e78819c9e00bdbde7cc00c": "clu_41a5c6f799",
+    "f7aebc87e4a7e3a0b5db9638b4ccd8eb55bc5074fe1f1c37df8b0ec374db9bf5": "clu_d9a580b094",
+    "b9b3743265f1b0dc910844ff1ed6ab147805773210a8b755b0d1216cea46a8d8": "clu_09c28d1f4a",
+    "0d0a5b6bdc56192b4d76632ed9d4d5808f83dd428e5dd7d8774489bbb1011d54": "clu_d6b51a9aba",
+    "c098d89d60a9c146e94586e8837113da0662f1c1a786bbaeff4147e7a997c1ee": "clu_70e998c62a"
   },
   "by_key": {
     "office of the federal register::pacific island fisheries; western pacific stock assessment review; public meeting::2026-12-03": "clu_73d47d1ce2",
@@ -1353,7 +1363,12 @@
     "nasa::first portion of nasa hybrid jet engine project yields successes::2026-12-03": "clu_b7c058c307",
     "nasa::astronaut installs irosa::2026-12-03": "clu_1b46e8d145",
     "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-01: 33,085,391,759,486.578 usd::2026-12-03": "clu_533c63665a",
-    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-01: 40,849,591,170,710.367 usd::2026-12-03": "clu_56d416d850"
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-01: 40,849,591,170,710.367 usd::2026-12-03": "clu_56d416d850",
+    "european commission::keynote speech by commissioner dombrovskis at the 2026 annual conference of the european fiscal board::2026-12-03": "clu_41a5c6f799",
+    "nvidia corporation::nvidia’s gilad shainer: the network connects racks of servers into ‘one computer’::2026-12-03": "clu_d9a580b094",
+    "nvidia corporation::light switch to dimmer: nvidia’s vladimir troy and warren barkley on data centers that work with the grid::2026-12-03": "clu_09c28d1f4a",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 3, 2026::2026-12-03": "clu_d6b51a9aba",
+    "nasa::nasa head of human spaceflight lori glaze to retire after 19 years::2026-12-03": "clu_70e998c62a"
   },
   "clusters": {
     "clu_73d47d1ce2": {
@@ -5413,6 +5428,51 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_41a5c6f799": {
+      "primary_event_id": "evt_20261204_bce446c3d1",
+      "event_ids": [
+        "evt_20261204_bce446c3d1"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_d9a580b094": {
+      "primary_event_id": "evt_20261204_f7aebc87e4",
+      "event_ids": [
+        "evt_20261204_f7aebc87e4"
+      ],
+      "source_ids": [
+        "src_nvidia_newsroom"
+      ]
+    },
+    "clu_09c28d1f4a": {
+      "primary_event_id": "evt_20261204_b9b3743265",
+      "event_ids": [
+        "evt_20261204_b9b3743265"
+      ],
+      "source_ids": [
+        "src_nvidia_newsroom"
+      ]
+    },
+    "clu_d6b51a9aba": {
+      "primary_event_id": "evt_20261204_0d0a5b6bdc",
+      "event_ids": [
+        "evt_20261204_0d0a5b6bdc"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_70e998c62a": {
+      "primary_event_id": "evt_20261204_c098d89d60",
+      "event_ids": [
+        "evt_20261204_c098d89d60"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
