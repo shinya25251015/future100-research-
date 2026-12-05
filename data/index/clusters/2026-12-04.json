@@ -464,7 +464,19 @@
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-03&tenor=2%E5%B9%B4": "clu_e3a13410f7",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-03&tenor=10%E5%B9%B4": "clu_8d0772357f",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-02&series=tot_pub_debt_out_amt": "clu_58d7f3fe08",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-02&series=debt_held_public_amt": "clu_c3a791949b"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-02&series=debt_held_public_amt": "clu_c3a791949b",
+    "https://federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": "clu_0d82d42a7d",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2702": "clu_513f66785e",
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701": "clu_e635bbfdb8",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707": "clu_94efec4372",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708": "clu_9bc1c9d39d",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706": "clu_dcb622dbbf",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699": "clu_9603d8847b",
+    "https://spectrum.ieee.org/anthropic-ipo-security": "clu_cee81a7668",
+    "https://war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026": "clu_b7dda6d540",
+    "https://nasa.gov/image-article/artemis-iii-crew-inspects-orion": "clu_eab282e2e0",
+    "https://nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": "clu_92ade7eec7",
+    "https://nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans": "clu_5f9509edc4"
   },
   "by_hash": {
     "3c51096e703b07bbb9fc1f501c3dec9b30128a7dccb5bfc41f033837682cea68": "clu_dc0b72090d",
@@ -931,7 +943,19 @@
     "f22bb418ac55addc5edc3cad962cbf524b95260b86530f5c7e5283cbc595ac7f": "clu_e3a13410f7",
     "a8c180d0770446d18c0e0961358c53fe8c701ca9ec84d82986443e2eafd36ae9": "clu_8d0772357f",
     "8fd39736c53ae4c4f63d071d3f5dae16fff2e506507d7e03ac284ccb3bb2d68e": "clu_58d7f3fe08",
-    "e2e8c55b2d117a9a85d1a5714feaeef49659b64af6dd65af94ba32a5d6029e4a": "clu_c3a791949b"
+    "e2e8c55b2d117a9a85d1a5714feaeef49659b64af6dd65af94ba32a5d6029e4a": "clu_c3a791949b",
+    "59bacf018a50fbaad0a030cc705e570d66e016b3dcb3f7f1694f5877a0bce0b2": "clu_0d82d42a7d",
+    "a181c523d4f217673b557088d1092f32872e9eaceb64da1693d5618a904ba0f8": "clu_513f66785e",
+    "4e7dea928e79620618f6d63cf41e08b6469f61d99087c143a61a3e08b023b482": "clu_e635bbfdb8",
+    "c18f6f537f453549fb04aed4e9c7907bf3e6d43bb38f2e7dc9abe500a2b9cb7c": "clu_94efec4372",
+    "c9f254c87c4a0bbb174be4eb4ebd14ecb51cb9d1d07d1f2d49787a6b417436d7": "clu_9bc1c9d39d",
+    "5ab314367e8dbdcca6210c9881b4362db6f146810569bc7cbce250aae300d278": "clu_dcb622dbbf",
+    "d1f640e507542e098250b014862f8cfb8ef8db83ec49cfe20e971d7d58b7eb41": "clu_9603d8847b",
+    "e73512402302d8fceb353f914791f21aca7d9994eaf062d76b09548f2a8d090b": "clu_cee81a7668",
+    "28fdfc12f0997ea201905745d07d3c0b2ab59920af19eefc0c8d1a05f064d2d1": "clu_b7dda6d540",
+    "e4d3c8e65b92c854f9efdc56d886f22cabe8ac61de0c9cc7a7b0e1e6cbe0ef7a": "clu_eab282e2e0",
+    "6100ec681c7aa5546b28c3035bb9a76ceac2e5ceba58e3a47b64ea1321332c25": "clu_92ade7eec7",
+    "34886ad04072ce89963fec6e27113d9886b574dbfbcb0753225b3c152ad3971d": "clu_5f9509edc4"
   },
   "by_key": {
     "office of the federal register::black hills power, inc.; notice of institution of section 206 proceeding and refund effective date::2026-12-04": "clu_dc0b72090d",
@@ -1398,7 +1422,19 @@
     "u.s. department of the treasury::米国債利回り 2年 2026-12-03: 4.86 %::2026-12-04": "clu_e3a13410f7",
     "u.s. department of the treasury::米国債利回り 10年 2026-12-03: 5.08 %::2026-12-04": "clu_8d0772357f",
     "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-02: 40,850,688,793,544.688 usd::2026-12-04": "clu_58d7f3fe08",
-    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-02: 33,085,512,384,663.941 usd::2026-12-04": "clu_c3a791949b"
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-02: 33,085,512,384,663.941 usd::2026-12-04": "clu_c3a791949b",
+    "board of governors of the federal reserve system::federal reserve board announces approval of application by first bancorp::2026-12-04": "clu_0d82d42a7d",
+    "european commission::commissioner hansen's remarks at the 9th european food security crisis preparedness and response mechanism (efscm) focus meeting on the feed market situation::2026-12-04": "clu_513f66785e",
+    "european commission::daily news 04 / 12 / 2026::2026-12-04": "clu_e635bbfdb8",
+    "european commission::statement by the eu, e5, nato and ukraine on today's ukraine peace and security consultation::2026-12-04": "clu_94efec4372",
+    "european commission::remarks by commissioner kubilius at the press conference after the competitiveness council (space)::2026-12-04": "clu_9bc1c9d39d",
+    "european commission::statement by commissioner andrius kubilius in the compet council (space) in the policy debate “from innovation to market: enabling growth and scale up in europe's space ecosystem”::2026-12-04": "clu_dcb622dbbf",
+    "european commission::commission disburses nearly €1.8 billion to ukraine for drones, ammunition and air and anti-missile defence systems::2026-12-04": "clu_9603d8847b",
+    "ieee::anthropic’s claude still falls for old jailbreak exploits::2026-12-04": "clu_cee81a7668",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 4, 2026::2026-12-04": "clu_b7dda6d540",
+    "nasa::artemis iii crew inspects orion::2026-12-04": "clu_eab282e2e0",
+    "nasa::nasa volunteers tracked artemis ii, could help future missions::2026-12-04": "clu_92ade7eec7",
+    "nasa::nasa, italy to provide update on moon base plans::2026-12-04": "clu_5f9509edc4"
   },
   "clusters": {
     "clu_dc0b72090d": {
@@ -5584,6 +5620,114 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_0d82d42a7d": {
+      "primary_event_id": "evt_20261205_59bacf018a",
+      "event_ids": [
+        "evt_20261205_59bacf018a"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
+      ]
+    },
+    "clu_513f66785e": {
+      "primary_event_id": "evt_20261205_a181c523d4",
+      "event_ids": [
+        "evt_20261205_a181c523d4"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_e635bbfdb8": {
+      "primary_event_id": "evt_20261205_4e7dea928e",
+      "event_ids": [
+        "evt_20261205_4e7dea928e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_94efec4372": {
+      "primary_event_id": "evt_20261205_c18f6f537f",
+      "event_ids": [
+        "evt_20261205_c18f6f537f"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_9bc1c9d39d": {
+      "primary_event_id": "evt_20261205_c9f254c87c",
+      "event_ids": [
+        "evt_20261205_c9f254c87c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_dcb622dbbf": {
+      "primary_event_id": "evt_20261205_5ab314367e",
+      "event_ids": [
+        "evt_20261205_5ab314367e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_9603d8847b": {
+      "primary_event_id": "evt_20261205_d1f640e507",
+      "event_ids": [
+        "evt_20261205_d1f640e507"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_cee81a7668": {
+      "primary_event_id": "evt_20261205_e735124023",
+      "event_ids": [
+        "evt_20261205_e735124023"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_b7dda6d540": {
+      "primary_event_id": "evt_20261205_28fdfc12f0",
+      "event_ids": [
+        "evt_20261205_28fdfc12f0"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_eab282e2e0": {
+      "primary_event_id": "evt_20261205_e4d3c8e65b",
+      "event_ids": [
+        "evt_20261205_e4d3c8e65b"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_92ade7eec7": {
+      "primary_event_id": "evt_20261205_6100ec681c",
+      "event_ids": [
+        "evt_20261205_6100ec681c"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_5f9509edc4": {
+      "primary_event_id": "evt_20261205_34886ad040",
+      "event_ids": [
+        "evt_20261205_34886ad040"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }

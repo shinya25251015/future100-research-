@@ -455,7 +455,11 @@
     "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": "clu_d9a580b094",
     "https://blogs.nvidia.com/blog/grid-data-centers": "clu_09c28d1f4a",
     "https://war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026": "clu_d6b51a9aba",
-    "https://nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years": "clu_70e998c62a"
+    "https://nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years": "clu_70e998c62a",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2686": "clu_f5fd85d464",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2687": "clu_d6fcb2ea16",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2668": "clu_93fabb6fc7",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2669": "clu_e31de03779"
   },
   "by_hash": {
     "abf4f5a42ac75d135813d53cac2666424258c4292c10f9d538637fabc1f57010": "clu_73d47d1ce2",
@@ -913,7 +917,11 @@
     "f7aebc87e4a7e3a0b5db9638b4ccd8eb55bc5074fe1f1c37df8b0ec374db9bf5": "clu_d9a580b094",
     "b9b3743265f1b0dc910844ff1ed6ab147805773210a8b755b0d1216cea46a8d8": "clu_09c28d1f4a",
     "0d0a5b6bdc56192b4d76632ed9d4d5808f83dd428e5dd7d8774489bbb1011d54": "clu_d6b51a9aba",
-    "c098d89d60a9c146e94586e8837113da0662f1c1a786bbaeff4147e7a997c1ee": "clu_70e998c62a"
+    "c098d89d60a9c146e94586e8837113da0662f1c1a786bbaeff4147e7a997c1ee": "clu_70e998c62a",
+    "aa5aca74087804349a4d41ed549f870f5e9b0d4c21e796e41efeaf1c71f2597e": "clu_f5fd85d464",
+    "2739b7174f300b3dfab5c01eb48cf72f10c3b9e1e8a45543b6c1d2b370b12e98": "clu_d6fcb2ea16",
+    "3f75f12589e7c8c9c056907fa0d1b597efd75574c78579b7ea6d61dbae51c694": "clu_93fabb6fc7",
+    "554482f7ff23330a8a3118304642d3734845b4b55acf2cefee0c232fdeb0b446": "clu_e31de03779"
   },
   "by_key": {
     "office of the federal register::pacific island fisheries; western pacific stock assessment review; public meeting::2026-12-03": "clu_73d47d1ce2",
@@ -1368,7 +1376,11 @@
     "nvidia corporation::nvidia’s gilad shainer: the network connects racks of servers into ‘one computer’::2026-12-03": "clu_d9a580b094",
     "nvidia corporation::light switch to dimmer: nvidia’s vladimir troy and warren barkley on data centers that work with the grid::2026-12-03": "clu_09c28d1f4a",
     "u.s. department of war (旧 department of defense)::contracts for dec. 3, 2026::2026-12-03": "clu_d6b51a9aba",
-    "nasa::nasa head of human spaceflight lori glaze to retire after 19 years::2026-12-03": "clu_70e998c62a"
+    "nasa::nasa head of human spaceflight lori glaze to retire after 19 years::2026-12-03": "clu_70e998c62a",
+    "european commission::almost €338 million released to albania, montenegro and north macedonia under eu growth plan for western balkans::2026-12-03": "clu_f5fd85d464",
+    "european commission::eu and mercosur hold meetings to boost sustainability and trade cooperation::2026-12-03": "clu_d6fcb2ea16",
+    "european commission::commission makes €5.2 billion of eu emissions trading revenues available for clean transition investments::2026-12-03": "clu_93fabb6fc7",
+    "european commission::commission welcomes progress towards a global framework for reducing shipping emissions::2026-12-03": "clu_e31de03779"
   },
   "clusters": {
     "clu_73d47d1ce2": {
@@ -5473,6 +5485,42 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_f5fd85d464": {
+      "primary_event_id": "evt_20261205_aa5aca7408",
+      "event_ids": [
+        "evt_20261205_aa5aca7408"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_d6fcb2ea16": {
+      "primary_event_id": "evt_20261205_2739b7174f",
+      "event_ids": [
+        "evt_20261205_2739b7174f"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_93fabb6fc7": {
+      "primary_event_id": "evt_20261205_3f75f12589",
+      "event_ids": [
+        "evt_20261205_3f75f12589"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_e31de03779": {
+      "primary_event_id": "evt_20261205_554482f7ff",
+      "event_ids": [
+        "evt_20261205_554482f7ff"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
