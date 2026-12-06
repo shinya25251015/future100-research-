@@ -4,21 +4,27 @@
     "https://whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c": "clu_02f89dc41e",
     "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could": "clu_a4dd9356c0",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-03&series=debt_held_public_amt": "clu_b71b31dd43",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-03&series=tot_pub_debt_out_amt": "clu_5efd6618e1"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-03&series=tot_pub_debt_out_amt": "clu_5efd6618e1",
+    "https://spectrum.ieee.org/robot-sounds": "clu_3f92883e55",
+    "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2": "clu_93f1ba347e"
   },
   "by_hash": {
     "881961e9a006134f9d81823d013d4ad57404a8593047f11ae55c1af009d88b54": "clu_8c902782b7",
     "51157b92b22d9ed04a7562b2b77bacd9814e4a47832074c60b28b75fdfae79c4": "clu_02f89dc41e",
     "053c6f1249407668272cfd8ed498c6f692df3201990b7b41ac6a5aec7338aae7": "clu_a4dd9356c0",
     "fa32bcf1f48c05df31d9eab0529f589a7fcd13c6b166a2e5d1690049d897a97d": "clu_b71b31dd43",
-    "e6d6a20fe63b54420b8287b35d591a187ef1da9cbd0daf348197ef3a84d9d67b": "clu_5efd6618e1"
+    "e6d6a20fe63b54420b8287b35d591a187ef1da9cbd0daf348197ef3a84d9d67b": "clu_5efd6618e1",
+    "13447a6e51ebefb09fd1cdcf2845acef11b6901042dd72d74f7e4653fc0cc670": "clu_3f92883e55",
+    "3688c680ecb4a7d2ae58aaea364c76261e882f2ca98ddca73d932860f9124174": "clu_93f1ba347e"
   },
   "by_key": {
     "the white house::national pearl harbor remembrance day, 2026::2026-12-05": "clu_8c902782b7",
     "the white house::renaming geographic features in the state of california to preserve the legacy of american icon john wayne::2026-12-05": "clu_02f89dc41e",
     "nasa::sols 5091-5096: the little camera that could::2026-12-05": "clu_a4dd9356c0",
     "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-03: 33,066,277,323,014.211 usd::2026-12-05": "clu_b71b31dd43",
-    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-03: 40,809,295,870,885.477 usd::2026-12-05": "clu_5efd6618e1"
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-03: 40,809,295,870,885.477 usd::2026-12-05": "clu_5efd6618e1",
+    "ieee::the ups and downs of robot sounds::2026-12-05": "clu_3f92883e55",
+    "nasa::apod: 2026 december 5 – messenger’s first day::2026-12-05": "clu_93f1ba347e"
   },
   "clusters": {
     "clu_8c902782b7": {
@@ -64,6 +70,24 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_3f92883e55": {
+      "primary_event_id": "evt_20261206_13447a6e51",
+      "event_ids": [
+        "evt_20261206_13447a6e51"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_93f1ba347e": {
+      "primary_event_id": "evt_20261206_3688c680ec",
+      "event_ids": [
+        "evt_20261206_3688c680ec"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
