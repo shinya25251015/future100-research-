@@ -1,0 +1,77 @@
+{
+  "window_id": "sig_space_20261207",
+  "as_of": "2026-12-07T02:46:43Z",
+  "window": {
+    "start": "2026-12-01",
+    "end": "2026-12-07",
+    "baseline_start": "2026-11-03",
+    "baseline_end": "2026-11-30"
+  },
+  "topic": {
+    "label": "宇宙",
+    "keywords": [
+      "spacecraft",
+      "satellite",
+      "launch vehicle",
+      "space agency",
+      "space station",
+      "orbital launch",
+      "宇宙開発",
+      "人工衛星",
+      "打ち上げ"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_space"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 9,
+      "baseline_count": 10.25,
+      "event_ids": [
+        "evt_20261201_32c3b2cb7b",
+        "evt_20261201_d5b720503a",
+        "evt_20261201_689de70994",
+        "evt_20261201_138aa07863",
+        "evt_20261201_24f39dca5d",
+        "evt_20261201_afbf97c523",
+        "evt_20261201_29504a06f0",
+        "evt_20261203_dc016c195e",
+        "evt_20261203_6c7ec97dd8"
+      ],
+      "delta_ratio": -0.122
+    },
+    {
+      "signal_type": "patent",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261202_fcc9cca5f5"
+      ]
+    },
+    {
+      "signal_type": "procurement",
+      "count": 0,
+      "baseline_count": 0.25,
+      "event_ids": [],
+      "delta_ratio": -1.0
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}

@@ -1,0 +1,58 @@
+{
+  "by_url": {
+    "http://boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf": "clu_a1d9f53007",
+    "http://boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx": "clu_9a5099b8be",
+    "http://boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf": "clu_086c52691a",
+    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind": "clu_018712163b"
+  },
+  "by_hash": {
+    "125301e91afad8850d9150b1622c1530b00904bbf7217fceac362d42971744a8": "clu_a1d9f53007",
+    "c271e76fc158a24baffffc62b6b26c55acfc8c67b2202292686d57bc5373d255": "clu_9a5099b8be",
+    "c174a2f101e1d91255415acef7cde813910e8bb267f9060681897dee3568e315": "clu_086c52691a",
+    "f2a32743c052140f0a5605c993fc90c713b22b08485a8258ccda09cc3bbf5216": "clu_018712163b"
+  },
+  "by_key": {
+    "日本銀行::マネタリーベースと日本銀行の取引(11月)::2026-12-06": "clu_a1d9f53007",
+    "日本銀行::オペレーション(11月)::2026-12-06": "clu_9a5099b8be",
+    "日本銀行::日本銀行の対政府取引(11月)::2026-12-06": "clu_086c52691a",
+    "nasa::apod: 2026 december 6: parker: sounds of the solar wind::2026-12-06": "clu_018712163b"
+  },
+  "clusters": {
+    "clu_a1d9f53007": {
+      "primary_event_id": "evt_20261207_125301e91a",
+      "event_ids": [
+        "evt_20261207_125301e91a"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_9a5099b8be": {
+      "primary_event_id": "evt_20261207_c271e76fc1",
+      "event_ids": [
+        "evt_20261207_c271e76fc1"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_086c52691a": {
+      "primary_event_id": "evt_20261207_c174a2f101",
+      "event_ids": [
+        "evt_20261207_c174a2f101"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_018712163b": {
+      "primary_event_id": "evt_20261207_f2a32743c0",
+      "event_ids": [
+        "evt_20261207_f2a32743c0"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    }
+  }
+}
