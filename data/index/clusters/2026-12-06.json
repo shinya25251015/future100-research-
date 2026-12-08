@@ -3,19 +3,31 @@
     "http://boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf": "clu_a1d9f53007",
     "http://boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx": "clu_9a5099b8be",
     "http://boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf": "clu_086c52691a",
-    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind": "clu_018712163b"
+    "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind": "clu_018712163b",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673": "clu_828c5a3b79",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646": "clu_01f1ea338e",
+    "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709": "clu_45aef21b7f",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688": "clu_57a95d4704"
   },
   "by_hash": {
     "125301e91afad8850d9150b1622c1530b00904bbf7217fceac362d42971744a8": "clu_a1d9f53007",
     "c271e76fc158a24baffffc62b6b26c55acfc8c67b2202292686d57bc5373d255": "clu_9a5099b8be",
     "c174a2f101e1d91255415acef7cde813910e8bb267f9060681897dee3568e315": "clu_086c52691a",
-    "f2a32743c052140f0a5605c993fc90c713b22b08485a8258ccda09cc3bbf5216": "clu_018712163b"
+    "f2a32743c052140f0a5605c993fc90c713b22b08485a8258ccda09cc3bbf5216": "clu_018712163b",
+    "cfa452ec3d338addb0f94a952b350995cbd6d7aa62d3a9ac867a0a6921b10a51": "clu_828c5a3b79",
+    "5fd22b27d514aef01e4925d68383687cc60e718f22ce09c06145b9fb36aec974": "clu_01f1ea338e",
+    "b0cfacb42c454d71857d3eb76813110f38fc927dfa333616901e172a80a927f3": "clu_45aef21b7f",
+    "6b5a0e8bccb60fc162957d5c7a4d3b1164f3625a1c1ddfa2529ec9260e86a4f2": "clu_57a95d4704"
   },
   "by_key": {
     "日本銀行::マネタリーベースと日本銀行の取引(11月)::2026-12-06": "clu_a1d9f53007",
     "日本銀行::オペレーション(11月)::2026-12-06": "clu_9a5099b8be",
     "日本銀行::日本銀行の対政府取引(11月)::2026-12-06": "clu_086c52691a",
-    "nasa::apod: 2026 december 6: parker: sounds of the solar wind::2026-12-06": "clu_018712163b"
+    "nasa::apod: 2026 december 6: parker: sounds of the solar wind::2026-12-06": "clu_018712163b",
+    "european commission::commission adopts new eu merger guidelines::2026-12-06": "clu_828c5a3b79",
+    "european commission::commission clears €490 million greek state aid for hellenic post's universal postal service obligation::2026-12-06": "clu_01f1ea338e",
+    "european commission::eiropas komisāra valda dombrovska runa latvijas atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā::2026-12-06": "clu_45aef21b7f",
+    "european commission::eu makes progress towards 2030 zero-pollution targets, including continued decline of air pollution::2026-12-06": "clu_57a95d4704"
   },
   "clusters": {
     "clu_a1d9f53007": {
@@ -52,6 +64,42 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_828c5a3b79": {
+      "primary_event_id": "evt_20261208_cfa452ec3d",
+      "event_ids": [
+        "evt_20261208_cfa452ec3d"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_01f1ea338e": {
+      "primary_event_id": "evt_20261208_5fd22b27d5",
+      "event_ids": [
+        "evt_20261208_5fd22b27d5"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_45aef21b7f": {
+      "primary_event_id": "evt_20261208_b0cfacb42c",
+      "event_ids": [
+        "evt_20261208_b0cfacb42c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_57a95d4704": {
+      "primary_event_id": "evt_20261208_6b5a0e8bcc",
+      "event_ids": [
+        "evt_20261208_6b5a0e8bcc"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
