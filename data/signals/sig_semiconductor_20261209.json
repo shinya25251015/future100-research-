@@ -1,0 +1,78 @@
+{
+  "window_id": "sig_semiconductor_20261209",
+  "as_of": "2026-12-09T06:01:37Z",
+  "window": {
+    "start": "2026-12-03",
+    "end": "2026-12-09",
+    "baseline_start": "2026-11-05",
+    "baseline_end": "2026-12-02"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 23,
+      "baseline_count": 23.5,
+      "event_ids": [
+        "evt_20261203_2043eddf16",
+        "evt_20261203_5e2d0d2815",
+        "evt_20261203_a0a795352e",
+        "evt_20261203_962402d5fe",
+        "evt_20261203_3490c9640c",
+        "evt_20261203_a7777b7d81",
+        "evt_20261203_811aa8ba0d",
+        "evt_20261203_c6f49af199",
+        "evt_20261204_5a73404455",
+        "evt_20261204_5480ea83ce",
+        "evt_20261204_08897da0c7",
+        "evt_20261204_241a8b6231",
+        "evt_20261204_8923a83ef4",
+        "evt_20261204_1721573158",
+        "evt_20261204_ec397c0df2",
+        "evt_20261204_547ec07cc4",
+        "evt_20261209_54e3463e6b",
+        "evt_20261209_fc27122498",
+        "evt_20261209_dc2ab68195",
+        "evt_20261209_57a89e1650",
+        "evt_20261209_4aa155e6e4",
+        "evt_20261209_2cdf36ad8a",
+        "evt_20261209_b20611a45f"
+      ],
+      "delta_ratio": -0.021
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}

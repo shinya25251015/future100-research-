@@ -476,7 +476,8 @@
     "https://war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026": "clu_b7dda6d540",
     "https://nasa.gov/image-article/artemis-iii-crew-inspects-orion": "clu_eab282e2e0",
     "https://nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions": "clu_92ade7eec7",
-    "https://nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans": "clu_5f9509edc4"
+    "https://nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans": "clu_5f9509edc4",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2765": "clu_e04e02fd26"
   },
   "by_hash": {
     "3c51096e703b07bbb9fc1f501c3dec9b30128a7dccb5bfc41f033837682cea68": "clu_dc0b72090d",
@@ -955,7 +956,8 @@
     "28fdfc12f0997ea201905745d07d3c0b2ab59920af19eefc0c8d1a05f064d2d1": "clu_b7dda6d540",
     "e4d3c8e65b92c854f9efdc56d886f22cabe8ac61de0c9cc7a7b0e1e6cbe0ef7a": "clu_eab282e2e0",
     "6100ec681c7aa5546b28c3035bb9a76ceac2e5ceba58e3a47b64ea1321332c25": "clu_92ade7eec7",
-    "34886ad04072ce89963fec6e27113d9886b574dbfbcb0753225b3c152ad3971d": "clu_5f9509edc4"
+    "34886ad04072ce89963fec6e27113d9886b574dbfbcb0753225b3c152ad3971d": "clu_5f9509edc4",
+    "b28a74131ad625cf7ee9465c3fd2aae581456747c2cb03fd9687a1edb26edfb5": "clu_e04e02fd26"
   },
   "by_key": {
     "office of the federal register::black hills power, inc.; notice of institution of section 206 proceeding and refund effective date::2026-12-04": "clu_dc0b72090d",
@@ -1434,7 +1436,8 @@
     "u.s. department of war (旧 department of defense)::contracts for dec. 4, 2026::2026-12-04": "clu_b7dda6d540",
     "nasa::artemis iii crew inspects orion::2026-12-04": "clu_eab282e2e0",
     "nasa::nasa volunteers tracked artemis ii, could help future missions::2026-12-04": "clu_92ade7eec7",
-    "nasa::nasa, italy to provide update on moon base plans::2026-12-04": "clu_5f9509edc4"
+    "nasa::nasa, italy to provide update on moon base plans::2026-12-04": "clu_5f9509edc4",
+    "european commission::video message by president von der leyen congratulating the 2027 charlemagne prize winner::2026-12-04": "clu_e04e02fd26"
   },
   "clusters": {
     "clu_dc0b72090d": {
@@ -5728,6 +5731,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_e04e02fd26": {
+      "primary_event_id": "evt_20261209_b28a74131a",
+      "event_ids": [
+        "evt_20261209_b28a74131a"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

@@ -7,7 +7,8 @@
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673": "clu_828c5a3b79",
     "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646": "clu_01f1ea338e",
     "https://ec.europa.eu/commission/presscorner/detail/lv/speech_26_2709": "clu_45aef21b7f",
-    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688": "clu_57a95d4704"
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2688": "clu_57a95d4704",
+    "https://ec.europa.eu/commission/presscorner/detail/fr/statement_26_2722": "clu_7155be76ee"
   },
   "by_hash": {
     "125301e91afad8850d9150b1622c1530b00904bbf7217fceac362d42971744a8": "clu_a1d9f53007",
@@ -17,7 +18,8 @@
     "cfa452ec3d338addb0f94a952b350995cbd6d7aa62d3a9ac867a0a6921b10a51": "clu_828c5a3b79",
     "5fd22b27d514aef01e4925d68383687cc60e718f22ce09c06145b9fb36aec974": "clu_01f1ea338e",
     "b0cfacb42c454d71857d3eb76813110f38fc927dfa333616901e172a80a927f3": "clu_45aef21b7f",
-    "6b5a0e8bccb60fc162957d5c7a4d3b1164f3625a1c1ddfa2529ec9260e86a4f2": "clu_57a95d4704"
+    "6b5a0e8bccb60fc162957d5c7a4d3b1164f3625a1c1ddfa2529ec9260e86a4f2": "clu_57a95d4704",
+    "b8e804a655c71defc22f7531397788214c11632a5e8eef135f912cca08757406": "clu_7155be76ee"
   },
   "by_key": {
     "日本銀行::マネタリーベースと日本銀行の取引(11月)::2026-12-06": "clu_a1d9f53007",
@@ -27,7 +29,8 @@
     "european commission::commission adopts new eu merger guidelines::2026-12-06": "clu_828c5a3b79",
     "european commission::commission clears €490 million greek state aid for hellenic post's universal postal service obligation::2026-12-06": "clu_01f1ea338e",
     "european commission::eiropas komisāra valda dombrovska runa latvijas atveseļošanas fonda pēdējā maksājuma saņemšanas pasākumā::2026-12-06": "clu_45aef21b7f",
-    "european commission::eu makes progress towards 2030 zero-pollution targets, including continued decline of air pollution::2026-12-06": "clu_57a95d4704"
+    "european commission::eu makes progress towards 2030 zero-pollution targets, including continued decline of air pollution::2026-12-06": "clu_57a95d4704",
+    "european commission::message vidéo de la présidente von der leyen lors de la conférence annuelle de l'institut jacques delors::2026-12-06": "clu_7155be76ee"
   },
   "clusters": {
     "clu_a1d9f53007": {
@@ -97,6 +100,15 @@
       "primary_event_id": "evt_20261208_6b5a0e8bcc",
       "event_ids": [
         "evt_20261208_6b5a0e8bcc"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_7155be76ee": {
+      "primary_event_id": "evt_20261209_b8e804a655",
+      "event_ids": [
+        "evt_20261209_b8e804a655"
       ],
       "source_ids": [
         "src_eu_commission_press"

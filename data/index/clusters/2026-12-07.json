@@ -70,7 +70,11 @@
     "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud": "clu_9bca5745a4",
     "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux": "clu_e971cf025d",
     "https://nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed": "clu_7a5d015ae6",
-    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex": "clu_38112283d4"
+    "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex": "clu_38112283d4",
+    "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2713": "clu_205491859e",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704": "clu_c236c607b4",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712": "clu_ef007a5650",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2715": "clu_291f121734"
   },
   "by_hash": {
     "c2af2b966fb2f0f13b77dddeaddbfd5f86228a26a246a26e16328127dbdc5f08": "clu_8b68006e03",
@@ -140,7 +144,11 @@
     "5f1a4826498b41c39c9bf6708ac0d2599881f7360e2ec1095ce9e7f60e7200c0": "clu_9bca5745a4",
     "dbcc4aa6dba8a4bfb29ca6e65d75f85958443291ecd477a29ce555493bc1ee48": "clu_e971cf025d",
     "7cbc5f283a286c37fa49c11e743e00297250d622fe9b01bc487e1c6e3dc5e757": "clu_7a5d015ae6",
-    "c334417447f3000973ae2b8e9106bc6b582270a86eee7cfd8e7829d732cc9196": "clu_38112283d4"
+    "c334417447f3000973ae2b8e9106bc6b582270a86eee7cfd8e7829d732cc9196": "clu_38112283d4",
+    "c4ab60bc9360732236222b4e0b06f6bc707ad5dd42367693d572903a801cf362": "clu_205491859e",
+    "eec45d1467dd87c34fbb13edaeaef1c0ff67cc85462da0629d68289bba6a8fff": "clu_c236c607b4",
+    "9553cdb71c4bd7d334cc82b64b6f8c85e2bebc59dc36d3e49c5010779f8db90a": "clu_ef007a5650",
+    "efeb0f73590b10e917765f41ed1c91fdb0fc325224d9aac66c8dba4fe10cd360": "clu_291f121734"
   },
   "by_key": {
     "office of the federal register::agency information collection activities: proposed collection; comment request::2026-12-07": "clu_8b68006e03",
@@ -209,7 +217,11 @@
     "nasa::nasa’s roman captures oddball stars blinking in large magellanic cloud::2026-12-07": "clu_9bca5745a4",
     "nasa::in single new image, nasa’s roman captures galaxy in flux::2026-12-07": "clu_e971cf025d",
     "nasa::nasa’s roman space telescope first images revealed::2026-12-07": "clu_7a5d015ae6",
-    "nasa::nasa’s roman sees stellar melting pot in carina nebula complex::2026-12-07": "clu_38112283d4"
+    "nasa::nasa’s roman sees stellar melting pot in carina nebula complex::2026-12-07": "clu_38112283d4",
+    "european commission::factsheet - critical raw materials acts strategic projects in third countries and octs 2026::2026-12-07": "clu_205491859e",
+    "european commission::commission designates amazon's and microsoft's cloud services under the digital markets act::2026-12-07": "clu_c236c607b4",
+    "european commission::commission advances supply diversification through 19 new strategic projects for strategic raw materials in third countries and overseas countries and territories::2026-12-07": "clu_ef007a5650",
+    "european commission::joint statement by high representative kallas and commissioners šuica and lahbib on the second anniversary of the fall of the assad regime::2026-12-07": "clu_291f121734"
   },
   "clusters": {
     "clu_8b68006e03": {
@@ -822,6 +834,42 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_205491859e": {
+      "primary_event_id": "evt_20261209_c4ab60bc93",
+      "event_ids": [
+        "evt_20261209_c4ab60bc93"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_c236c607b4": {
+      "primary_event_id": "evt_20261209_eec45d1467",
+      "event_ids": [
+        "evt_20261209_eec45d1467"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_ef007a5650": {
+      "primary_event_id": "evt_20261209_9553cdb71c",
+      "event_ids": [
+        "evt_20261209_9553cdb71c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_291f121734": {
+      "primary_event_id": "evt_20261209_efeb0f7359",
+      "event_ids": [
+        "evt_20261209_efeb0f7359"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
