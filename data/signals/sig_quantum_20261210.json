@@ -1,0 +1,72 @@
+{
+  "window_id": "sig_quantum_20261210",
+  "as_of": "2026-12-10T09:54:02Z",
+  "window": {
+    "start": "2026-12-04",
+    "end": "2026-12-10",
+    "baseline_start": "2026-11-06",
+    "baseline_end": "2026-12-03"
+  },
+  "topic": {
+    "label": "量子",
+    "keywords": [
+      "quantum computing",
+      "quantum computer",
+      "qubit",
+      "quantum processor",
+      "量子コンピュータ",
+      "量子計算"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_quantum"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 12,
+      "baseline_count": 9.5,
+      "event_ids": [
+        "evt_20261204_3de2ae9a72",
+        "evt_20261204_e41d65fd84",
+        "evt_20261204_3367acb3d5",
+        "evt_20261204_9ddd9c3790",
+        "evt_20261208_2ae1752bbe",
+        "evt_20261208_4de85c76b1",
+        "evt_20261209_4aa155e6e4",
+        "evt_20261209_3e1b22e37b",
+        "evt_20261210_098c0f55a8",
+        "evt_20261210_22b914ef98",
+        "evt_20261210_75f6968a46",
+        "evt_20261210_dbba489f4d"
+      ],
+      "delta_ratio": 0.263
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      },
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 2,
+    "distinct_regions": 1,
+    "score": 34.2,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}

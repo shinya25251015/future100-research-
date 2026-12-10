@@ -489,7 +489,43 @@
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-08&tenor=20%E5%B9%B4": "clu_ed63334249",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-08&tenor=2%E5%B9%B4": "clu_976a9d6291",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-07&series=tot_pub_debt_out_amt": "clu_576fc64e1a",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-07&series=debt_held_public_amt": "clu_19b727130e"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-07&series=debt_held_public_amt": "clu_19b727130e",
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm": "clu_116817fdc7",
+    "http://boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf": "clu_6dcc07d603",
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "clu_31f5de5118",
+    "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2782": "clu_9742b40ef4",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2481": "clu_ecb43383c6",
+    "https://ec.europa.eu/commission/presscorner/detail/ov/speech_26_2784": "clu_1bbda5dc27",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2791": "clu_747ba2b84b",
+    "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2739": "clu_55e9c0d068",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2770": "clu_fc4e591c80",
+    "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2776": "clu_6c11092181",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2781": "clu_e21bb2b91a",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2738": "clu_8ad1d94e84",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2780": "clu_b0275f30d7",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2787": "clu_b1041ac46f",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2792": "clu_d5787d92ad",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2794": "clu_023448e255",
+    "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2777": "clu_fc3c392536",
+    "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2772": "clu_dc4e9f7eb3",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2778": "clu_7a5713abfd",
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789": "clu_d0eabbf67c",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2793": "clu_02b6a19078",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2768": "clu_bf77d56abf",
+    "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2786": "clu_7b191e2971",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2775": "clu_8b42d7741e",
+    "https://spectrum.ieee.org/aurora-energy-flexible-data-center": "clu_ef14a80de0",
+    "https://spectrum.ieee.org/future-proof-careers-ai": "clu_394216085b",
+    "https://whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice": "clu_1c7d349b08",
+    "https://nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test": "clu_1fbaab5c1a",
+    "https://nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract": "clu_6e53d2b49d",
+    "https://war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026": "clu_477fb4bac7",
+    "https://nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson": "clu_aad034f39a",
+    "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair": "clu_6f981440da",
+    "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life": "clu_65a7607fef",
+    "https://nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies": "clu_2e9b41006f",
+    "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead": "clu_51d8bc773f",
+    "https://nasa.gov/image-article/a-colorful-view-from-the-international-space-station": "clu_30bf1a6df7"
   },
   "by_hash": {
     "caf04f09c76f9cc7d990c187b375cdea85f880fb4ca4454003ae407cd90b201f": "clu_78fb5443d0",
@@ -981,7 +1017,43 @@
     "1ccceaa0d12323b817a90b84a94f47e6b4b0e80acbd3c877e952326540bca722": "clu_ed63334249",
     "1fafbe4091120253398fc14f9f923f53e947308369185363bae0d01e27297cc1": "clu_976a9d6291",
     "33f5c4a1b46b4e05882e1f4cc8587c99be88967b4fdc0331edcfcabebd998eab": "clu_576fc64e1a",
-    "bf5a0363ee254b53e8fba172eafec916849e96588020e18bab8dc3274a0078d2": "clu_19b727130e"
+    "bf5a0363ee254b53e8fba172eafec916849e96588020e18bab8dc3274a0078d2": "clu_19b727130e",
+    "f7211f079b9902abb44ff5debe4937cf8f931ba8862bd7c242dee0c0617ceff4": "clu_116817fdc7",
+    "ba0385f4e8230a47edd587a95019486696a0a40c10027517246fbada4d7a3280": "clu_6dcc07d603",
+    "d5be08ef768be0e83bd16e2bb4ee4857cc16f2cae0b361eaecf6290539b4d417": "clu_31f5de5118",
+    "745268012e373529b1909af1f258f8c1f747e6d13a5bf222c464c9d9ce41e638": "clu_9742b40ef4",
+    "539c5d9c6c08cc659ee004425d0a346db16387b9fb394f0b41bcda0dfecbb407": "clu_ecb43383c6",
+    "65abb4d0f015a2351d17a90b843d8e9b1bb0fdb54fce3ceb7fe90e472d9ccfa1": "clu_1bbda5dc27",
+    "2da54884c09f4552ef0be39d4c3a415a60179fb2a9032d82e9be591d52a8b2ed": "clu_747ba2b84b",
+    "4ea9ca18e237d09b26a235e61b98a7f1809cdad0e2dd350bc98c1a1fc924b0e0": "clu_55e9c0d068",
+    "819611fc93bc1225bacb3277392f6e0409c84878c38d3d8f41e30615b724fd98": "clu_fc4e591c80",
+    "fb68cbce82ff4a066eec29757ecadc75856ba3bcef0642156b0e0ddac79d4d79": "clu_6c11092181",
+    "22745ff43f61608b91a024f43c1db8cb907ac19bdea02db211236b2ba781fcf5": "clu_e21bb2b91a",
+    "5b29ca1bd53d0e3039d3abf655da42dfcbe58ef6e1ebee701bc9b31bc1542dfa": "clu_8ad1d94e84",
+    "79266e286a2dc452dab12ff002290773a0253ecf053c54948369bddf75ff42b7": "clu_b0275f30d7",
+    "39374db658c34bc971cbd3086fcd41bdafc73bf626111a1ea7e7de6f25383362": "clu_b1041ac46f",
+    "c8b8394a5c4c6ab0813fe83680675a5986e68348e95074489e445b3aff2cfe4c": "clu_d5787d92ad",
+    "721e916c5428e2b1976bc8c80c4cd1b8d1e4b609efeaf573dbc8ba7bdd137f75": "clu_023448e255",
+    "da39e93306ee5f8819fbb4a6fe794c695f10933d090e5d58178aff446f92f350": "clu_fc3c392536",
+    "62fee63c62b55cec80f7f59445a3654c860c5d18aec3b782868a08856e9a956d": "clu_dc4e9f7eb3",
+    "cc3ed1dd85bc3a7bd95bf5383ceab6bdb745a5a560c574d0905f9dcfdc70233b": "clu_7a5713abfd",
+    "13b59019bccf01f0e5c4d41592cb4cb968444d8477592148f5e9eaf271c487db": "clu_d0eabbf67c",
+    "1296af57516f6f1345176d5e80bdc68df986edc9efb59f897149bc3c1a5b277e": "clu_02b6a19078",
+    "0573edf71fdf724888afef4408ba31a6861a9493a72e7b8a63fe6a161534bf9c": "clu_bf77d56abf",
+    "5a6602be9616d167eb8622942247a6dfc319015e3fc5825eafd27a7c16ec82de": "clu_7b191e2971",
+    "17ca19783a62174bea56a5614ba9fb63e7ee058e66833d6eb903a0b9bd9ad44b": "clu_8b42d7741e",
+    "2e7acfa9d0706bacbccda4b009a9156ce418202ad5a2699807474c5c42eeb021": "clu_ef14a80de0",
+    "f1b21cc1d2f272131cdb187faa3bbe966d116fb329dd67200a6136f6300e078f": "clu_394216085b",
+    "f2b02b7e0188fb1c8e241a38eda1e72758351c2129650e024551ee37a0ce5715": "clu_1c7d349b08",
+    "c346379e828cf368d29c71810c489725d89cba4b59f9edcc653b7575e42c0e93": "clu_1fbaab5c1a",
+    "871815541bd41efcb616dc2a953b205090d7175899d38f8eadcf0d02ea4d2d6a": "clu_6e53d2b49d",
+    "d34f89eddcba40b14190d648ece74633804d30d56c11f39757c3688690c5c888": "clu_477fb4bac7",
+    "46a14d95808d0a799db87b68d9aecf57aa37f202d76b7d729665679894879a52": "clu_aad034f39a",
+    "bf9c4e4031464810fb7d135f3215932211e5b35f7ac24228b5330a3c00220591": "clu_6f981440da",
+    "ef1cf9ce32627d88dca831da4533e591b9053630ab7f7d8e9fa45cfd8932623a": "clu_65a7607fef",
+    "45e118a82078877c9c4d0916ede68c904caa62ff3e09f4cb34b962d1ef871799": "clu_2e9b41006f",
+    "892552cefba6a7dd5033aedc02b278c1a0ad1038f3c91dd11053201151d90f48": "clu_51d8bc773f",
+    "71490482e0dc980e84256908951bc47c1703e9b1580ade09475f9fdaa2d0f285": "clu_30bf1a6df7"
   },
   "by_key": {
     "arxiv::leap: label-efficient evidence-augmented prompting for annotation-scarce large-label-space in-context learning::2026-12-09": "clu_78fb5443d0",
@@ -1473,7 +1545,43 @@
     "u.s. department of the treasury::米国債利回り 20年 2026-12-08: 5.42 %::2026-12-09": "clu_ed63334249",
     "u.s. department of the treasury::米国債利回り 2年 2026-12-08: 4.83 %::2026-12-09": "clu_976a9d6291",
     "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-07: 40,826,839,250,853.758 usd::2026-12-09": "clu_576fc64e1a",
-    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-07: 33,054,156,790,911.219 usd::2026-12-09": "clu_19b727130e"
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-07: 33,054,156,790,911.219 usd::2026-12-09": "clu_19b727130e",
+    "board of governors of the federal reserve system::federal reserve board and federal open market committee release economic projections from the december 8-9 fomc meeting::2026-12-09": "clu_116817fdc7",
+    "日本銀行::企業物価指数(11月)::2026-12-09": "clu_6dcc07d603",
+    "board of governors of the federal reserve system::federal reserve issues fomc statement::2026-12-09": "clu_31f5de5118",
+    "european commission::factsheet on diversifyeu::2026-12-09": "clu_9742b40ef4",
+    "european commission::commission welcomes political agreement laying foundation for a digital euro while safeguarding the use of cash::2026-12-09": "clu_ecb43383c6",
+    "european commission::remarks by executive vice-president séjourné and commissioner šefčovič on the diversifyeu package::2026-12-09": "clu_1bbda5dc27",
+    "european commission::speech by commissioner lahbib at the humanitarian leadership group on supply chain::2026-12-09": "clu_747ba2b84b",
+    "european commission::questions and answers on the european product act::2026-12-09": "clu_55e9c0d068",
+    "european commission::commission proposes higher standards on animal welfare with a ban on cages for poultry and on mass killing of day-old chicks::2026-12-09": "clu_fc4e591c80",
+    "european commission::questions and answers on the communication following up on the european citizens' initiative ‘fur free europe'::2026-12-09": "clu_6c11092181",
+    "european commission::commissioner roswall's speech at the event ‘100 parties initiative - celebrating new parties to the un 1992 water convention'::2026-12-09": "clu_e21bb2b91a",
+    "european commission::commission proposes new european product act to strengthen product safety, simplify rules, and support refurbishment::2026-12-09": "clu_8ad1d94e84",
+    "european commission::commissioner roswall's statement in the panel on id-f ‘investments for water' at the un water conference 2026::2026-12-09": "clu_b0275f30d7",
+    "european commission::speech by commissioner kubilius at asd brussels conference 2026::2026-12-09": "clu_b1041ac46f",
+    "european commission::remarks by commissioner várhelyi on the poultry welfare proposal and the commission's response to the european citizens' initiative 'fur free europe'::2026-12-09": "clu_d5787d92ad",
+    "european commission::commissioner roswall's speech at the event to mark the second progress report of the team europe initiative on transboundary water management in africa (tei-twm)::2026-12-09": "clu_023448e255",
+    "european commission::factsheet: animal welfare::2026-12-09": "clu_fc3c392536",
+    "european commission::questions and answers on the modernisation of animal welfare rules for poultry::2026-12-09": "clu_dc4e9f7eb3",
+    "european commission::commissioner roswall's speech at the event ‘beyond conventional supply: alternative water sources as a climate resilience strategy'::2026-12-09": "clu_7a5713abfd",
+    "european commission::daily news 09 / 12 / 2026::2026-12-09": "clu_d0eabbf67c",
+    "european commission::commissioner roswall's speech at the event, ‘meet the leader engagement with young water envoys'::2026-12-09": "clu_02b6a19078",
+    "european commission::commission appoints laure huberty as head of representation in luxembourg::2026-12-09": "clu_bf77d56abf",
+    "european commission::factsheet - european product act::2026-12-09": "clu_7b191e2971",
+    "european commission::commission calls on member states to support voluntary phase out of fur farming across the eu in response to european citizens' initiative::2026-12-09": "clu_8b42d7741e",
+    "ieee::new data center demos an energy-saving mode::2026-12-09": "clu_ef14a80de0",
+    "ieee::how to future-proof careers in the age of ai::2026-12-09": "clu_394216085b",
+    "the white house::providing an order of succession within the department of justice::2026-12-09": "clu_1c7d349b08",
+    "nasa::nasa invites media to artemis iii short stack tanking test::2026-12-09": "clu_1fbaab5c1a",
+    "nasa::nasa awards moon base transportation engineering support contract::2026-12-09": "clu_6e53d2b49d",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 9, 2026::2026-12-09": "clu_477fb4bac7",
+    "nasa::texas a&m university opens space institute near nasa johnson::2026-12-09": "clu_aad034f39a",
+    "nasa::nasa’s chandra confirms record-breaking black hole pair::2026-12-09": "clu_6f981440da",
+    "nasa::nasa science activation program supports young scientists from kindergarten through life::2026-12-09": "clu_65a7607fef",
+    "nasa::nasa missions benefit us economy with jobs, new technologies::2026-12-09": "clu_2e9b41006f",
+    "nasa::nasa upgrades weather models for weeks, months ahead::2026-12-09": "clu_51d8bc773f",
+    "nasa::a colorful view from the international space station::2026-12-09": "clu_30bf1a6df7"
   },
   "clusters": {
     "clu_78fb5443d0": {
@@ -5884,6 +5992,330 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_116817fdc7": {
+      "primary_event_id": "evt_20261210_f7211f079b",
+      "event_ids": [
+        "evt_20261210_f7211f079b"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
+      ]
+    },
+    "clu_6dcc07d603": {
+      "primary_event_id": "evt_20261210_ba0385f4e8",
+      "event_ids": [
+        "evt_20261210_ba0385f4e8"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_31f5de5118": {
+      "primary_event_id": "evt_20261210_d5be08ef76",
+      "event_ids": [
+        "evt_20261210_d5be08ef76"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
+      ]
+    },
+    "clu_9742b40ef4": {
+      "primary_event_id": "evt_20261210_745268012e",
+      "event_ids": [
+        "evt_20261210_745268012e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_ecb43383c6": {
+      "primary_event_id": "evt_20261210_539c5d9c6c",
+      "event_ids": [
+        "evt_20261210_539c5d9c6c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_1bbda5dc27": {
+      "primary_event_id": "evt_20261210_65abb4d0f0",
+      "event_ids": [
+        "evt_20261210_65abb4d0f0"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_747ba2b84b": {
+      "primary_event_id": "evt_20261210_2da54884c0",
+      "event_ids": [
+        "evt_20261210_2da54884c0"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_55e9c0d068": {
+      "primary_event_id": "evt_20261210_4ea9ca18e2",
+      "event_ids": [
+        "evt_20261210_4ea9ca18e2"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_fc4e591c80": {
+      "primary_event_id": "evt_20261210_819611fc93",
+      "event_ids": [
+        "evt_20261210_819611fc93"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_6c11092181": {
+      "primary_event_id": "evt_20261210_fb68cbce82",
+      "event_ids": [
+        "evt_20261210_fb68cbce82"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_e21bb2b91a": {
+      "primary_event_id": "evt_20261210_22745ff43f",
+      "event_ids": [
+        "evt_20261210_22745ff43f"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_8ad1d94e84": {
+      "primary_event_id": "evt_20261210_5b29ca1bd5",
+      "event_ids": [
+        "evt_20261210_5b29ca1bd5"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_b0275f30d7": {
+      "primary_event_id": "evt_20261210_79266e286a",
+      "event_ids": [
+        "evt_20261210_79266e286a"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_b1041ac46f": {
+      "primary_event_id": "evt_20261210_39374db658",
+      "event_ids": [
+        "evt_20261210_39374db658"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_d5787d92ad": {
+      "primary_event_id": "evt_20261210_c8b8394a5c",
+      "event_ids": [
+        "evt_20261210_c8b8394a5c"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_023448e255": {
+      "primary_event_id": "evt_20261210_721e916c54",
+      "event_ids": [
+        "evt_20261210_721e916c54"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_fc3c392536": {
+      "primary_event_id": "evt_20261210_da39e93306",
+      "event_ids": [
+        "evt_20261210_da39e93306"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_dc4e9f7eb3": {
+      "primary_event_id": "evt_20261210_62fee63c62",
+      "event_ids": [
+        "evt_20261210_62fee63c62"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_7a5713abfd": {
+      "primary_event_id": "evt_20261210_cc3ed1dd85",
+      "event_ids": [
+        "evt_20261210_cc3ed1dd85"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_d0eabbf67c": {
+      "primary_event_id": "evt_20261210_13b59019bc",
+      "event_ids": [
+        "evt_20261210_13b59019bc"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_02b6a19078": {
+      "primary_event_id": "evt_20261210_1296af5751",
+      "event_ids": [
+        "evt_20261210_1296af5751"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_bf77d56abf": {
+      "primary_event_id": "evt_20261210_0573edf71f",
+      "event_ids": [
+        "evt_20261210_0573edf71f"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_7b191e2971": {
+      "primary_event_id": "evt_20261210_5a6602be96",
+      "event_ids": [
+        "evt_20261210_5a6602be96"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_8b42d7741e": {
+      "primary_event_id": "evt_20261210_17ca19783a",
+      "event_ids": [
+        "evt_20261210_17ca19783a"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_ef14a80de0": {
+      "primary_event_id": "evt_20261210_2e7acfa9d0",
+      "event_ids": [
+        "evt_20261210_2e7acfa9d0"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_394216085b": {
+      "primary_event_id": "evt_20261210_f1b21cc1d2",
+      "event_ids": [
+        "evt_20261210_f1b21cc1d2"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_1c7d349b08": {
+      "primary_event_id": "evt_20261210_f2b02b7e01",
+      "event_ids": [
+        "evt_20261210_f2b02b7e01"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_1fbaab5c1a": {
+      "primary_event_id": "evt_20261210_c346379e82",
+      "event_ids": [
+        "evt_20261210_c346379e82"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_6e53d2b49d": {
+      "primary_event_id": "evt_20261210_871815541b",
+      "event_ids": [
+        "evt_20261210_871815541b"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_477fb4bac7": {
+      "primary_event_id": "evt_20261210_d34f89eddc",
+      "event_ids": [
+        "evt_20261210_d34f89eddc"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_aad034f39a": {
+      "primary_event_id": "evt_20261210_46a14d9580",
+      "event_ids": [
+        "evt_20261210_46a14d9580"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_6f981440da": {
+      "primary_event_id": "evt_20261210_bf9c4e4031",
+      "event_ids": [
+        "evt_20261210_bf9c4e4031"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_65a7607fef": {
+      "primary_event_id": "evt_20261210_ef1cf9ce32",
+      "event_ids": [
+        "evt_20261210_ef1cf9ce32"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_2e9b41006f": {
+      "primary_event_id": "evt_20261210_45e118a820",
+      "event_ids": [
+        "evt_20261210_45e118a820"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_51d8bc773f": {
+      "primary_event_id": "evt_20261210_892552cefb",
+      "event_ids": [
+        "evt_20261210_892552cefb"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_30bf1a6df7": {
+      "primary_event_id": "evt_20261210_71490482e0",
+      "event_ids": [
+        "evt_20261210_71490482e0"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }

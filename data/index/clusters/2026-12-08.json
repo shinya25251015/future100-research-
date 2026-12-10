@@ -361,7 +361,10 @@
     "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge": "clu_f862ad909c",
     "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia": "clu_ef5af4bc11",
     "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler": "clu_4c7a931190",
-    "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon": "clu_fa4339d9c6"
+    "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon": "clu_fa4339d9c6",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2746": "clu_f39ff85eee",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2720": "clu_22e03b9cad",
+    "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2721": "clu_ed10ecf891"
   },
   "by_hash": {
     "fdeab6ac0a0588d3b21f0d799b222be07f2cc2162fb4baadf440c17bb0141b8d": "clu_e14660a2c0",
@@ -725,7 +728,10 @@
     "2534d8f3f164c354bf2a6e732860a00dc10666f15a83a670a228223308c78a44": "clu_f862ad909c",
     "27bc1b238064ce5f272808ee6e8b9a55959116b5012c5554376a2e7e1c863503": "clu_ef5af4bc11",
     "36e74d80465fd5a074838cca34eac16458dec6787e62b953fdaf70ed77666643": "clu_4c7a931190",
-    "a2edbda657180cb8da918ce5c1e79b3d51751d4c000c36310329e5790bca9757": "clu_fa4339d9c6"
+    "a2edbda657180cb8da918ce5c1e79b3d51751d4c000c36310329e5790bca9757": "clu_fa4339d9c6",
+    "2bf61143574e26965cb77793189f51f378af8da57645495bc3dddab326f3c955": "clu_f39ff85eee",
+    "7e49936f9859702378a7b1c26d61624b63c60a81ca0b89ce0de7a1eb7151824a": "clu_22e03b9cad",
+    "a52cb29fb3d1920dc8a8289e23b4a4acc3fbb150f0e901551e6bfd43ea51d78b": "clu_ed10ecf891"
   },
   "by_key": {
     "arxiv::beyond source records: benchmarking memory control in llm agents::2026-12-08": "clu_e14660a2c0",
@@ -1089,7 +1095,10 @@
     "nasa::nasa’s imap reveals new structures at solar system’s edge::2026-12-08": "clu_f862ad909c",
     "nasa::perseverance captures close-up of ‘mafotini’ impact breccia::2026-12-08": "clu_ef5af4bc11",
     "nasa::december 2026 satellite puzzler::2026-12-08": "clu_4c7a931190",
-    "nasa::nasa’s perseverance views layered slopes of ‘singing canyon’::2026-12-08": "clu_fa4339d9c6"
+    "nasa::nasa’s perseverance views layered slopes of ‘singing canyon’::2026-12-08": "clu_fa4339d9c6",
+    "european commission::commission services agree framework for cooperation with mexico's national antitrust commission::2026-12-08": "clu_f39ff85eee",
+    "european commission::commission proposes comprehensive package to make eu supply chains more resilient and strengthen its trade toolbox::2026-12-08": "clu_22e03b9cad",
+    "european commission::questions and answers on the diversify eu package::2026-12-08": "clu_ed10ecf891"
   },
   "clusters": {
     "clu_e14660a2c0": {
@@ -4348,6 +4357,33 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_f39ff85eee": {
+      "primary_event_id": "evt_20261210_2bf6114357",
+      "event_ids": [
+        "evt_20261210_2bf6114357"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_22e03b9cad": {
+      "primary_event_id": "evt_20261210_7e49936f98",
+      "event_ids": [
+        "evt_20261210_7e49936f98"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_ed10ecf891": {
+      "primary_event_id": "evt_20261210_a52cb29fb3",
+      "event_ids": [
+        "evt_20261210_a52cb29fb3"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
