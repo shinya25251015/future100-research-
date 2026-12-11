@@ -525,7 +525,8 @@
     "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life": "clu_65a7607fef",
     "https://nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies": "clu_2e9b41006f",
     "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead": "clu_51d8bc773f",
-    "https://nasa.gov/image-article/a-colorful-view-from-the-international-space-station": "clu_30bf1a6df7"
+    "https://nasa.gov/image-article/a-colorful-view-from-the-international-space-station": "clu_30bf1a6df7",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726": "clu_dd2839fb66"
   },
   "by_hash": {
     "caf04f09c76f9cc7d990c187b375cdea85f880fb4ca4454003ae407cd90b201f": "clu_78fb5443d0",
@@ -1053,7 +1054,8 @@
     "ef1cf9ce32627d88dca831da4533e591b9053630ab7f7d8e9fa45cfd8932623a": "clu_65a7607fef",
     "45e118a82078877c9c4d0916ede68c904caa62ff3e09f4cb34b962d1ef871799": "clu_2e9b41006f",
     "892552cefba6a7dd5033aedc02b278c1a0ad1038f3c91dd11053201151d90f48": "clu_51d8bc773f",
-    "71490482e0dc980e84256908951bc47c1703e9b1580ade09475f9fdaa2d0f285": "clu_30bf1a6df7"
+    "71490482e0dc980e84256908951bc47c1703e9b1580ade09475f9fdaa2d0f285": "clu_30bf1a6df7",
+    "3f805bd0f1a962dc12ce744fccb180d0249dbf8c720e9386c98ebed23ea7fb21": "clu_dd2839fb66"
   },
   "by_key": {
     "arxiv::leap: label-efficient evidence-augmented prompting for annotation-scarce large-label-space in-context learning::2026-12-09": "clu_78fb5443d0",
@@ -1581,7 +1583,8 @@
     "nasa::nasa science activation program supports young scientists from kindergarten through life::2026-12-09": "clu_65a7607fef",
     "nasa::nasa missions benefit us economy with jobs, new technologies::2026-12-09": "clu_2e9b41006f",
     "nasa::nasa upgrades weather models for weeks, months ahead::2026-12-09": "clu_51d8bc773f",
-    "nasa::a colorful view from the international space station::2026-12-09": "clu_30bf1a6df7"
+    "nasa::a colorful view from the international space station::2026-12-09": "clu_30bf1a6df7",
+    "european commission::landmark agreement on military mobility boosts eu defence readiness *::2026-12-09": "clu_dd2839fb66"
   },
   "clusters": {
     "clu_78fb5443d0": {
@@ -6316,6 +6319,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_dd2839fb66": {
+      "primary_event_id": "evt_20261211_3f805bd0f1",
+      "event_ids": [
+        "evt_20261211_3f805bd0f1"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

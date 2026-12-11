@@ -453,7 +453,20 @@
     "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities?period=2026-11-30&security=Treasury+Notes": "clu_ae2becb980",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-08&series=debt_held_public_amt": "clu_27674f604f",
     "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities?period=2026-11-30&security=Treasury+Bonds": "clu_979b61986f",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-08&series=tot_pub_debt_out_amt": "clu_5e7d5043c3"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-08&series=tot_pub_debt_out_amt": "clu_5e7d5043c3",
+    "https://federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": "clu_4312a689ce",
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800": "clu_3f4f203113",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2798": "clu_9c61b7e359",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2804": "clu_43ce929d0e",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2795": "clu_5da97e70e7",
+    "https://whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism": "clu_bfea40ad9e",
+    "https://whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime": "clu_8bc9820f9c",
+    "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran": "clu_37a0bbb79a",
+    "https://war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026": "clu_2a9ae9a2cd",
+    "https://nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy": "clu_a23545e178",
+    "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers": "clu_34fee4b5e2",
+    "https://nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies": "clu_c45511cdbb",
+    "https://nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure": "clu_f91a39b1fe"
   },
   "by_hash": {
     "4275dc3066b5eea8a3b58c4cd2dc6bb47e8c45f02c878b69464f464d6b646732": "clu_950f2f2b12",
@@ -909,7 +922,20 @@
     "104e4e0ccf2d4450e59f7c13862ceb0172555d47a66eb8f024de0a8a9798d44a": "clu_ae2becb980",
     "c163f33036bb5aaf6a2e1884568d3b1697a2273697aa51f293b4560f4cb59504": "clu_27674f604f",
     "54bd4c7ed91896212761245541821d21dabcc0f846cb85196bb25dfa065ade14": "clu_979b61986f",
-    "b1f4015153dd061a8829cfff8bc99c53c88e9a3b35471792a8de5ddf24f23819": "clu_5e7d5043c3"
+    "b1f4015153dd061a8829cfff8bc99c53c88e9a3b35471792a8de5ddf24f23819": "clu_5e7d5043c3",
+    "261f498737df9950759dd359564d545475e0d563e01e246485ce9a10a632d178": "clu_4312a689ce",
+    "3ab669f11ebd68d64c88abed7ed5e54256f8f907b82ce48494f18a0fb0f76983": "clu_3f4f203113",
+    "633a5f7b6b30dbee50887e68893c31a597161bf19baaa3c19bb5d4a15c81dc95": "clu_9c61b7e359",
+    "c24c1db8dc334d0057f5ee5a20f79c018ca34c3315ad9799f92d15551fb8b2b5": "clu_43ce929d0e",
+    "8e722588de3cc8efbbee2e3598f728c87e3aff9396d4648fb18bdf5e84919e45": "clu_5da97e70e7",
+    "16dbf40a79b60409ea88a3d25c95fe88203dd9577b14e686b0a66b0601d84344": "clu_bfea40ad9e",
+    "061841850b8b048e689329939731194ca695387ae0a774ff1ba2e614a2a0edd8": "clu_8bc9820f9c",
+    "981e47600bb6b1810c6bfb2d9fb17a1e3436f4a6fc53af56587e39b2760102e3": "clu_37a0bbb79a",
+    "b53376c8ba7435d7cd48a79c33de72ac02ae46eb11c03e6db65070ebb72546ae": "clu_2a9ae9a2cd",
+    "39946d9bca2397d609f6f90efa8a77b2047f803907c623aa0fdb1b204c017590": "clu_a23545e178",
+    "b57c899216cd3330ac26d97d4505d61d7f154e3ae24e6f697ce195dc32ce6148": "clu_34fee4b5e2",
+    "8ae03ef5bbc091b7f17ce4ac3f5d5092b1f800c379b678ab4b90e69b757af507": "clu_c45511cdbb",
+    "1b6ed3dcde307fe044bcdb5b15ebefde9a503170928e364883612a4371e33e7f": "clu_f91a39b1fe"
   },
   "by_key": {
     "office of the federal register::extension of a currently approved information collection: legacy treasury direct forms::2026-12-10": "clu_950f2f2b12",
@@ -1362,7 +1388,20 @@
     "u.s. department of the treasury (fiscal service)::米国債 平均利率 中期証券 2026-11-30: 3.451 %::2026-12-10": "clu_ae2becb980",
     "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-08: 33,040,067,186,826.02 usd::2026-12-10": "clu_27674f604f",
     "u.s. department of the treasury (fiscal service)::米国債 平均利率 長期証券 2026-11-30: 3.495 %::2026-12-10": "clu_979b61986f",
-    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-08: 40,826,500,329,547.18 usd::2026-12-10": "clu_5e7d5043c3"
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-08: 40,826,500,329,547.18 usd::2026-12-10": "clu_5e7d5043c3",
+    "board of governors of the federal reserve system::agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system::2026-12-10": "clu_4312a689ce",
+    "european commission::daily news 10 / 12 / 2026::2026-12-10": "clu_3f4f203113",
+    "european commission::remarks by commissioner dombrovskis at the eurogroup press conference::2026-12-10": "clu_9c61b7e359",
+    "european commission::speech by commissioner lahbib at the baltic individual crisis preparedness barometer::2026-12-10": "clu_43ce929d0e",
+    "european commission::commissioner albuquerque speech at the high-level discussion on europe's venture capital ecosystem and the financing of european growth, european parliament::2026-12-10": "clu_5da97e70e7",
+    "the white house::protecting americans from foreign extremism::2026-12-10": "clu_bfea40ad9e",
+    "the white house::establishing the national compact to defeat violent crime::2026-12-10": "clu_8bc9820f9c",
+    "samsung electronics::verizon and samsung launch sites with next-generation vran::2026-12-10": "clu_37a0bbb79a",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 10, 2026::2026-12-10": "clu_2a9ae9a2cd",
+    "nasa::replica spacesuit at embassy of italy::2026-12-10": "clu_a23545e178",
+    "nasa::more than 1000 nasa volunteers have co-authored scientific papers::2026-12-10": "clu_34fee4b5e2",
+    "nasa::nasa’s hicam project advances aircraft manufacturing technologies::2026-12-10": "clu_c45511cdbb",
+    "nasa::nasa’s space station research advances future moon, mars infrastructure::2026-12-10": "clu_f91a39b1fe"
   },
   "clusters": {
     "clu_950f2f2b12": {
@@ -5449,6 +5488,123 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_4312a689ce": {
+      "primary_event_id": "evt_20261211_261f498737",
+      "event_ids": [
+        "evt_20261211_261f498737"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
+      ]
+    },
+    "clu_3f4f203113": {
+      "primary_event_id": "evt_20261211_3ab669f11e",
+      "event_ids": [
+        "evt_20261211_3ab669f11e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_9c61b7e359": {
+      "primary_event_id": "evt_20261211_633a5f7b6b",
+      "event_ids": [
+        "evt_20261211_633a5f7b6b"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_43ce929d0e": {
+      "primary_event_id": "evt_20261211_c24c1db8dc",
+      "event_ids": [
+        "evt_20261211_c24c1db8dc"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_5da97e70e7": {
+      "primary_event_id": "evt_20261211_8e722588de",
+      "event_ids": [
+        "evt_20261211_8e722588de"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_bfea40ad9e": {
+      "primary_event_id": "evt_20261211_16dbf40a79",
+      "event_ids": [
+        "evt_20261211_16dbf40a79"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_8bc9820f9c": {
+      "primary_event_id": "evt_20261211_061841850b",
+      "event_ids": [
+        "evt_20261211_061841850b"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_37a0bbb79a": {
+      "primary_event_id": "evt_20261211_981e47600b",
+      "event_ids": [
+        "evt_20261211_981e47600b"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
+      ]
+    },
+    "clu_2a9ae9a2cd": {
+      "primary_event_id": "evt_20261211_b53376c8ba",
+      "event_ids": [
+        "evt_20261211_b53376c8ba"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_a23545e178": {
+      "primary_event_id": "evt_20261211_39946d9bca",
+      "event_ids": [
+        "evt_20261211_39946d9bca"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_34fee4b5e2": {
+      "primary_event_id": "evt_20261211_b57c899216",
+      "event_ids": [
+        "evt_20261211_b57c899216"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_c45511cdbb": {
+      "primary_event_id": "evt_20261211_8ae03ef5bb",
+      "event_ids": [
+        "evt_20261211_8ae03ef5bb"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_f91a39b1fe": {
+      "primary_event_id": "evt_20261211_1b6ed3dcde",
+      "event_ids": [
+        "evt_20261211_1b6ed3dcde"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
