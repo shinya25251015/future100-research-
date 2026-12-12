@@ -1,0 +1,118 @@
+{
+  "by_url": {
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood": "clu_aba2c49ce4",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=2%E5%B9%B4": "clu_84fbb7a303",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-10&series=debt_held_public_amt": "clu_a0291fc3d7",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=3%E3%81%8B%E6%9C%88": "clu_5056ad911d",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=20%E5%B9%B4": "clu_e5c0f6ebe8",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=30%E5%B9%B4": "clu_8dcb97353f",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=5%E5%B9%B4": "clu_690f61ec1f",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-11&tenor=10%E5%B9%B4": "clu_c7631ddcd5",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-10&series=tot_pub_debt_out_amt": "clu_77f820083e"
+  },
+  "by_hash": {
+    "0aee7288c37c7d2289e0935744598c0d2fb4c01d191fa6f210298fd422beddd6": "clu_aba2c49ce4",
+    "e4a5caa4514ff1a33b1aeed5b4405e98f7f0db09a8cbb36493a1ef4f94885ad3": "clu_84fbb7a303",
+    "74551fe334be4748fa87d8a58650f8ad9fcd664a723200dd8e72e11f29d3ecca": "clu_a0291fc3d7",
+    "fbe963e86060b471c3ccf6fd2b1045ff32457e1b7776ae694f1d749fc5ea54b8": "clu_5056ad911d",
+    "b89b21e1531590f48b07f48939283ea39ed18edad1c5aa081222f5f6933ce040": "clu_e5c0f6ebe8",
+    "b54f9fb3f8e12acc55a56f151e160b89f4fd47e898a64e67f3dbc4ead2f20150": "clu_8dcb97353f",
+    "5bf8909910df70b453c79b370cffca2974b2a43cc322a9efa2ceaf7b493dd6ed": "clu_690f61ec1f",
+    "931a5c540bf765dcb1a877aeaee39d79623e0239e271b21f5d92bcee00b8a262": "clu_c7631ddcd5",
+    "0d05a078773f10763d3b9a992e203171e382827db6c2d397e13972c53eeca68f": "clu_77f820083e"
+  },
+  "by_key": {
+    "nasa::apod: 2026 december 12 – phaethon’s brood::2026-12-12": "clu_aba2c49ce4",
+    "u.s. department of the treasury::米国債利回り 2年 2026-12-11: 4.74 %::2026-12-12": "clu_84fbb7a303",
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-10: 33,040,958,290,939.961 usd::2026-12-12": "clu_a0291fc3d7",
+    "u.s. department of the treasury::米国債利回り 3か月 2026-12-11: 4.37 %::2026-12-12": "clu_5056ad911d",
+    "u.s. department of the treasury::米国債利回り 20年 2026-12-11: 5.3 %::2026-12-12": "clu_e5c0f6ebe8",
+    "u.s. department of the treasury::米国債利回り 30年 2026-12-11: 5.26 %::2026-12-12": "clu_8dcb97353f",
+    "u.s. department of the treasury::米国債利回り 5年 2026-12-11: 4.73 %::2026-12-12": "clu_690f61ec1f",
+    "u.s. department of the treasury::米国債利回り 10年 2026-12-11: 4.88 %::2026-12-12": "clu_c7631ddcd5",
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-10: 40,806,765,587,446.258 usd::2026-12-12": "clu_77f820083e"
+  },
+  "clusters": {
+    "clu_aba2c49ce4": {
+      "primary_event_id": "evt_20261212_0aee7288c3",
+      "event_ids": [
+        "evt_20261212_0aee7288c3"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_84fbb7a303": {
+      "primary_event_id": "evt_20261212_e4a5caa451",
+      "event_ids": [
+        "evt_20261212_e4a5caa451"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_a0291fc3d7": {
+      "primary_event_id": "evt_20261212_74551fe334",
+      "event_ids": [
+        "evt_20261212_74551fe334"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    },
+    "clu_5056ad911d": {
+      "primary_event_id": "evt_20261212_fbe963e860",
+      "event_ids": [
+        "evt_20261212_fbe963e860"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_e5c0f6ebe8": {
+      "primary_event_id": "evt_20261212_b89b21e153",
+      "event_ids": [
+        "evt_20261212_b89b21e153"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_8dcb97353f": {
+      "primary_event_id": "evt_20261212_b54f9fb3f8",
+      "event_ids": [
+        "evt_20261212_b54f9fb3f8"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_690f61ec1f": {
+      "primary_event_id": "evt_20261212_5bf8909910",
+      "event_ids": [
+        "evt_20261212_5bf8909910"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_c7631ddcd5": {
+      "primary_event_id": "evt_20261212_931a5c540b",
+      "event_ids": [
+        "evt_20261212_931a5c540b"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_77f820083e": {
+      "primary_event_id": "evt_20261212_0d05a07877",
+      "event_ids": [
+        "evt_20261212_0d05a07877"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    }
+  }
+}

@@ -466,7 +466,8 @@
     "https://nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy": "clu_a23545e178",
     "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers": "clu_34fee4b5e2",
     "https://nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies": "clu_c45511cdbb",
-    "https://nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure": "clu_f91a39b1fe"
+    "https://nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure": "clu_f91a39b1fe",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2799": "clu_98bdf66329"
   },
   "by_hash": {
     "4275dc3066b5eea8a3b58c4cd2dc6bb47e8c45f02c878b69464f464d6b646732": "clu_950f2f2b12",
@@ -935,7 +936,8 @@
     "39946d9bca2397d609f6f90efa8a77b2047f803907c623aa0fdb1b204c017590": "clu_a23545e178",
     "b57c899216cd3330ac26d97d4505d61d7f154e3ae24e6f697ce195dc32ce6148": "clu_34fee4b5e2",
     "8ae03ef5bbc091b7f17ce4ac3f5d5092b1f800c379b678ab4b90e69b757af507": "clu_c45511cdbb",
-    "1b6ed3dcde307fe044bcdb5b15ebefde9a503170928e364883612a4371e33e7f": "clu_f91a39b1fe"
+    "1b6ed3dcde307fe044bcdb5b15ebefde9a503170928e364883612a4371e33e7f": "clu_f91a39b1fe",
+    "61b53f4e30070ecbb4b4cfb93fe7b8f8372d50173419977a59db9b05cb6cf64d": "clu_98bdf66329"
   },
   "by_key": {
     "office of the federal register::extension of a currently approved information collection: legacy treasury direct forms::2026-12-10": "clu_950f2f2b12",
@@ -1401,7 +1403,8 @@
     "nasa::replica spacesuit at embassy of italy::2026-12-10": "clu_a23545e178",
     "nasa::more than 1000 nasa volunteers have co-authored scientific papers::2026-12-10": "clu_34fee4b5e2",
     "nasa::nasa’s hicam project advances aircraft manufacturing technologies::2026-12-10": "clu_c45511cdbb",
-    "nasa::nasa’s space station research advances future moon, mars infrastructure::2026-12-10": "clu_f91a39b1fe"
+    "nasa::nasa’s space station research advances future moon, mars infrastructure::2026-12-10": "clu_f91a39b1fe",
+    "european commission::remarks by commissioner dombrovskis at the ecofin press conference::2026-12-10": "clu_98bdf66329"
   },
   "clusters": {
     "clu_950f2f2b12": {
@@ -5605,6 +5608,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_98bdf66329": {
+      "primary_event_id": "evt_20261212_61b53f4e30",
+      "event_ids": [
+        "evt_20261212_61b53f4e30"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

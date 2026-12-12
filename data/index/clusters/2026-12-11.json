@@ -431,7 +431,23 @@
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-10&tenor=20%E5%B9%B4": "clu_0b510c3147",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-10&tenor=10%E5%B9%B4": "clu_72a7041131",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-09&series=tot_pub_debt_out_amt": "clu_17548581d2",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-09&series=debt_held_public_amt": "clu_a3c35eeb50"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-09&series=debt_held_public_amt": "clu_a3c35eeb50",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2815": "clu_53fb70dc0d",
+    "https://whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026": "clu_51d5d15dc3",
+    "https://whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry": "clu_98c0868634",
+    "https://whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19": "clu_e6ce43964e",
+    "https://spectrum.ieee.org/human-vs-machine-rights": "clu_2f64ca1e15",
+    "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria": "clu_d609e22e24",
+    "https://war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026": "clu_aa5270ce42",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law": "clu_a0ad3c6db8",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery": "clu_b55be83e86",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/fuselage": "clu_31ed56115d",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance": "clu_cac77c1ee1",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion": "clu_584073fc27",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations": "clu_96525247bf",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function": "clu_586654a591",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance": "clu_eaf8d7be99",
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object": "clu_3d845c5b1b"
   },
   "by_hash": {
     "019298bc97d6d40edc77f555924495b476b5fc39c23aaed4745eaf674cc2c495": "clu_066a4d71f4",
@@ -865,7 +881,23 @@
     "f4bf376beba56ad77ea68d35149919dbd39dee4c1e9631ac2d117b44e908f714": "clu_0b510c3147",
     "464bfa6327829bfb392f194145189632cf78deac0edeb10c02c13906852310dc": "clu_72a7041131",
     "88a9de7d4df1f09f35ddfd38b830ae8bdb46c07daf7a9b8e2b7a0e09aecbb243": "clu_17548581d2",
-    "9974191faca20ac73789a643b5c648063da2a34730ccce7d9a92119466e99345": "clu_a3c35eeb50"
+    "9974191faca20ac73789a643b5c648063da2a34730ccce7d9a92119466e99345": "clu_a3c35eeb50",
+    "e9910913abfc4c5e6b5bb7ee1c9911bf0a80eae6a14099fdc3c3eae0f141fa7e": "clu_53fb70dc0d",
+    "b8a222eca7be56474230500ed562e233571d2f7d37dc9d362628dbf5aa6806f1": "clu_51d5d15dc3",
+    "73f5056de889d3ef6c82eff46fcf51dae3f3300b1b21b4884957049045ee86e7": "clu_98c0868634",
+    "4b9dc379f7a5f6a891792261297ca4da9a4c0a8d8870d99575ca181a49225da8": "clu_e6ce43964e",
+    "eebf36bace03e1772e6302cc630bffd5558b4776c0546f93eb3de62c60c82249": "clu_2f64ca1e15",
+    "0ba60a7c7c1297ff7000d0123063118ac63144afe9634872e11e4e49c2dbf98a": "clu_d609e22e24",
+    "ea94f1ab9cb94246b5e918636e7929dd8bdc875602cad9825d5ab19387e87648": "clu_aa5270ce42",
+    "c46690036532fc069e5ff14d4ecb2f521d309ef0d93905ca30b3f0f5bb08cf05": "clu_a0ad3c6db8",
+    "7a304de128ffd448bc26f4cb1e0d315fddde8a73fc9c7497f0a28935db4932b7": "clu_b55be83e86",
+    "8559cbdd96b9056410a29dce7386c33401edb3d767971b068dd69e549b32641c": "clu_31ed56115d",
+    "2f510fc6db408b80be78929473ecc3fa75e6a278ec09b620542659098076fbe4": "clu_cac77c1ee1",
+    "f684d6129e6d015cd4ce4c537b6b24541cdf8c22f08d59572ffdbfe6db6ae4c4": "clu_584073fc27",
+    "792c5639e37416a6c9950f2ca1a14c56ee7cc922ba352f77de50c943cfc41ab1": "clu_96525247bf",
+    "3c054f934625040c2c17c4a6a160fccc4a4863b950fedadb42fd99aef8ccba4d": "clu_586654a591",
+    "05453c897bfc392641aa9d4cdbce5a829ace6b60910db2f275450d47de8fa45f": "clu_eaf8d7be99",
+    "812f7c1505b75ff08c66508fd824590a8021af22f8b462416d3e2cd1461becb8": "clu_3d845c5b1b"
   },
   "by_key": {
     "office of the federal register::exercise of time-limited authority to increase the fiscal year 2027 numerical limitation for the h-2b temporary nonagricultural worker program::2026-12-11": "clu_066a4d71f4",
@@ -1299,7 +1331,23 @@
     "u.s. department of the treasury::米国債利回り 20年 2026-12-10: 5.35 %::2026-12-11": "clu_0b510c3147",
     "u.s. department of the treasury::米国債利回り 10年 2026-12-10: 4.93 %::2026-12-11": "clu_72a7041131",
     "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-09: 40,789,040,836,956.477 usd::2026-12-11": "clu_17548581d2",
-    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-09: 33,038,535,206,902.969 usd::2026-12-11": "clu_a3c35eeb50"
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-09: 33,038,535,206,902.969 usd::2026-12-11": "clu_a3c35eeb50",
+    "european commission::commission will add two ship recycling facilities in india to the european list::2026-12-11": "clu_53fb70dc0d",
+    "the white house::providing for the closing of executive departments and agencies of the federal government on december 24, 2026::2026-12-11": "clu_51d5d15dc3",
+    "the white house::presidential permit: authorizing the general service administration to construct, maintain, and operate the douglas commercial land port of entry::2026-12-11": "clu_98c0868634",
+    "the white house::national security presidential memorandum/nspm-19::2026-12-11": "clu_e6ce43964e",
+    "ieee::humans have rights. machines do not::2026-12-11": "clu_2f64ca1e15",
+    "ieee::a one-page concept plan sketched out nigeria’s minigrid boom::2026-12-11": "clu_d609e22e24",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 11, 2026::2026-12-11": "clu_aa5270ce42",
+    "nasa::aircraft motion – newton’s first law::2026-12-11": "clu_a0ad3c6db8",
+    "nasa::historical wind tunnel gallery::2026-12-11": "clu_b55be83e86",
+    "nasa::fuselage::2026-12-11": "clu_31ed56115d",
+    "nasa::falling object with air resistance::2026-12-11": "clu_cac77c1ee1",
+    "nasa::basic object motion::2026-12-11": "clu_584073fc27",
+    "nasa::aircraft translations::2026-12-11": "clu_96525247bf",
+    "nasa::airplane parts and function::2026-12-11": "clu_586654a591",
+    "nasa::free fall without air resistance::2026-12-11": "clu_eaf8d7be99",
+    "nasa::motion of free falling object::2026-12-11": "clu_3d845c5b1b"
   },
   "clusters": {
     "clu_066a4d71f4": {
@@ -5188,6 +5236,150 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_53fb70dc0d": {
+      "primary_event_id": "evt_20261212_e9910913ab",
+      "event_ids": [
+        "evt_20261212_e9910913ab"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_51d5d15dc3": {
+      "primary_event_id": "evt_20261212_b8a222eca7",
+      "event_ids": [
+        "evt_20261212_b8a222eca7"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_98c0868634": {
+      "primary_event_id": "evt_20261212_73f5056de8",
+      "event_ids": [
+        "evt_20261212_73f5056de8"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_e6ce43964e": {
+      "primary_event_id": "evt_20261212_4b9dc379f7",
+      "event_ids": [
+        "evt_20261212_4b9dc379f7"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_2f64ca1e15": {
+      "primary_event_id": "evt_20261212_eebf36bace",
+      "event_ids": [
+        "evt_20261212_eebf36bace"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_d609e22e24": {
+      "primary_event_id": "evt_20261212_0ba60a7c7c",
+      "event_ids": [
+        "evt_20261212_0ba60a7c7c"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_aa5270ce42": {
+      "primary_event_id": "evt_20261212_ea94f1ab9c",
+      "event_ids": [
+        "evt_20261212_ea94f1ab9c"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_a0ad3c6db8": {
+      "primary_event_id": "evt_20261212_c466900365",
+      "event_ids": [
+        "evt_20261212_c466900365"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_b55be83e86": {
+      "primary_event_id": "evt_20261212_7a304de128",
+      "event_ids": [
+        "evt_20261212_7a304de128"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_31ed56115d": {
+      "primary_event_id": "evt_20261212_8559cbdd96",
+      "event_ids": [
+        "evt_20261212_8559cbdd96"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_cac77c1ee1": {
+      "primary_event_id": "evt_20261212_2f510fc6db",
+      "event_ids": [
+        "evt_20261212_2f510fc6db"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_584073fc27": {
+      "primary_event_id": "evt_20261212_f684d6129e",
+      "event_ids": [
+        "evt_20261212_f684d6129e"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_96525247bf": {
+      "primary_event_id": "evt_20261212_792c5639e3",
+      "event_ids": [
+        "evt_20261212_792c5639e3"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_586654a591": {
+      "primary_event_id": "evt_20261212_3c054f9346",
+      "event_ids": [
+        "evt_20261212_3c054f9346"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_eaf8d7be99": {
+      "primary_event_id": "evt_20261212_05453c897b",
+      "event_ids": [
+        "evt_20261212_05453c897b"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_3d845c5b1b": {
+      "primary_event_id": "evt_20261212_812f7c1505",
+      "event_ids": [
+        "evt_20261212_812f7c1505"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
