@@ -447,7 +447,8 @@
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations": "clu_96525247bf",
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function": "clu_586654a591",
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance": "clu_eaf8d7be99",
-    "https://nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object": "clu_3d845c5b1b"
+    "https://nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object": "clu_3d845c5b1b",
+    "https://federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": "clu_2d8a638a9f"
   },
   "by_hash": {
     "019298bc97d6d40edc77f555924495b476b5fc39c23aaed4745eaf674cc2c495": "clu_066a4d71f4",
@@ -897,7 +898,8 @@
     "792c5639e37416a6c9950f2ca1a14c56ee7cc922ba352f77de50c943cfc41ab1": "clu_96525247bf",
     "3c054f934625040c2c17c4a6a160fccc4a4863b950fedadb42fd99aef8ccba4d": "clu_586654a591",
     "05453c897bfc392641aa9d4cdbce5a829ace6b60910db2f275450d47de8fa45f": "clu_eaf8d7be99",
-    "812f7c1505b75ff08c66508fd824590a8021af22f8b462416d3e2cd1461becb8": "clu_3d845c5b1b"
+    "812f7c1505b75ff08c66508fd824590a8021af22f8b462416d3e2cd1461becb8": "clu_3d845c5b1b",
+    "de3b6f1344c855a1bbb307766b790c6f66d6a074a7ad926924bb10bfd1d2ee91": "clu_2d8a638a9f"
   },
   "by_key": {
     "office of the federal register::exercise of time-limited authority to increase the fiscal year 2027 numerical limitation for the h-2b temporary nonagricultural worker program::2026-12-11": "clu_066a4d71f4",
@@ -1347,7 +1349,8 @@
     "nasa::aircraft translations::2026-12-11": "clu_96525247bf",
     "nasa::airplane parts and function::2026-12-11": "clu_586654a591",
     "nasa::free fall without air resistance::2026-12-11": "clu_eaf8d7be99",
-    "nasa::motion of free falling object::2026-12-11": "clu_3d845c5b1b"
+    "nasa::motion of free falling object::2026-12-11": "clu_3d845c5b1b",
+    "board of governors of the federal reserve system::federal reserve board issues enforcement actions with former employee of bancfirst, former employee of bank of hawaii, and former employee of frost bank::2026-12-11": "clu_2d8a638a9f"
   },
   "clusters": {
     "clu_066a4d71f4": {
@@ -5380,6 +5383,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_2d8a638a9f": {
+      "primary_event_id": "evt_20261213_de3b6f1344",
+      "event_ids": [
+        "evt_20261213_de3b6f1344"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
       ]
     }
   }

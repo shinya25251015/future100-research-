@@ -1,0 +1,22 @@
+{
+  "by_url": {
+    "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes": "clu_b0d1a94d06"
+  },
+  "by_hash": {
+    "b2ff359812038190054f7f4bfaaaa410c2fa8b7d14ae695aaf30016d9e62a8bc": "clu_b0d1a94d06"
+  },
+  "by_key": {
+    "nasa::apod: 2026 december 13 – geminid meteors over magic telescopes::2026-12-13": "clu_b0d1a94d06"
+  },
+  "clusters": {
+    "clu_b0d1a94d06": {
+      "primary_event_id": "evt_20261213_b2ff359812",
+      "event_ids": [
+        "evt_20261213_b2ff359812"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    }
+  }
+}
