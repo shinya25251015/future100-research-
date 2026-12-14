@@ -448,7 +448,8 @@
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function": "clu_586654a591",
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance": "clu_eaf8d7be99",
     "https://nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object": "clu_3d845c5b1b",
-    "https://federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": "clu_2d8a638a9f"
+    "https://federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm": "clu_2d8a638a9f",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2819": "clu_d3873329de"
   },
   "by_hash": {
     "019298bc97d6d40edc77f555924495b476b5fc39c23aaed4745eaf674cc2c495": "clu_066a4d71f4",
@@ -899,7 +900,8 @@
     "3c054f934625040c2c17c4a6a160fccc4a4863b950fedadb42fd99aef8ccba4d": "clu_586654a591",
     "05453c897bfc392641aa9d4cdbce5a829ace6b60910db2f275450d47de8fa45f": "clu_eaf8d7be99",
     "812f7c1505b75ff08c66508fd824590a8021af22f8b462416d3e2cd1461becb8": "clu_3d845c5b1b",
-    "de3b6f1344c855a1bbb307766b790c6f66d6a074a7ad926924bb10bfd1d2ee91": "clu_2d8a638a9f"
+    "de3b6f1344c855a1bbb307766b790c6f66d6a074a7ad926924bb10bfd1d2ee91": "clu_2d8a638a9f",
+    "b4163cc3595bafd643e17b6c7b5b7cf41987fbe6f014618040289e5750ef24dc": "clu_d3873329de"
   },
   "by_key": {
     "office of the federal register::exercise of time-limited authority to increase the fiscal year 2027 numerical limitation for the h-2b temporary nonagricultural worker program::2026-12-11": "clu_066a4d71f4",
@@ -1350,7 +1352,8 @@
     "nasa::airplane parts and function::2026-12-11": "clu_586654a591",
     "nasa::free fall without air resistance::2026-12-11": "clu_eaf8d7be99",
     "nasa::motion of free falling object::2026-12-11": "clu_3d845c5b1b",
-    "board of governors of the federal reserve system::federal reserve board issues enforcement actions with former employee of bancfirst, former employee of bank of hawaii, and former employee of frost bank::2026-12-11": "clu_2d8a638a9f"
+    "board of governors of the federal reserve system::federal reserve board issues enforcement actions with former employee of bancfirst, former employee of bank of hawaii, and former employee of frost bank::2026-12-11": "clu_2d8a638a9f",
+    "european commission::remarks by commissioner hoekstra at the envi council press conference::2026-12-11": "clu_d3873329de"
   },
   "clusters": {
     "clu_066a4d71f4": {
@@ -5392,6 +5395,15 @@
       ],
       "source_ids": [
         "src_us_federal_reserve"
+      ]
+    },
+    "clu_d3873329de": {
+      "primary_event_id": "evt_20261214_b4163cc359",
+      "event_ids": [
+        "evt_20261214_b4163cc359"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
