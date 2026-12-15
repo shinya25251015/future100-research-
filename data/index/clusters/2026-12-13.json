@@ -3,19 +3,25 @@
     "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes": "clu_b0d1a94d06",
     "http://boj.or.jp/statistics/tk/tankan12a.htm": "clu_1c2b240b5b",
     "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2818": "clu_d40f0bb5d1",
-    "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year": "clu_4646c7121a"
+    "https://nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year": "clu_4646c7121a",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2816": "clu_2ba1fbf09a",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2835": "clu_cc19ebbaa7"
   },
   "by_hash": {
     "b2ff359812038190054f7f4bfaaaa410c2fa8b7d14ae695aaf30016d9e62a8bc": "clu_b0d1a94d06",
     "1f3ab5a2a2609eaf8a579c0e82174ff3acb01503623a7247440ef1fac0039193": "clu_1c2b240b5b",
     "8e6ff495b8a108aa9b03168438f4a193109730deba6dd09b0d7bc46f82306dcf": "clu_d40f0bb5d1",
-    "32c978e4fffb4ccf37f5481c4c0478462324f24f9261584f18ebf09d624f85ba": "clu_4646c7121a"
+    "32c978e4fffb4ccf37f5481c4c0478462324f24f9261584f18ebf09d624f85ba": "clu_4646c7121a",
+    "5179f5b9171f4bd7bec56a53a99221126c5d9803c93fb82fff8f681fbd3ab96c": "clu_2ba1fbf09a",
+    "8cb5e6047bbe4f481bbe0a92a18d83166d7c0de2f2639ec4c31a74b5f62c1d19": "clu_cc19ebbaa7"
   },
   "by_key": {
     "nasa::apod: 2026 december 13 – geminid meteors over magic telescopes::2026-12-13": "clu_b0d1a94d06",
     "日本銀行::短観(12月)<概要、要旨>::2026-12-13": "clu_1c2b240b5b",
     "european commission::joint read-out from president ursula von der leyen and president antónio costa following their meeting with president xi jinping, miami, 13 december 2026::2026-12-13": "clu_d40f0bb5d1",
-    "nasa::kazakhstan joins artemis accords as nasa reaches record signing year::2026-12-13": "clu_4646c7121a"
+    "nasa::kazakhstan joins artemis accords as nasa reaches record signing year::2026-12-13": "clu_4646c7121a",
+    "european commission::2026 eu industrial research & development investment scoreboard shows eu companies are stepping up investment in sectors driving competitiveness::2026-12-13": "clu_2ba1fbf09a",
+    "european commission::speech by commissioner várhelyi at the ep plenary debate on an eu rare disease action plan::2026-12-13": "clu_cc19ebbaa7"
   },
   "clusters": {
     "clu_b0d1a94d06": {
@@ -52,6 +58,24 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_2ba1fbf09a": {
+      "primary_event_id": "evt_20261215_5179f5b917",
+      "event_ids": [
+        "evt_20261215_5179f5b917"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_cc19ebbaa7": {
+      "primary_event_id": "evt_20261215_8cb5e6047b",
+      "event_ids": [
+        "evt_20261215_8cb5e6047b"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

@@ -1,0 +1,99 @@
+{
+  "window_id": "sig_semiconductor_20261215",
+  "as_of": "2026-12-15T15:35:54Z",
+  "window": {
+    "start": "2026-12-09",
+    "end": "2026-12-15",
+    "baseline_start": "2026-11-11",
+    "baseline_end": "2026-12-08"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 34,
+      "baseline_count": 21.0,
+      "event_ids": [
+        "evt_20261209_54e3463e6b",
+        "evt_20261209_fc27122498",
+        "evt_20261209_dc2ab68195",
+        "evt_20261209_57a89e1650",
+        "evt_20261209_4aa155e6e4",
+        "evt_20261209_2cdf36ad8a",
+        "evt_20261209_b20611a45f",
+        "evt_20261210_6b99cad737",
+        "evt_20261210_0e726762d5",
+        "evt_20261210_0093055a1a",
+        "evt_20261211_ed6efe62f1",
+        "evt_20261211_b7e288ba02",
+        "evt_20261211_b0722b605f",
+        "evt_20261211_8d0675fd4b",
+        "evt_20261211_6d67947657",
+        "evt_20261214_7a43809fb8",
+        "evt_20261214_4b4405d8c6",
+        "evt_20261214_0e079dd4bf",
+        "evt_20261214_9218979eb8",
+        "evt_20261214_185a8dbba4",
+        "evt_20261214_083e466650",
+        "evt_20261214_30c9e82569",
+        "evt_20261214_cabcfbfe89",
+        "evt_20261214_dcd5a33bbd",
+        "evt_20261214_1227cbb059",
+        "evt_20261215_e2d766ff21",
+        "evt_20261215_c21bf59948",
+        "evt_20261215_6b062e72ea",
+        "evt_20261215_87995742a0",
+        "evt_20261215_1c0fa92755",
+        "evt_20261215_1a658861f7",
+        "evt_20261215_c7ce6ca03a",
+        "evt_20261215_a06cf08c06",
+        "evt_20261215_477627122c"
+      ],
+      "delta_ratio": 0.619
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      },
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 2,
+    "distinct_regions": 1,
+    "score": 34.2,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}
