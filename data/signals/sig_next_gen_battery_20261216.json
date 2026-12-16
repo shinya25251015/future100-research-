@@ -1,0 +1,59 @@
+{
+  "window_id": "sig_next_gen_battery_20261216",
+  "as_of": "2026-12-16T09:35:31Z",
+  "window": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "baseline_start": "2026-11-12",
+    "baseline_end": "2026-12-09"
+  },
+  "topic": {
+    "label": "次世代電池",
+    "keywords": [
+      "solid-state battery",
+      "sodium-ion battery",
+      "lithium-ion battery",
+      "battery plant",
+      "battery cell",
+      "全固体電池",
+      "蓄電池",
+      "二次電池"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_next_gen_battery"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 2,
+      "baseline_count": 1.0,
+      "event_ids": [
+        "evt_20261216_e3e3459444",
+        "evt_20261216_a6d75a6bca"
+      ],
+      "delta_ratio": 1.0
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 1,
+    "distinct_regions": 1,
+    "score": 26.7,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}

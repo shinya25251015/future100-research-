@@ -451,7 +451,9 @@
     "https://war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026": "clu_fead14264e",
     "https://nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch": "clu_e334c59a9c",
     "https://nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge": "clu_da4f3f6f07",
-    "https://nasa.gov/image-article/cyclones-spinning-in-opposite-directions": "clu_71a042c58c"
+    "https://nasa.gov/image-article/cyclones-spinning-in-opposite-directions": "clu_71a042c58c",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2827": "clu_34100783d6",
+    "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2828": "clu_fc84a7a21e"
   },
   "by_hash": {
     "90e7e483f92f9a472778a3b810c40969d4114c4f9ae89c1e2f76b72e00edf548": "clu_bbf4146d8d",
@@ -904,7 +906,9 @@
     "3f8d9120816511a8b9d7d1b96b28c3a1ff4868140de2bc0785278b4dd7b00e30": "clu_fead14264e",
     "a53b67e8f5f72bc226a56de5baa9d4e95379eaecbbd0bf2b869fbdefd16a1f4e": "clu_e334c59a9c",
     "a5d8a763ed50584d036c791519c72aab277722971b9c09d729d658a4e0963c7d": "clu_da4f3f6f07",
-    "5b9006e08bd0bb4af9b149c91f2c4c1c9400b3f53f2246c7f0665d282ea8190e": "clu_71a042c58c"
+    "5b9006e08bd0bb4af9b149c91f2c4c1c9400b3f53f2246c7f0665d282ea8190e": "clu_71a042c58c",
+    "5275b1103a44d5f940eee8659b90323ce4721383b022a08be5c4ced30f263098": "clu_34100783d6",
+    "436ad716464f874ba335893c29ff3be97061eeeaec2af631879f47da9c9ebab1": "clu_fc84a7a21e"
   },
   "by_key": {
     "office of the federal register::proposed data collection submitted for public comment and recommendations::2026-12-14": "clu_bbf4146d8d",
@@ -1357,7 +1361,9 @@
     "u.s. department of war (旧 department of defense)::contracts for dec. 14, 2026::2026-12-14": "clu_fead14264e",
     "nasa::nasa invites media to boeing’s starliner launch::2026-12-14": "clu_e334c59a9c",
     "nasa::nasa data to discovery challenge::2026-12-14": "clu_da4f3f6f07",
-    "nasa::cyclones spinning in opposite directions::2026-12-14": "clu_71a042c58c"
+    "nasa::cyclones spinning in opposite directions::2026-12-14": "clu_71a042c58c",
+    "european commission::eu to issue €110 billion in eu-bonds in the first half of 2027::2026-12-14": "clu_34100783d6",
+    "european commission::joint press remarks by executive vice-president ribera, executive vice-president séjourné and commissioner roswall on the circular economy act::2026-12-14": "clu_fc84a7a21e"
   },
   "clusters": {
     "clu_bbf4146d8d": {
@@ -5417,6 +5423,24 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_34100783d6": {
+      "primary_event_id": "evt_20261216_5275b1103a",
+      "event_ids": [
+        "evt_20261216_5275b1103a"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_fc84a7a21e": {
+      "primary_event_id": "evt_20261216_436ad71646",
+      "event_ids": [
+        "evt_20261216_436ad71646"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

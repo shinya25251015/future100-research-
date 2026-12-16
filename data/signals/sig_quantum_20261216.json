@@ -1,0 +1,76 @@
+{
+  "window_id": "sig_quantum_20261216",
+  "as_of": "2026-12-16T09:35:31Z",
+  "window": {
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "baseline_start": "2026-11-12",
+    "baseline_end": "2026-12-09"
+  },
+  "topic": {
+    "label": "量子",
+    "keywords": [
+      "quantum computing",
+      "quantum computer",
+      "qubit",
+      "quantum processor",
+      "量子コンピュータ",
+      "量子計算"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_quantum"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 16,
+      "baseline_count": 9.0,
+      "event_ids": [
+        "evt_20261210_098c0f55a8",
+        "evt_20261210_22b914ef98",
+        "evt_20261210_75f6968a46",
+        "evt_20261210_dbba489f4d",
+        "evt_20261211_7e5443a12c",
+        "evt_20261211_764f6d55a3",
+        "evt_20261214_c05d3d04a2",
+        "evt_20261214_849a9ee21c",
+        "evt_20261214_1c4fb990ab",
+        "evt_20261214_563ecb2270",
+        "evt_20261214_430e174fd0",
+        "evt_20261214_0e079dd4bf",
+        "evt_20261215_48a9770676",
+        "evt_20261215_f28e6e4807",
+        "evt_20261216_fa3e1da131",
+        "evt_20261216_8b492626b8"
+      ],
+      "delta_ratio": 0.778
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      },
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 2,
+    "distinct_regions": 1,
+    "score": 34.2,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}
