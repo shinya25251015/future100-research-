@@ -1,0 +1,59 @@
+{
+  "window_id": "sig_cooling_20261217",
+  "as_of": "2026-12-17T01:53:24Z",
+  "window": {
+    "start": "2026-12-11",
+    "end": "2026-12-17",
+    "baseline_start": "2026-11-13",
+    "baseline_end": "2026-12-10"
+  },
+  "topic": {
+    "label": "冷却・熱管理",
+    "keywords": [
+      "liquid cooling",
+      "immersion cooling",
+      "data center cooling",
+      "thermal management",
+      "液冷",
+      "冷却装置",
+      "熱管理"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_cooling"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 3,
+      "baseline_count": 1.5,
+      "event_ids": [
+        "evt_20261211_3231c33817",
+        "evt_20261211_b0722b605f",
+        "evt_20261215_477627122c"
+      ],
+      "delta_ratio": 1.0
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 1,
+    "distinct_regions": 1,
+    "score": 26.7,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}
