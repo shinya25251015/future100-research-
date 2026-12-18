@@ -502,7 +502,11 @@
     "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-03": "clu_1f49e1eb81",
     "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-09": "clu_41d445fba1",
     "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-08": "clu_e90bcff8f9",
-    "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-04": "clu_4d834b57a1"
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-04": "clu_4d834b57a1",
+    "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862": "clu_8fb6bb400b",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854": "clu_f74e0162f5",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2860": "clu_ef7528711d",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2866": "clu_2b1b731794"
   },
   "by_hash": {
     "260082fbc3bda52f6cb99e25660b49ae5ee54cb96ea0789eec1a80a3b6479669": "clu_0654b78a13",
@@ -1007,7 +1011,11 @@
     "041e50ccc720c4c4fc8f00596fe27a479ef55c7c5cac381b0741aeb3e0cb0b66": "clu_1f49e1eb81",
     "ccc9f22e60524c37f5813ae602f8399b4d36a30def66a6e25f8225d038143465": "clu_41d445fba1",
     "f28d40fcd623b08269fbdd62515304415846cb61a2f7fd59b78aa785c75cd0de": "clu_e90bcff8f9",
-    "2eeab73826f3327a201c6f42f06b54c7b7cfe06cc920c28871b4b9c22bbf22d0": "clu_4d834b57a1"
+    "2eeab73826f3327a201c6f42f06b54c7b7cfe06cc920c28871b4b9c22bbf22d0": "clu_4d834b57a1",
+    "d3dd113a2fa12801a21397f7d357afec20466be3170c6f38c217633b5c412931": "clu_8fb6bb400b",
+    "354a2839d749492e1ba988f57f705fbdca33d220e80151bc000346a1069c007a": "clu_f74e0162f5",
+    "a0e262ddd6ad53c5be6717190d018c9e52d93ad4af6bdb9788feeb387cc6e263": "clu_ef7528711d",
+    "94e31aa9c26fbba4fd0747dce8139e8d5ebebef1554ed76cdcdfa979aa115022": "clu_2b1b731794"
   },
   "by_key": {
     "office of the federal register::notice of public meeting of the wisconsin advisory committee to the u.s. commission on civil rights::2026-12-16": "clu_0654b78a13",
@@ -1508,7 +1516,11 @@
     "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-03: 240,804.681 gwh::2026-12-16": "clu_1f49e1eb81",
     "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-09: 211,048.908 gwh::2026-12-16": "clu_41d445fba1",
     "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-08: 219,380.649 gwh::2026-12-16": "clu_e90bcff8f9",
-    "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-04: 212,970.591 gwh::2026-12-16": "clu_4d834b57a1"
+    "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-04: 212,970.591 gwh::2026-12-16": "clu_4d834b57a1",
+    "european commission::modernisation fund disburses €2.7 billion to 10 eu member states for clean energy investments::2026-12-16": "clu_8fb6bb400b",
+    "european commission::commission fines tiktok €1.91 billion for breaching the digital services act::2026-12-16": "clu_f74e0162f5",
+    "european commission::commission disburses nearly €3 billion under ukraine facility and signs eu-ukraine defence industrial partnership::2026-12-16": "clu_ef7528711d",
+    "european commission::eurobarometer shows that europeans rely on eu for stability and solutions, whilst concerns about the cost of living remain::2026-12-16": "clu_2b1b731794"
   },
   "clusters": {
     "clu_0654b78a13": {
@@ -6036,6 +6048,42 @@
       ],
       "source_ids": [
         "src_eurostat_industry_energy"
+      ]
+    },
+    "clu_8fb6bb400b": {
+      "primary_event_id": "evt_20261218_d3dd113a2f",
+      "event_ids": [
+        "evt_20261218_d3dd113a2f"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_f74e0162f5": {
+      "primary_event_id": "evt_20261218_354a2839d7",
+      "event_ids": [
+        "evt_20261218_354a2839d7"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_ef7528711d": {
+      "primary_event_id": "evt_20261218_a0e262ddd6",
+      "event_ids": [
+        "evt_20261218_a0e262ddd6"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_2b1b731794": {
+      "primary_event_id": "evt_20261218_94e31aa9c2",
+      "event_ids": [
+        "evt_20261218_94e31aa9c2"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

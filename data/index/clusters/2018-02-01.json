@@ -1,6 +1,7 @@
 {
   "by_url": {
-    "https://energy.gov/em/secretary-hazel-r-oleary-administration-january-1993-january-1997": "clu_d1b81381ea"
+    "https://energy.gov/em/secretary-hazel-r-oleary-administration-january-1993-january-1997": "clu_d1b81381ea",
+    "https://energy.gov/nrr/secretary-hazel-r-oleary-administration-january-1993-january-1997": "clu_61c0f14a45"
   },
   "by_hash": {
     "3fa1305d574acf745aa9b4301e6c56dbdeb538fb32b8ab51a773f2c4e3546756": "clu_d1b81381ea"
@@ -13,6 +14,15 @@
       "primary_event_id": "evt_20260813_3fa1305d57",
       "event_ids": [
         "evt_20260813_3fa1305d57"
+      ],
+      "source_ids": [
+        "src_us_doe_news"
+      ]
+    },
+    "clu_61c0f14a45": {
+      "primary_event_id": "evt_20261218_3fa1305d57",
+      "event_ids": [
+        "evt_20261218_3fa1305d57"
       ],
       "source_ids": [
         "src_us_doe_news"

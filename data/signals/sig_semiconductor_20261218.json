@@ -1,0 +1,89 @@
+{
+  "window_id": "sig_semiconductor_20261218",
+  "as_of": "2026-12-18T00:55:22Z",
+  "window": {
+    "start": "2026-12-12",
+    "end": "2026-12-18",
+    "baseline_start": "2026-11-14",
+    "baseline_end": "2026-12-11"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 24,
+      "baseline_count": 21.5,
+      "event_ids": [
+        "evt_20261214_7a43809fb8",
+        "evt_20261214_4b4405d8c6",
+        "evt_20261214_0e079dd4bf",
+        "evt_20261214_9218979eb8",
+        "evt_20261214_185a8dbba4",
+        "evt_20261214_083e466650",
+        "evt_20261214_30c9e82569",
+        "evt_20261214_cabcfbfe89",
+        "evt_20261214_dcd5a33bbd",
+        "evt_20261214_1227cbb059",
+        "evt_20261215_e2d766ff21",
+        "evt_20261215_c21bf59948",
+        "evt_20261215_6b062e72ea",
+        "evt_20261215_87995742a0",
+        "evt_20261215_1c0fa92755",
+        "evt_20261215_1a658861f7",
+        "evt_20261215_c7ce6ca03a",
+        "evt_20261215_a06cf08c06",
+        "evt_20261215_477627122c",
+        "evt_20261216_3ed4d3b943",
+        "evt_20261216_846e4467bd",
+        "evt_20261218_a160987293",
+        "evt_20261218_c90f86eabd",
+        "evt_20261218_21b48a79fd"
+      ],
+      "delta_ratio": 0.116
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      },
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 2,
+    "distinct_regions": 1,
+    "score": 34.2,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}

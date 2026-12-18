@@ -1,6 +1,7 @@
 {
   "by_url": {
-    "https://energy.gov/em/secretary-ernest-moniz-i-may-2013-july-2015": "clu_d4e88d8c73"
+    "https://energy.gov/em/secretary-ernest-moniz-i-may-2013-july-2015": "clu_d4e88d8c73",
+    "https://energy.gov/nrr/secretary-ernest-moniz-i-may-2013-july-2015": "clu_7b7a339b90"
   },
   "by_hash": {
     "f0e0d7a0393d012f779286d6281fc617a0a09ac0efff4da5b30c12741d1f3cfe": "clu_d4e88d8c73"
@@ -13,6 +14,15 @@
       "primary_event_id": "evt_20260813_f0e0d7a039",
       "event_ids": [
         "evt_20260813_f0e0d7a039"
+      ],
+      "source_ids": [
+        "src_us_doe_news"
+      ]
+    },
+    "clu_7b7a339b90": {
+      "primary_event_id": "evt_20261218_f0e0d7a039",
+      "event_ids": [
+        "evt_20261218_f0e0d7a039"
       ],
       "source_ids": [
         "src_us_doe_news"

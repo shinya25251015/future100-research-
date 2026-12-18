@@ -1,6 +1,7 @@
 {
   "by_url": {
-    "https://energy.gov/em/secretary-rick-perry-january-2017-december-2019": "clu_3a1621496b"
+    "https://energy.gov/em/secretary-rick-perry-january-2017-december-2019": "clu_3a1621496b",
+    "https://energy.gov/nrr/secretary-rick-perry-january-2017-december-2019": "clu_585faaea64"
   },
   "by_hash": {
     "4db575eaf96b769d178148cd2f258899f7d3d0e2be90bf3851ddb3b8e53df7e0": "clu_3a1621496b"
@@ -13,6 +14,15 @@
       "primary_event_id": "evt_20260813_4db575eaf9",
       "event_ids": [
         "evt_20260813_4db575eaf9"
+      ],
+      "source_ids": [
+        "src_us_doe_news"
+      ]
+    },
+    "clu_585faaea64": {
+      "primary_event_id": "evt_20261218_4db575eaf9",
+      "event_ids": [
+        "evt_20261218_4db575eaf9"
       ],
       "source_ids": [
         "src_us_doe_news"

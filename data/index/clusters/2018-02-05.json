@@ -1,7 +1,9 @@
 {
   "by_url": {
     "https://energy.gov/em/secretary-federico-pena-march-1997-june-1998": "clu_d3c6e21d89",
-    "https://energy.gov/em/secretary-bill-richardson-1998-2001": "clu_03ce4ba6e2"
+    "https://energy.gov/em/secretary-bill-richardson-1998-2001": "clu_03ce4ba6e2",
+    "https://energy.gov/nrr/secretary-federico-pena-march-1997-june-1998": "clu_e77eb243ad",
+    "https://energy.gov/nrr/secretary-bill-richardson-1998-2001": "clu_0b66a001d0"
   },
   "by_hash": {
     "8e806e9bca9904e74508083969a484042849ab3e5936f33fb760a69bea522482": "clu_d3c6e21d89",
@@ -25,6 +27,24 @@
       "primary_event_id": "evt_20260813_6f5acb7ae6",
       "event_ids": [
         "evt_20260813_6f5acb7ae6"
+      ],
+      "source_ids": [
+        "src_us_doe_news"
+      ]
+    },
+    "clu_e77eb243ad": {
+      "primary_event_id": "evt_20261218_8e806e9bca",
+      "event_ids": [
+        "evt_20261218_8e806e9bca"
+      ],
+      "source_ids": [
+        "src_us_doe_news"
+      ]
+    },
+    "clu_0b66a001d0": {
+      "primary_event_id": "evt_20261218_6f5acb7ae6",
+      "event_ids": [
+        "evt_20261218_6f5acb7ae6"
       ],
       "source_ids": [
         "src_us_doe_news"
