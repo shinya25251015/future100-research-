@@ -423,7 +423,9 @@
     "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-09": "clu_45b2595646",
     "https://nasa.gov/image-article/northern-coalsack-nebula": "clu_44ae8760de",
     "https://nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control": "clu_40790d84c5",
-    "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles": "clu_f73ac1f628"
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles": "clu_f73ac1f628",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863": "clu_799510acd0",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852": "clu_b3611a3858"
   },
   "by_hash": {
     "98cdd2bd92cc3d961f782c09b6ab2e0f91df2e5cadeae9151c79c0b32eae7528": "clu_78afdcae23",
@@ -849,7 +851,9 @@
     "3ef065e82a3e02ca0200dbe2f9f2918d649b79338e7dd1decd7c2b5e792ed67b": "clu_45b2595646",
     "ce02fc66e8f94933073ba483932cb3505ed83ef62c7cc546a87c838be35912ec": "clu_44ae8760de",
     "7b787b37b435c314db2fe0225e8314e1aa5fc18171eed57260900c3c9ed15a4d": "clu_40790d84c5",
-    "9bafe3abd7f1825f71b7f7c79e1c7e3675a65ddff7bf8ee00d2c18bea8052931": "clu_f73ac1f628"
+    "9bafe3abd7f1825f71b7f7c79e1c7e3675a65ddff7bf8ee00d2c18bea8052931": "clu_f73ac1f628",
+    "13028b4e6edf3a1424bd560179e431044580cbdf7a2326ec0531684d844687cf": "clu_799510acd0",
+    "3dcbb6f23d0f45f0ffb87577d02b90612c21afe9f136d900e610ac594f6e9c7c": "clu_b3611a3858"
   },
   "by_key": {
     "samsung electronics::samsung to showcase new kitchen lineup aimed at easing everyday tasks at ces 2027::2026-12-17": "clu_78afdcae23",
@@ -1275,7 +1279,9 @@
     "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-09: 211,155.024 gwh::2026-12-17": "clu_45b2595646",
     "nasa::northern coalsack nebula::2026-12-17": "clu_44ae8760de",
     "nasa::nasa leaders, gene kranz to discuss moon base mission control::2026-12-17": "clu_40790d84c5",
-    "nasa::curiosity blog, sols 5097–5103: flaky layers and a sprinkling of dark pebbles::2026-12-17": "clu_f73ac1f628"
+    "nasa::curiosity blog, sols 5097–5103: flaky layers and a sprinkling of dark pebbles::2026-12-17": "clu_f73ac1f628",
+    "european commission::commission approves boston scientific's acquisition of penumbra, subject to conditions::2026-12-17": "clu_799510acd0",
+    "european commission::commission updates eu steel tariff quota distribution::2026-12-17": "clu_b3611a3858"
   },
   "clusters": {
     "clu_78afdcae23": {
@@ -5092,6 +5098,24 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_799510acd0": {
+      "primary_event_id": "evt_20261219_13028b4e6e",
+      "event_ids": [
+        "evt_20261219_13028b4e6e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_b3611a3858": {
+      "primary_event_id": "evt_20261219_3dcbb6f23d",
+      "event_ids": [
+        "evt_20261219_3dcbb6f23d"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

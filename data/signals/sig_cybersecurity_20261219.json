@@ -1,0 +1,64 @@
+{
+  "window_id": "sig_cybersecurity_20261219",
+  "as_of": "2026-12-19T00:52:27Z",
+  "window": {
+    "start": "2026-12-13",
+    "end": "2026-12-19",
+    "baseline_start": "2026-11-15",
+    "baseline_end": "2026-12-12"
+  },
+  "topic": {
+    "label": "サイバーセキュリティ",
+    "keywords": [
+      "cybersecurity",
+      "cyber security",
+      "ransomware",
+      "zero trust",
+      "サイバー攻撃",
+      "サイバーセキュリティ"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_cybersecurity"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 9,
+      "baseline_count": 6.5,
+      "event_ids": [
+        "evt_20261214_26d4f6f6e2",
+        "evt_20261214_c29c31ce04",
+        "evt_20261215_dcfe0742b1",
+        "evt_20261215_164f294704",
+        "evt_20261215_1aafe8a134",
+        "evt_20261215_75f037cb01",
+        "evt_20261216_22fd95cefe",
+        "evt_20261219_0d3c78b552",
+        "evt_20261219_9c2e9a1b2d"
+      ],
+      "delta_ratio": 0.385
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 1,
+    "distinct_regions": 1,
+    "score": 26.7,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}
