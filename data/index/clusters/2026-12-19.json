@@ -7,7 +7,8 @@
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-18&tenor=10%E5%B9%B4": "clu_5d0eac65ee",
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-18&tenor=2%E5%B9%B4": "clu_33f726b7d1",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-17&series=tot_pub_debt_out_amt": "clu_9c3502aedf",
-    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-17&series=debt_held_public_amt": "clu_ae67094365"
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-17&series=debt_held_public_amt": "clu_ae67094365",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": "clu_e27cf8b8c4"
   },
   "by_hash": {
     "1e42dff7a6815ef0d2e6fe93103e6ad08dcac3ea16b221498f4eae85512f0c97": "clu_17bcd2eec9",
@@ -17,7 +18,8 @@
     "c86c7973777275bb236759edf660c2bd05381731140a98ff7ce259041bf8c7eb": "clu_5d0eac65ee",
     "268433b881f55ba3423a88a47a18b26362b6927b3fbf496e86fe76e68f670379": "clu_33f726b7d1",
     "c3ea17cad0a823adfd6beb78b54caf5844b37764cf407dfa51d1b8a4c449f92a": "clu_9c3502aedf",
-    "d3e84ee1b71f26f0ab9a9112cb5b8ec49639102212f3b522aa098f96bfb43d8e": "clu_ae67094365"
+    "d3e84ee1b71f26f0ab9a9112cb5b8ec49639102212f3b522aa098f96bfb43d8e": "clu_ae67094365",
+    "2528d4a6e0879da64704164ad02940e080d623c3010836185d7af6c4d8917753": "clu_e27cf8b8c4"
   },
   "by_key": {
     "u.s. department of the treasury::米国債利回り 5年 2026-12-18: 4.82 %::2026-12-19": "clu_17bcd2eec9",
@@ -27,7 +29,8 @@
     "u.s. department of the treasury::米国債利回り 10年 2026-12-18: 4.98 %::2026-12-19": "clu_5d0eac65ee",
     "u.s. department of the treasury::米国債利回り 2年 2026-12-18: 4.81 %::2026-12-19": "clu_33f726b7d1",
     "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-17: 40,859,375,553,777.727 usd::2026-12-19": "clu_9c3502aedf",
-    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-17: 33,079,510,784,784.59 usd::2026-12-19": "clu_ae67094365"
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-17: 33,079,510,784,784.59 usd::2026-12-19": "clu_ae67094365",
+    "european commission::statement by president von der leyen on the attacks by russia on commercial vessels in the black sea::2026-12-19": "clu_e27cf8b8c4"
   },
   "clusters": {
     "clu_17bcd2eec9": {
@@ -100,6 +103,15 @@
       ],
       "source_ids": [
         "src_us_treasury_debt"
+      ]
+    },
+    "clu_e27cf8b8c4": {
+      "primary_event_id": "evt_20261219_2528d4a6e0",
+      "event_ids": [
+        "evt_20261219_2528d4a6e0"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }
