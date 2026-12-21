@@ -1,0 +1,59 @@
+{
+  "window_id": "sig_quantum_20261221",
+  "as_of": "2026-12-21T00:37:10Z",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "baseline_start": "2026-11-17",
+    "baseline_end": "2026-12-14"
+  },
+  "topic": {
+    "label": "量子",
+    "keywords": [
+      "quantum computing",
+      "quantum computer",
+      "qubit",
+      "quantum processor",
+      "量子コンピュータ",
+      "量子計算"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_quantum"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 9,
+      "baseline_count": 10.25,
+      "event_ids": [
+        "evt_20261215_48a9770676",
+        "evt_20261215_f28e6e4807",
+        "evt_20261216_fa3e1da131",
+        "evt_20261216_8b492626b8",
+        "evt_20261218_5773c274e4",
+        "evt_20261218_cc04909f37",
+        "evt_20261218_30c492e88c",
+        "evt_20261219_8d88e6a205",
+        "evt_20261219_429956e846"
+      ],
+      "delta_ratio": -0.122
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}

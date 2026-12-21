@@ -49,7 +49,8 @@
     "https://federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human": "clu_afef836e8b",
     "https://federalregister.gov/documents/2026/12/21/2026-25951/foreign-trade-zone-ftz-265-notification-of-proposed-production-activity-unimacts-company-steel-tubes": "clu_a1b2a06f75",
     "https://federalregister.gov/documents/2026/12/21/2026-25948/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-new-jersey": "clu_873cc312f8",
-    "https://federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological": "clu_562f8812ec"
+    "https://federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological": "clu_562f8812ec",
+    "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser": "clu_08efced6a0"
   },
   "by_hash": {
     "5224a65f3157507af2419dd9e8289fd6e5a445136d9625de126e75a09686af38": "clu_92b0522bbf",
@@ -101,7 +102,8 @@
     "d1dfe5fcc624b93f5f05bf3b312e6a1a70878ea651269ee73f2a38dafdc9888c": "clu_afef836e8b",
     "bdedf9a89f5d7f9b531d10c7c541d74f3306ed5ae3db769991419d4cd8be3294": "clu_a1b2a06f75",
     "7f25d0168c45e29c37e129670d67dc4111d0d4e45c5cc76d337b69e052df5cb1": "clu_873cc312f8",
-    "9c1d7fcad8ebf9d2a405e59a2d6ca7473360586fea5e853618fef5023099c9c0": "clu_562f8812ec"
+    "9c1d7fcad8ebf9d2a405e59a2d6ca7473360586fea5e853618fef5023099c9c0": "clu_562f8812ec",
+    "4cf30c262f35ab0372286cb34ade3132f0c951fa1b1be766c26e95b3cf198057": "clu_08efced6a0"
   },
   "by_key": {
     "office of the federal register::certain wireless communication devices and components thereof; notice of a commission determination to review in part a final initial determination finding no violation; commission final determination finding no violation of section 337; termination of the investigation::2026-12-21": "clu_92b0522bbf",
@@ -153,7 +155,8 @@
     "office of the federal register::recommendations to reduce the risk of transmission of disease agents associated with sepsis by human cells, tissues, and cellular and tissue-based products (hct/ps); guidance for industry; availability::2026-12-21": "clu_afef836e8b",
     "office of the federal register::foreign-trade zone (ftz) 265, notification of proposed production activity; unimacts company; (steel tubes and tube splices); conroe, texas::2026-12-21": "clu_a1b2a06f75",
     "office of the federal register::administrative declaration of an economic injury disaster for the state of new jersey::2026-12-21": "clu_873cc312f8",
-    "office of the federal register::responsibilities of sponsors and investigators for clinical investigations of drugs and biological products::2026-12-21": "clu_562f8812ec"
+    "office of the federal register::responsibilities of sponsors and investigators for clinical investigations of drugs and biological products::2026-12-21": "clu_562f8812ec",
+    "samsung electronics::samsung unveils ‘the first look 2027’ teaser::2026-12-21": "clu_08efced6a0"
   },
   "clusters": {
     "clu_92b0522bbf": {
@@ -604,6 +607,15 @@
       ],
       "source_ids": [
         "src_us_federal_register"
+      ]
+    },
+    "clu_08efced6a0": {
+      "primary_event_id": "evt_20261221_4cf30c262f",
+      "event_ids": [
+        "evt_20261221_4cf30c262f"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
       ]
     }
   }

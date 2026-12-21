@@ -1,0 +1,70 @@
+{
+  "window_id": "sig_critical_minerals_20261221",
+  "as_of": "2026-12-21T00:37:10Z",
+  "window": {
+    "start": "2026-12-15",
+    "end": "2026-12-21",
+    "baseline_start": "2026-11-17",
+    "baseline_end": "2026-12-14"
+  },
+  "topic": {
+    "label": "重要鉱物・資源",
+    "keywords": [
+      "rare earth",
+      "critical mineral",
+      "lithium supply",
+      "gallium",
+      "germanium",
+      "copper supply",
+      "レアアース",
+      "重要鉱物",
+      "資源確保"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_critical_minerals"
+  },
+  "counts": [
+    {
+      "signal_type": "new_standard",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261215_4fba2f3def"
+      ]
+    },
+    {
+      "signal_type": "paper",
+      "count": 4,
+      "baseline_count": 2.0,
+      "event_ids": [
+        "evt_20261215_4fba2f3def",
+        "evt_20261218_c90f86eabd",
+        "evt_20261218_b35e5b3db6",
+        "evt_20261219_b22b0e9535"
+      ],
+      "delta_ratio": 1.0
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 1,
+    "distinct_regions": 1,
+    "score": 26.7,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}

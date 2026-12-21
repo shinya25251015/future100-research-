@@ -8,7 +8,10 @@
     "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-18&tenor=2%E5%B9%B4": "clu_33f726b7d1",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-17&series=tot_pub_debt_out_amt": "clu_9c3502aedf",
     "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-17&series=debt_held_public_amt": "clu_ae67094365",
-    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": "clu_e27cf8b8c4"
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887": "clu_e27cf8b8c4",
+    "https://spectrum.ieee.org/california-deepfake-law": "clu_2705dde0b3",
+    "https://nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data": "clu_74edbde66a",
+    "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph": "clu_6ae976751f"
   },
   "by_hash": {
     "1e42dff7a6815ef0d2e6fe93103e6ad08dcac3ea16b221498f4eae85512f0c97": "clu_17bcd2eec9",
@@ -19,7 +22,10 @@
     "268433b881f55ba3423a88a47a18b26362b6927b3fbf496e86fe76e68f670379": "clu_33f726b7d1",
     "c3ea17cad0a823adfd6beb78b54caf5844b37764cf407dfa51d1b8a4c449f92a": "clu_9c3502aedf",
     "d3e84ee1b71f26f0ab9a9112cb5b8ec49639102212f3b522aa098f96bfb43d8e": "clu_ae67094365",
-    "2528d4a6e0879da64704164ad02940e080d623c3010836185d7af6c4d8917753": "clu_e27cf8b8c4"
+    "2528d4a6e0879da64704164ad02940e080d623c3010836185d7af6c4d8917753": "clu_e27cf8b8c4",
+    "6ce43042a1b66d5f512ae293645598907830dec49f494a9632e21abecc27ce56": "clu_2705dde0b3",
+    "630ee9bd7f774a084e4928931f09efae5a0ba9a06ec20bd1e8eda6e074dc404d": "clu_74edbde66a",
+    "09d944db08fd0f2250d7bec1a68f1350618bac28725630aa6617bb97d6604915": "clu_6ae976751f"
   },
   "by_key": {
     "u.s. department of the treasury::米国債利回り 5年 2026-12-18: 4.82 %::2026-12-19": "clu_17bcd2eec9",
@@ -30,7 +36,10 @@
     "u.s. department of the treasury::米国債利回り 2年 2026-12-18: 4.81 %::2026-12-19": "clu_33f726b7d1",
     "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-17: 40,859,375,553,777.727 usd::2026-12-19": "clu_9c3502aedf",
     "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-17: 33,079,510,784,784.59 usd::2026-12-19": "clu_ae67094365",
-    "european commission::statement by president von der leyen on the attacks by russia on commercial vessels in the black sea::2026-12-19": "clu_e27cf8b8c4"
+    "european commission::statement by president von der leyen on the attacks by russia on commercial vessels in the black sea::2026-12-19": "clu_e27cf8b8c4",
+    "ieee::california compels big tech to label media to reveal deepfakes::2026-12-19": "clu_2705dde0b3",
+    "nasa::tilt-wing test rig test 1 (twtr1) performance data::2026-12-19": "clu_74edbde66a",
+    "nasa::apod: 2026 december 19 – pinhole panorama solargraph::2026-12-19": "clu_6ae976751f"
   },
   "clusters": {
     "clu_17bcd2eec9": {
@@ -112,6 +121,33 @@
       ],
       "source_ids": [
         "src_eu_commission_press"
+      ]
+    },
+    "clu_2705dde0b3": {
+      "primary_event_id": "evt_20261221_6ce43042a1",
+      "event_ids": [
+        "evt_20261221_6ce43042a1"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_74edbde66a": {
+      "primary_event_id": "evt_20261221_630ee9bd7f",
+      "event_ids": [
+        "evt_20261221_630ee9bd7f"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_6ae976751f": {
+      "primary_event_id": "evt_20261221_09d944db08",
+      "event_ids": [
+        "evt_20261221_09d944db08"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
