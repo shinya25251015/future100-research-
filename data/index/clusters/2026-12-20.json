@@ -1,15 +1,21 @@
 {
   "by_url": {
     "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889": "clu_38692f3ca8",
-    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets": "clu_f0e0341926"
+    "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets": "clu_f0e0341926",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2884": "clu_7233119d89",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881": "clu_43e17e295f"
   },
   "by_hash": {
     "3a824be99385555c888758d822210b3cd0205c2de2c5f08ae1d042d88d41ef7b": "clu_38692f3ca8",
-    "cf037f974381282c238ad13167c8350338dfa46608eae72ad427942ea75ae0d8": "clu_f0e0341926"
+    "cf037f974381282c238ad13167c8350338dfa46608eae72ad427942ea75ae0d8": "clu_f0e0341926",
+    "92d8a00323fff2201f6d7952fb2990630a70020278acc091ab2b95cffaaab3f1": "clu_7233119d89",
+    "2fe029352a4cc3f31a503e7b227bfef03cb917e7ff0a418891a7ddfb23c01569": "clu_43e17e295f"
   },
   "by_key": {
     "european commission::jordan: joint statement by hr/vp kallas and commissioners suica and lahbib on latest executions::2026-12-20": "clu_38692f3ca8",
-    "nasa::apod: 2026 december 20 – solstice: a year of california sunsets::2026-12-20": "clu_f0e0341926"
+    "nasa::apod: 2026 december 20 – solstice: a year of california sunsets::2026-12-20": "clu_f0e0341926",
+    "european commission::commission unconditionally approves toyota's acquisition of joint control of cellcentric alongside daimler truck and volvo::2026-12-20": "clu_7233119d89",
+    "european commission::commission clears €3 billion french compensation for la poste's three public service missions under state aid rules::2026-12-20": "clu_43e17e295f"
   },
   "clusters": {
     "clu_38692f3ca8": {
@@ -28,6 +34,24 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_7233119d89": {
+      "primary_event_id": "evt_20261222_92d8a00323",
+      "event_ids": [
+        "evt_20261222_92d8a00323"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_43e17e295f": {
+      "primary_event_id": "evt_20261222_2fe029352a",
+      "event_ids": [
+        "evt_20261222_2fe029352a"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

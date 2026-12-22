@@ -1,0 +1,84 @@
+{
+  "window_id": "sig_semiconductor_20261222",
+  "as_of": "2026-12-22T02:49:33Z",
+  "window": {
+    "start": "2026-12-16",
+    "end": "2026-12-22",
+    "baseline_start": "2026-11-18",
+    "baseline_end": "2026-12-15"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "new_standard",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261222_a113146c6d"
+      ]
+    },
+    {
+      "signal_type": "paper",
+      "count": 13,
+      "baseline_count": 23.25,
+      "event_ids": [
+        "evt_20261216_3ed4d3b943",
+        "evt_20261216_846e4467bd",
+        "evt_20261218_a160987293",
+        "evt_20261218_c90f86eabd",
+        "evt_20261218_21b48a79fd",
+        "evt_20261219_e43bfbd3d4",
+        "evt_20261219_ec7e98fed3",
+        "evt_20261219_0d295bf3f5",
+        "evt_20261219_6817eeec12",
+        "evt_20261219_b22b0e9535",
+        "evt_20261219_a7cea16e2a",
+        "evt_20261222_6dc86aa676",
+        "evt_20261222_eb8ab35b87"
+      ],
+      "delta_ratio": -0.441
+    },
+    {
+      "signal_type": "patent",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261222_a113146c6d"
+      ]
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}

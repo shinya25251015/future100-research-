@@ -1,0 +1,142 @@
+{
+  "by_url": {
+    "http://boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm": "clu_81ccc21850",
+    "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j": "clu_6996f99514",
+    "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion": "clu_5c22af7718",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=3%E3%81%8B%E6%9C%88": "clu_056eea6c3f",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=10%E5%B9%B4": "clu_7ab5fd3d9d",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=30%E5%B9%B4": "clu_28a20bad1f",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=20%E5%B9%B4": "clu_496fbf0bff",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=2%E5%B9%B4": "clu_11f22b5dfc",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-21&tenor=5%E5%B9%B4": "clu_6092550aac",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-18&series=tot_pub_debt_out_amt": "clu_24f7b772ac",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-18&series=debt_held_public_amt": "clu_a6887ad752"
+  },
+  "by_hash": {
+    "c57a87f9628185e16b2cd6f0da6c4c53b6bd3a34a26ae5b3617b03aafb4cc5ec": "clu_81ccc21850",
+    "148d9bf8b5eab650f7271b9fd148391111149d17d06dc6ab7a8b8dfa34ba2f3c": "clu_6996f99514",
+    "e07bd7091a08340189e1ddd3aa0a323dc565ac08c777c044293f14eefb467258": "clu_5c22af7718",
+    "eb0cd628a841c715a2908043a4f227a240621a53c8e8c4c9efd1fbe70bbc6543": "clu_056eea6c3f",
+    "972d4661e34e771cf809e55ee13ab47bf26c5ff562d22b78c58bc1a77833d854": "clu_7ab5fd3d9d",
+    "675ad55a2bc7f2477df2fe7764a15e89b1e6fa86f544a72dcbee35de4470aab7": "clu_28a20bad1f",
+    "117eb2a952cf3874b11bdb17ba4beaa15c4203eb94377a651c0dfbb9caffd546": "clu_496fbf0bff",
+    "82d3b5c0467d25cbd140b228df6303f0719a3d0667c297bd30a36f98f1530eff": "clu_11f22b5dfc",
+    "68f60b756b7ecc5cc992f4312ffa0e347e4072e02d02a784866563de850da0a3": "clu_6092550aac",
+    "5940df5e715546627cbe62ef77d1afa3ce834625607633e65e8e694290e94408": "clu_24f7b772ac",
+    "5a0c18b52e71dc39c54de3db2f0355ec17ff72b9929a7806cfece2cb553e0512": "clu_a6887ad752"
+  },
+  "by_key": {
+    "日本銀行::営業毎旬報告(12月20日現在)::2026-12-22": "clu_81ccc21850",
+    "samsung electronics::samsung unveils new soundbar lineup ahead of ces 2027, led by flagship hw-q1000j::2026-12-22": "clu_6996f99514",
+    "samsung electronics::[editorial] trust: the foundation of a true ai companion::2026-12-22": "clu_5c22af7718",
+    "u.s. department of the treasury::米国債利回り 3か月 2026-12-21: 4.45 %::2026-12-22": "clu_056eea6c3f",
+    "u.s. department of the treasury::米国債利回り 10年 2026-12-21: 5.02 %::2026-12-22": "clu_7ab5fd3d9d",
+    "u.s. department of the treasury::米国債利回り 30年 2026-12-21: 5.41 %::2026-12-22": "clu_28a20bad1f",
+    "u.s. department of the treasury::米国債利回り 20年 2026-12-21: 5.44 %::2026-12-22": "clu_496fbf0bff",
+    "u.s. department of the treasury::米国債利回り 2年 2026-12-21: 4.86 %::2026-12-22": "clu_11f22b5dfc",
+    "u.s. department of the treasury::米国債利回り 5年 2026-12-21: 4.86 %::2026-12-22": "clu_6092550aac",
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-18: 40,858,694,366,824.344 usd::2026-12-22": "clu_24f7b772ac",
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-18: 33,077,443,155,335.102 usd::2026-12-22": "clu_a6887ad752"
+  },
+  "clusters": {
+    "clu_81ccc21850": {
+      "primary_event_id": "evt_20261222_c57a87f962",
+      "event_ids": [
+        "evt_20261222_c57a87f962"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_6996f99514": {
+      "primary_event_id": "evt_20261222_148d9bf8b5",
+      "event_ids": [
+        "evt_20261222_148d9bf8b5"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
+      ]
+    },
+    "clu_5c22af7718": {
+      "primary_event_id": "evt_20261222_e07bd7091a",
+      "event_ids": [
+        "evt_20261222_e07bd7091a"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
+      ]
+    },
+    "clu_056eea6c3f": {
+      "primary_event_id": "evt_20261222_eb0cd628a8",
+      "event_ids": [
+        "evt_20261222_eb0cd628a8"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_7ab5fd3d9d": {
+      "primary_event_id": "evt_20261222_972d4661e3",
+      "event_ids": [
+        "evt_20261222_972d4661e3"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_28a20bad1f": {
+      "primary_event_id": "evt_20261222_675ad55a2b",
+      "event_ids": [
+        "evt_20261222_675ad55a2b"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_496fbf0bff": {
+      "primary_event_id": "evt_20261222_117eb2a952",
+      "event_ids": [
+        "evt_20261222_117eb2a952"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_11f22b5dfc": {
+      "primary_event_id": "evt_20261222_82d3b5c046",
+      "event_ids": [
+        "evt_20261222_82d3b5c046"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_6092550aac": {
+      "primary_event_id": "evt_20261222_68f60b756b",
+      "event_ids": [
+        "evt_20261222_68f60b756b"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_24f7b772ac": {
+      "primary_event_id": "evt_20261222_5940df5e71",
+      "event_ids": [
+        "evt_20261222_5940df5e71"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    },
+    "clu_a6887ad752": {
+      "primary_event_id": "evt_20261222_5a0c18b52e",
+      "event_ids": [
+        "evt_20261222_5a0c18b52e"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    }
+  }
+}

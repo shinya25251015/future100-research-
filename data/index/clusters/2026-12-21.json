@@ -50,7 +50,399 @@
     "https://federalregister.gov/documents/2026/12/21/2026-25951/foreign-trade-zone-ftz-265-notification-of-proposed-production-activity-unimacts-company-steel-tubes": "clu_a1b2a06f75",
     "https://federalregister.gov/documents/2026/12/21/2026-25948/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-new-jersey": "clu_873cc312f8",
     "https://federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological": "clu_562f8812ec",
-    "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser": "clu_08efced6a0"
+    "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser": "clu_08efced6a0",
+    "https://federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": "clu_3fdd133f3a",
+    "https://arxiv.org/abs/2612.29977": "clu_c2654b0e51",
+    "https://arxiv.org/abs/2612.29622": "clu_3f358f85e9",
+    "https://arxiv.org/abs/2612.30707": "clu_50550bff0a",
+    "https://arxiv.org/abs/2612.30189": "clu_498f583266",
+    "https://arxiv.org/abs/2612.31009": "clu_20964c4fcb",
+    "https://arxiv.org/abs/2612.30585": "clu_454119d6ad",
+    "https://arxiv.org/abs/2612.30082": "clu_652ba7fe5b",
+    "https://arxiv.org/abs/2612.29976": "clu_cdc1e567b9",
+    "https://arxiv.org/abs/2612.30927": "clu_d483eada7a",
+    "https://arxiv.org/abs/2612.29598": "clu_ca34893618",
+    "https://arxiv.org/abs/2612.30188": "clu_94e99acd84",
+    "https://arxiv.org/abs/2612.30583": "clu_e792170d28",
+    "https://arxiv.org/abs/2612.31111": "clu_fd04ad0285",
+    "https://arxiv.org/abs/2612.29963": "clu_aa2aa0d175",
+    "https://arxiv.org/abs/2612.30244": "clu_900f6cee84",
+    "https://arxiv.org/abs/2612.31107": "clu_ae7af67504",
+    "https://arxiv.org/abs/2612.30611": "clu_a1a2c6f9cf",
+    "https://arxiv.org/abs/2606.24874": "clu_ba697f1326",
+    "https://arxiv.org/abs/2612.29854": "clu_b5a944e6e5",
+    "https://arxiv.org/abs/2612.30950": "clu_7e09327fd8",
+    "https://arxiv.org/abs/2612.30343": "clu_677d3c94ea",
+    "https://arxiv.org/abs/2612.30616": "clu_7dc3c01708",
+    "https://arxiv.org/abs/2612.30148": "clu_d20946329e",
+    "https://arxiv.org/abs/2612.29610": "clu_19cb9fb65b",
+    "https://arxiv.org/abs/2612.31278": "clu_1dd2e00d3f",
+    "https://arxiv.org/abs/2612.29840": "clu_1fd7cd5b03",
+    "https://arxiv.org/abs/2612.30933": "clu_9a35c012b2",
+    "https://arxiv.org/abs/2612.30158": "clu_972bd1f451",
+    "https://arxiv.org/abs/2612.30756": "clu_a59d3f3a82",
+    "https://arxiv.org/abs/2612.29911": "clu_68af0b8a53",
+    "https://arxiv.org/abs/2612.30258": "clu_914aa24807",
+    "https://arxiv.org/abs/2612.29859": "clu_d9d175f969",
+    "https://arxiv.org/abs/2612.30558": "clu_9e55d56ba1",
+    "https://arxiv.org/abs/2612.30959": "clu_af65fe4604",
+    "https://arxiv.org/abs/2612.29910": "clu_b91796ea02",
+    "https://arxiv.org/abs/2612.31082": "clu_3a5652ed82",
+    "https://arxiv.org/abs/2612.30324": "clu_f296bc72a0",
+    "https://arxiv.org/abs/2612.30217": "clu_64e6255da1",
+    "https://arxiv.org/abs/2612.30315": "clu_72cd87daf3",
+    "https://arxiv.org/abs/2612.29747": "clu_16943ffa20",
+    "https://arxiv.org/abs/2612.30153": "clu_6154e087f6",
+    "https://arxiv.org/abs/2612.29966": "clu_0092e50673",
+    "https://arxiv.org/abs/2511.18434": "clu_b64c25d2b4",
+    "https://arxiv.org/abs/2411.13326": "clu_aa23c0786e",
+    "https://arxiv.org/abs/2612.29567": "clu_7425ca279f",
+    "https://arxiv.org/abs/2612.29723": "clu_1333d6fb22",
+    "https://arxiv.org/abs/2612.30455": "clu_b498e227ac",
+    "https://arxiv.org/abs/2612.30825": "clu_b2a1460a5d",
+    "https://arxiv.org/abs/2612.31005": "clu_3dec602112",
+    "https://arxiv.org/abs/2605.08297": "clu_fb6b246766",
+    "https://arxiv.org/abs/2612.29946": "clu_be3d92cf6b",
+    "https://arxiv.org/abs/2612.29798": "clu_0dc1ce83d4",
+    "https://arxiv.org/abs/2612.31030": "clu_8817b05d55",
+    "https://arxiv.org/abs/2612.30095": "clu_e6faea20c1",
+    "https://arxiv.org/abs/2612.30657": "clu_ee1bee6833",
+    "https://arxiv.org/abs/2612.30481": "clu_1476eb4c89",
+    "https://arxiv.org/abs/2612.29957": "clu_d69bec5206",
+    "https://arxiv.org/abs/2612.29481": "clu_9fb354e7c5",
+    "https://arxiv.org/abs/2612.29656": "clu_0409418a0e",
+    "https://arxiv.org/abs/2612.30702": "clu_821f0ed006",
+    "https://arxiv.org/abs/2612.10454": "clu_c946818f12",
+    "https://arxiv.org/abs/2606.22314": "clu_183b679d02",
+    "https://arxiv.org/abs/2512.17920": "clu_0a2319708e",
+    "https://arxiv.org/abs/2612.24667": "clu_1d7ad45893",
+    "https://arxiv.org/abs/2612.30548": "clu_ada62fbd66",
+    "https://arxiv.org/abs/2612.30972": "clu_c5f7dc8e98",
+    "https://arxiv.org/abs/2612.30830": "clu_1a24a70c56",
+    "https://arxiv.org/abs/2612.31275": "clu_179bb4337b",
+    "http://boj.or.jp/about/press/kaiken_2026/kk261221a.pdf": "clu_1122c9730c",
+    "https://arxiv.org/abs/2612.30989": "clu_317abbb87c",
+    "https://arxiv.org/abs/2612.29823": "clu_86d5d6d37b",
+    "https://arxiv.org/abs/2612.29467": "clu_acc746509a",
+    "https://arxiv.org/abs/2606.24453": "clu_c9719c253f",
+    "https://arxiv.org/abs/2612.30682": "clu_a2b5107d83",
+    "https://arxiv.org/abs/2612.31028": "clu_449c1c60e2",
+    "https://arxiv.org/abs/2612.30271": "clu_83e555d72f",
+    "https://arxiv.org/abs/2612.29746": "clu_4a775839ec",
+    "https://arxiv.org/abs/2612.30774": "clu_60882cb849",
+    "https://arxiv.org/abs/2612.30480": "clu_2e2fbe6664",
+    "https://arxiv.org/abs/2612.31206": "clu_81fd4faa14",
+    "https://arxiv.org/abs/2612.29998": "clu_41880cf3ec",
+    "https://arxiv.org/abs/2608.04926": "clu_2ff71d9b55",
+    "https://arxiv.org/abs/2604.20791": "clu_02561c6189",
+    "https://arxiv.org/abs/2612.30496": "clu_dc14e2a95e",
+    "https://arxiv.org/abs/2612.29678": "clu_412ef99452",
+    "https://arxiv.org/abs/2612.31279": "clu_03f590cbf0",
+    "https://arxiv.org/abs/2612.29847": "clu_7771e4cc91",
+    "https://arxiv.org/abs/2612.30370": "clu_a18ddd3410",
+    "https://arxiv.org/abs/2612.31262": "clu_f8bcf61efa",
+    "https://arxiv.org/abs/2612.29581": "clu_5ce73dfe02",
+    "https://arxiv.org/abs/2612.31089": "clu_41a5386f5c",
+    "https://arxiv.org/abs/2612.30799": "clu_945e41c2f0",
+    "https://arxiv.org/abs/2612.30439": "clu_6fd33b57c3",
+    "https://arxiv.org/abs/2612.31265": "clu_dd5484fa96",
+    "https://arxiv.org/abs/2612.30146": "clu_9cfebd2f13",
+    "https://arxiv.org/abs/2605.15513": "clu_4532117ba5",
+    "https://arxiv.org/abs/2612.30194": "clu_bfc5029e85",
+    "https://arxiv.org/abs/2612.30544": "clu_8e9b881f02",
+    "https://arxiv.org/abs/2612.29992": "clu_01d1da3483",
+    "https://arxiv.org/abs/2602.20971": "clu_8e2492c2af",
+    "https://arxiv.org/abs/2612.30670": "clu_e9804a6192",
+    "https://arxiv.org/abs/2612.30720": "clu_e1650d1e2a",
+    "http://boj.or.jp/research/imes/dps/dps261221b.htm": "clu_9085b25978",
+    "https://arxiv.org/abs/2612.30787": "clu_d4e44679fd",
+    "https://arxiv.org/abs/2612.30551": "clu_ff728c60c9",
+    "https://arxiv.org/abs/2612.29785": "clu_e7880beb85",
+    "https://arxiv.org/abs/2612.30579": "clu_f97051701a",
+    "https://arxiv.org/abs/2612.31313": "clu_4b2d0e90e8",
+    "https://arxiv.org/abs/2612.30715": "clu_e2d1775274",
+    "https://arxiv.org/abs/2612.30761": "clu_6a90150313",
+    "https://arxiv.org/abs/2612.29960": "clu_d6984d224f",
+    "https://arxiv.org/abs/2612.10198": "clu_083190fb5d",
+    "https://arxiv.org/abs/2612.30065": "clu_3a788aa53e",
+    "https://arxiv.org/abs/2612.29950": "clu_05f4b93753",
+    "https://arxiv.org/abs/2612.30296": "clu_de4f9032cc",
+    "https://arxiv.org/abs/2612.31081": "clu_422dd6dd9d",
+    "https://arxiv.org/abs/2612.30112": "clu_b7763dc01f",
+    "https://arxiv.org/abs/2612.30751": "clu_1fb59e284e",
+    "https://arxiv.org/abs/2612.29676": "clu_e1378a9705",
+    "https://arxiv.org/abs/2612.30709": "clu_22f0223c6e",
+    "https://arxiv.org/abs/2612.29955": "clu_43047eda6d",
+    "https://arxiv.org/abs/2612.29495": "clu_20bba90401",
+    "https://arxiv.org/abs/2612.30254": "clu_86929e89d9",
+    "https://arxiv.org/abs/2612.29811": "clu_b202390054",
+    "https://arxiv.org/abs/2612.29807": "clu_e9247a9b8c",
+    "https://arxiv.org/abs/2612.29701": "clu_90921ebbb5",
+    "https://arxiv.org/abs/2612.30330": "clu_f42329f094",
+    "https://arxiv.org/abs/2612.30988": "clu_40bcb7d655",
+    "http://boj.or.jp/about/recruit/rec261221a.htm": "clu_e08b5110d0",
+    "https://arxiv.org/abs/2612.30297": "clu_7ace8c5777",
+    "https://arxiv.org/abs/2612.29698": "clu_25627971f7",
+    "https://arxiv.org/abs/2612.29914": "clu_e66bb2fdb1",
+    "https://arxiv.org/abs/2612.29995": "clu_a9b18bb8ca",
+    "https://arxiv.org/abs/2612.30442": "clu_6fe844b10d",
+    "https://arxiv.org/abs/2612.30322": "clu_e18505f73c",
+    "https://arxiv.org/abs/2612.30213": "clu_a8f80c78be",
+    "https://arxiv.org/abs/2612.29952": "clu_9aa7b44ad7",
+    "https://arxiv.org/abs/2612.30295": "clu_7f8f0416e2",
+    "https://arxiv.org/abs/2612.30831": "clu_0b3a1a4654",
+    "https://arxiv.org/abs/2602.10161": "clu_af6c83ad19",
+    "https://arxiv.org/abs/2612.30827": "clu_cf7714016a",
+    "https://arxiv.org/abs/2612.30717": "clu_32e1cd09ac",
+    "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2893": "clu_16a11b177b",
+    "https://arxiv.org/abs/2608.10567": "clu_2160f78365",
+    "https://arxiv.org/abs/2612.29920": "clu_3bcc23b309",
+    "https://arxiv.org/abs/2608.08139": "clu_d1dd4dea28",
+    "https://arxiv.org/abs/2612.30186": "clu_fec8b1db9d",
+    "https://arxiv.org/abs/2612.30726": "clu_5a12591417",
+    "https://arxiv.org/abs/2612.30580": "clu_6498ba055a",
+    "https://arxiv.org/abs/2612.30071": "clu_9e0ce64d92",
+    "https://arxiv.org/abs/2508.03734": "clu_0ee5d09647",
+    "https://arxiv.org/abs/2612.31169": "clu_984ab724dd",
+    "https://arxiv.org/abs/2612.30575": "clu_349d963cc0",
+    "https://arxiv.org/abs/2612.29764": "clu_98bb45de2c",
+    "https://arxiv.org/abs/2612.30770": "clu_74b29ffbbe",
+    "https://arxiv.org/abs/2606.00931": "clu_0c0152733d",
+    "https://arxiv.org/abs/2612.29792": "clu_91cbd98fa4",
+    "https://arxiv.org/abs/2612.30384": "clu_5bb0b7fd84",
+    "https://arxiv.org/abs/2612.30162": "clu_2d6d99568d",
+    "https://arxiv.org/abs/2605.21303": "clu_d7f5a744cc",
+    "https://arxiv.org/abs/2612.29940": "clu_d9d9169170",
+    "https://arxiv.org/abs/2612.30570": "clu_6b2da46c57",
+    "https://arxiv.org/abs/2604.16583": "clu_97ce245dc1",
+    "https://arxiv.org/abs/2612.29907": "clu_c728a4fa8a",
+    "https://arxiv.org/abs/2612.29735": "clu_d883ed3bed",
+    "https://arxiv.org/abs/2612.31172": "clu_a791c15406",
+    "https://arxiv.org/abs/2612.29549": "clu_eefc3683e1",
+    "https://arxiv.org/abs/2612.31237": "clu_a9151a1e73",
+    "https://arxiv.org/abs/2612.31065": "clu_9c275c0f7e",
+    "https://arxiv.org/abs/2612.29759": "clu_2df0e0ebdc",
+    "https://arxiv.org/abs/2612.31191": "clu_9dd9a184c9",
+    "https://arxiv.org/abs/2612.29573": "clu_8c7214ecf1",
+    "https://arxiv.org/abs/2604.20985": "clu_6e2abfd47f",
+    "https://arxiv.org/abs/2612.30710": "clu_2a730a5b5d",
+    "https://arxiv.org/abs/2603.14669": "clu_9985b10074",
+    "https://arxiv.org/abs/2612.30703": "clu_f48087a37b",
+    "https://arxiv.org/abs/2612.29900": "clu_5837efa417",
+    "https://arxiv.org/abs/2612.31016": "clu_7cea99d80c",
+    "https://arxiv.org/abs/2612.30006": "clu_0e77832150",
+    "https://arxiv.org/abs/2612.30771": "clu_eb72654664",
+    "https://arxiv.org/abs/2605.22018": "clu_a2fce0ec11",
+    "https://arxiv.org/abs/2604.22870": "clu_d70faca9d1",
+    "https://arxiv.org/abs/2612.30714": "clu_ecf6065081",
+    "https://arxiv.org/abs/2612.31059": "clu_6b60a53ef6",
+    "https://arxiv.org/abs/2612.31127": "clu_c33958b3c6",
+    "https://arxiv.org/abs/2612.31309": "clu_0a95ebbd01",
+    "https://arxiv.org/abs/2608.28859": "clu_9fadb78666",
+    "https://arxiv.org/abs/2612.29805": "clu_d4ce72b587",
+    "https://arxiv.org/abs/2612.29743": "clu_fd4def7107",
+    "https://arxiv.org/abs/2612.29452": "clu_05752a9b80",
+    "https://arxiv.org/abs/2612.30435": "clu_6048477358",
+    "https://arxiv.org/abs/2612.30834": "clu_d8dcacc37f",
+    "https://arxiv.org/abs/2603.04885": "clu_9fc2f6a1a8",
+    "https://arxiv.org/abs/2612.30753": "clu_bda165dacc",
+    "https://arxiv.org/abs/2612.29781": "clu_a80777c894",
+    "https://arxiv.org/abs/2612.30962": "clu_1380eecd60",
+    "https://arxiv.org/abs/2612.30952": "clu_78c5a525ef",
+    "https://arxiv.org/abs/2612.30747": "clu_093578f095",
+    "https://arxiv.org/abs/2612.30175": "clu_4f1f2e1c0e",
+    "https://arxiv.org/abs/2612.30302": "clu_b99b1e0ba9",
+    "https://arxiv.org/abs/2612.29820": "clu_d477da1eaa",
+    "https://arxiv.org/abs/2602.17902": "clu_cf7a229469",
+    "https://arxiv.org/abs/2612.30820": "clu_e51b1f8641",
+    "https://arxiv.org/abs/2612.30089": "clu_467a61ea2b",
+    "https://arxiv.org/abs/2612.30536": "clu_d78544674f",
+    "https://arxiv.org/abs/2611.36583": "clu_e4d5de6b9b",
+    "https://arxiv.org/abs/2612.30845": "clu_5e411b7857",
+    "https://arxiv.org/abs/2612.29655": "clu_dc43d2f899",
+    "https://arxiv.org/abs/2612.30235": "clu_e6e87fe8a9",
+    "https://arxiv.org/abs/2612.30074": "clu_6dba5eb981",
+    "https://arxiv.org/abs/2612.30746": "clu_9dbc120a4a",
+    "https://arxiv.org/abs/2612.30586": "clu_8fcce404e6",
+    "https://arxiv.org/abs/2612.29904": "clu_1ea50864c1",
+    "https://arxiv.org/abs/2612.30312": "clu_3dd28d3840",
+    "https://arxiv.org/abs/2612.30797": "clu_7d46c687f4",
+    "https://arxiv.org/abs/2612.30350": "clu_8453d3b90b",
+    "https://arxiv.org/abs/2612.29870": "clu_2740ec3f7f",
+    "https://arxiv.org/abs/2612.29685": "clu_c4ee69dbc3",
+    "https://arxiv.org/abs/2612.30046": "clu_a42b1f43b2",
+    "https://arxiv.org/abs/2612.30772": "clu_5257a6e9b2",
+    "https://arxiv.org/abs/2612.29693": "clu_7429163d84",
+    "https://arxiv.org/abs/2612.30413": "clu_78c678bcbd",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890": "clu_f5a32bd409",
+    "https://arxiv.org/abs/2612.31144": "clu_42f4235645",
+    "https://arxiv.org/abs/2602.02500": "clu_7892e8db31",
+    "https://arxiv.org/abs/2612.30059": "clu_cfa7b0785f",
+    "https://arxiv.org/abs/2612.30272": "clu_9a8b0d3378",
+    "https://arxiv.org/abs/2612.30028": "clu_1db8ff138a",
+    "https://arxiv.org/abs/2612.30380": "clu_8658fe2b4c",
+    "https://arxiv.org/abs/2310.06272": "clu_00e8ab8a2a",
+    "https://arxiv.org/abs/2612.30364": "clu_16304ee8e9",
+    "https://arxiv.org/abs/2612.30917": "clu_1df34fb327",
+    "https://arxiv.org/abs/2612.30546": "clu_9626dafc3c",
+    "https://arxiv.org/abs/2612.29801": "clu_189ba74687",
+    "https://arxiv.org/abs/2612.30890": "clu_f99adf3a58",
+    "https://arxiv.org/abs/2612.29601": "clu_9ccade54da",
+    "https://arxiv.org/abs/2612.29901": "clu_9aac679ccc",
+    "https://arxiv.org/abs/2612.31018": "clu_2984a79640",
+    "https://arxiv.org/abs/2612.29821": "clu_c151b68445",
+    "https://arxiv.org/abs/2612.30197": "clu_7bbb7fbef6",
+    "https://arxiv.org/abs/2603.23667": "clu_131a893d4d",
+    "https://arxiv.org/abs/2612.29874": "clu_7a72d8d3c5",
+    "https://arxiv.org/abs/2612.30718": "clu_f27a791740",
+    "https://arxiv.org/abs/2612.30721": "clu_9a57a175e9",
+    "https://arxiv.org/abs/2612.29660": "clu_cfb3aeac06",
+    "https://arxiv.org/abs/2612.28848": "clu_ba20282155",
+    "https://arxiv.org/abs/2612.30260": "clu_b03f235fd9",
+    "https://arxiv.org/abs/2612.30014": "clu_853c52679a",
+    "https://arxiv.org/abs/2612.30824": "clu_53403ab464",
+    "https://arxiv.org/abs/2605.28746": "clu_942b5f4b5f",
+    "https://arxiv.org/abs/2612.31136": "clu_2041dbefc3",
+    "https://arxiv.org/abs/2612.29697": "clu_7ea39cc851",
+    "https://arxiv.org/abs/2612.30658": "clu_c98b94941e",
+    "https://arxiv.org/abs/2612.30823": "clu_765f479bd6",
+    "https://arxiv.org/abs/2612.29806": "clu_78e364ee3e",
+    "https://arxiv.org/abs/2607.28229": "clu_359e93e3da",
+    "https://arxiv.org/abs/2607.05465": "clu_be5a8a219e",
+    "https://arxiv.org/abs/2612.29803": "clu_6f5ea93002",
+    "https://arxiv.org/abs/2612.29683": "clu_c8e72e0291",
+    "https://arxiv.org/abs/2612.31345": "clu_79ae205d8e",
+    "https://arxiv.org/abs/2612.31328": "clu_ed26fa4ea1",
+    "https://arxiv.org/abs/2612.29837": "clu_bea9c6b4c8",
+    "https://arxiv.org/abs/2612.30050": "clu_39e0d84c62",
+    "https://arxiv.org/abs/2604.03329": "clu_2d4cba5da8",
+    "https://arxiv.org/abs/2612.29776": "clu_b7fecc25c3",
+    "https://arxiv.org/abs/2612.30897": "clu_d16e5803a9",
+    "https://arxiv.org/abs/2612.30490": "clu_ae447acfe1",
+    "https://arxiv.org/abs/2612.31142": "clu_be9e880f8d",
+    "https://arxiv.org/abs/2612.31152": "clu_0e1b93cb9d",
+    "https://arxiv.org/abs/2612.30374": "clu_26b53abc13",
+    "https://arxiv.org/abs/2512.12804": "clu_243437921d",
+    "https://arxiv.org/abs/2612.30417": "clu_34473be16e",
+    "https://arxiv.org/abs/2612.30328": "clu_8a3c24c96a",
+    "https://arxiv.org/abs/2612.30423": "clu_12e0f64d9c",
+    "https://arxiv.org/abs/2612.30352": "clu_e80f77cfb1",
+    "https://arxiv.org/abs/2509.14199": "clu_a46de87582",
+    "https://arxiv.org/abs/2612.30835": "clu_116d85a33e",
+    "https://arxiv.org/abs/2612.30628": "clu_100b2774fc",
+    "https://arxiv.org/abs/2612.30851": "clu_267a418f37",
+    "https://arxiv.org/abs/2512.20520": "clu_ed573da558",
+    "https://arxiv.org/abs/2607.28415": "clu_589826ba75",
+    "https://arxiv.org/abs/2405.18632": "clu_de6a01e7dc",
+    "https://arxiv.org/abs/2612.27959": "clu_b56cf17fea",
+    "https://arxiv.org/abs/2612.30598": "clu_e77e4c46e8",
+    "https://arxiv.org/abs/2612.29686": "clu_3cafe9cb48",
+    "https://arxiv.org/abs/2612.31046": "clu_272ee649bd",
+    "https://arxiv.org/abs/2612.30445": "clu_f718689eca",
+    "https://arxiv.org/abs/2612.29645": "clu_8f29cd5581",
+    "https://arxiv.org/abs/2612.29884": "clu_8860a0b85f",
+    "https://arxiv.org/abs/2601.21866": "clu_114a8982cf",
+    "https://arxiv.org/abs/2612.30512": "clu_cd1ec118da",
+    "https://arxiv.org/abs/2612.29875": "clu_131705a7c7",
+    "https://arxiv.org/abs/2612.29796": "clu_ee2f165489",
+    "https://arxiv.org/abs/2612.29654": "clu_3a5346f38e",
+    "https://arxiv.org/abs/2612.31123": "clu_4c79cc567f",
+    "https://arxiv.org/abs/2612.30683": "clu_88fbb365c0",
+    "https://arxiv.org/abs/2612.29625": "clu_46b50db5ed",
+    "https://arxiv.org/abs/2612.31168": "clu_b4cd6da466",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902": "clu_0e47a51feb",
+    "https://arxiv.org/abs/2612.30211": "clu_29e1ec31ec",
+    "https://arxiv.org/abs/2612.30866": "clu_9597be36d2",
+    "https://arxiv.org/abs/2612.29621": "clu_c19db2547e",
+    "https://arxiv.org/abs/2612.29585": "clu_4d1d73b879",
+    "http://boj.or.jp/about/release_2026/rel261221a.htm": "clu_46102755b9",
+    "https://arxiv.org/abs/2612.29783": "clu_ada104ddef",
+    "https://arxiv.org/abs/2612.30133": "clu_a705e922d8",
+    "https://arxiv.org/abs/2612.31117": "clu_175ac8a95a",
+    "https://arxiv.org/abs/2612.31287": "clu_60008f4145",
+    "https://arxiv.org/abs/2605.14205": "clu_e6ab71f807",
+    "https://arxiv.org/abs/2612.30879": "clu_93cf79a64d",
+    "https://arxiv.org/abs/2612.30134": "clu_b7a94be23d",
+    "https://arxiv.org/abs/2612.30212": "clu_1826c0a24b",
+    "http://boj.or.jp/research/imes/dps/dps261221a.htm": "clu_4b6190454e",
+    "https://arxiv.org/abs/2612.30764": "clu_2a073e92f5",
+    "https://arxiv.org/abs/2612.30191": "clu_8c0ac5d683",
+    "https://arxiv.org/abs/2612.29817": "clu_74a6674a4a",
+    "https://arxiv.org/abs/2612.29871": "clu_a2bbdb4426",
+    "https://arxiv.org/abs/2612.30708": "clu_6777510200",
+    "https://spectrum.ieee.org/career": "clu_3a49f53be2",
+    "https://arxiv.org/abs/2612.29923": "clu_cfe00afd5b",
+    "https://arxiv.org/abs/2612.29713": "clu_5fc407850a",
+    "https://arxiv.org/abs/2612.29710": "clu_26e35ede10",
+    "https://arxiv.org/abs/2612.30127": "clu_8464e10fa0",
+    "https://arxiv.org/abs/2612.30273": "clu_a5009bbae6",
+    "https://arxiv.org/abs/2607.08667": "clu_f51971fd7f",
+    "https://arxiv.org/abs/2612.30634": "clu_dc5a6649f9",
+    "https://arxiv.org/abs/2612.30432": "clu_b02aba4892",
+    "https://arxiv.org/abs/2612.30730": "clu_ad982a5eea",
+    "https://arxiv.org/abs/2612.30346": "clu_cb4f8cd7c5",
+    "https://arxiv.org/abs/2612.30177": "clu_d2574d2138",
+    "https://arxiv.org/abs/2612.29588": "clu_62802421b4",
+    "https://arxiv.org/abs/2612.29931": "clu_bdfb359e8a",
+    "https://arxiv.org/abs/2612.29599": "clu_90de5bcd7c",
+    "https://arxiv.org/abs/2612.29862": "clu_a4bf94d4a2",
+    "https://arxiv.org/abs/2612.30567": "clu_f61ee274bb",
+    "https://arxiv.org/abs/2608.07127": "clu_425bfe8b4c",
+    "https://arxiv.org/abs/2612.30643": "clu_01087ded33",
+    "https://arxiv.org/abs/2612.30493": "clu_3da64a5011",
+    "https://arxiv.org/abs/2612.30752": "clu_d8a3a10331",
+    "https://arxiv.org/abs/2612.30742": "clu_88661951b5",
+    "https://arxiv.org/abs/2612.31291": "clu_cf8b6c4271",
+    "https://arxiv.org/abs/2612.29772": "clu_0ff2333a95",
+    "https://arxiv.org/abs/2612.30416": "clu_d88f7a147b",
+    "https://arxiv.org/abs/2612.29471": "clu_35bca443ba",
+    "https://arxiv.org/abs/2612.30066": "clu_6d685340e3",
+    "https://arxiv.org/abs/2611.37494": "clu_041cbe7d26",
+    "https://arxiv.org/abs/2612.30431": "clu_e648e1e1bc",
+    "https://arxiv.org/abs/2612.29606": "clu_2ad6c3c4ea",
+    "https://arxiv.org/abs/2612.29897": "clu_b0936387f7",
+    "https://spectrum.ieee.org/chinese-memory-industry": "clu_4331861b61",
+    "https://arxiv.org/abs/2612.30339": "clu_da27bf7434",
+    "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device": "clu_63d7fcf4fe",
+    "https://whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states": "clu_efe6e07d58",
+    "https://arxiv.org/abs/2612.30174": "clu_c0001f3f86",
+    "https://arxiv.org/abs/2612.31332": "clu_39b214c501",
+    "https://arxiv.org/abs/2612.29738": "clu_18e688a896",
+    "https://arxiv.org/abs/2612.30081": "clu_a3896dab44",
+    "https://arxiv.org/abs/2612.30303": "clu_4d6dbe36fa",
+    "https://arxiv.org/abs/2612.30200": "clu_5dcc046a47",
+    "https://arxiv.org/abs/2612.30008": "clu_a340f3a8c0",
+    "https://arxiv.org/abs/2612.30420": "clu_0fa155bc6d",
+    "https://arxiv.org/abs/2612.29584": "clu_1b8e4f8a1d",
+    "https://arxiv.org/abs/2612.30205": "clu_f64b72d2ee",
+    "https://arxiv.org/abs/2612.31085": "clu_7c0a408304",
+    "https://arxiv.org/abs/2612.31263": "clu_ff9b5c5d3f",
+    "https://arxiv.org/abs/2606.09127": "clu_4c424c09e8",
+    "https://arxiv.org/abs/2602.16261": "clu_01fffa8834",
+    "https://arxiv.org/abs/2612.30705": "clu_5729ad54cd",
+    "https://arxiv.org/abs/2612.29825": "clu_a023c2314d",
+    "https://arxiv.org/abs/2612.30623": "clu_48572f6113",
+    "https://arxiv.org/abs/2612.30268": "clu_d0218c0f0d",
+    "https://arxiv.org/abs/2612.30459": "clu_2f79cdb9d2",
+    "https://arxiv.org/abs/2607.16718": "clu_297e5e2de8",
+    "https://arxiv.org/abs/2612.29459": "clu_5ba0585ea5",
+    "https://arxiv.org/abs/2612.29457": "clu_84644472d6",
+    "https://arxiv.org/abs/2612.30477": "clu_a8041e32d6",
+    "https://arxiv.org/abs/2607.10091": "clu_4bc2163587",
+    "https://arxiv.org/abs/2608.04781": "clu_c60cdb4f6b",
+    "https://arxiv.org/abs/2603.09096": "clu_f96b0ffa6f",
+    "https://arxiv.org/abs/2612.29760": "clu_ae61ee2dcc",
+    "https://nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control": "clu_d85334c98a",
+    "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science": "clu_4b7046f58d",
+    "https://war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026": "clu_799a18b82e",
+    "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel": "clu_00790c4263",
+    "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande": "clu_60333ffe00",
+    "https://nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development": "clu_89c88f078e",
+    "https://nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad": "clu_9868252743",
+    "https://nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape": "clu_4202f0dfdc",
+    "https://nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers": "clu_6b582105e9",
+    "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy": "clu_06909c7569",
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior": "clu_72ad058a6c"
   },
   "by_hash": {
     "5224a65f3157507af2419dd9e8289fd6e5a445136d9625de126e75a09686af38": "clu_92b0522bbf",
@@ -103,7 +495,399 @@
     "bdedf9a89f5d7f9b531d10c7c541d74f3306ed5ae3db769991419d4cd8be3294": "clu_a1b2a06f75",
     "7f25d0168c45e29c37e129670d67dc4111d0d4e45c5cc76d337b69e052df5cb1": "clu_873cc312f8",
     "9c1d7fcad8ebf9d2a405e59a2d6ca7473360586fea5e853618fef5023099c9c0": "clu_562f8812ec",
-    "4cf30c262f35ab0372286cb34ade3132f0c951fa1b1be766c26e95b3cf198057": "clu_08efced6a0"
+    "4cf30c262f35ab0372286cb34ade3132f0c951fa1b1be766c26e95b3cf198057": "clu_08efced6a0",
+    "8ace829d85832d2f1c813b4cd82f1fd3696bffcb082ee739686d56a278c2fcee": "clu_3fdd133f3a",
+    "607355cb43fa86da175944321afbe2b1e222522e87d29b5382a23e1d0cdf58bf": "clu_c2654b0e51",
+    "3b85e4c490180ba4123b536b0ab9d5d26414c754fb5f6ceeb0f1e6951ec0a973": "clu_3f358f85e9",
+    "bfebdbbaff5a7faf75185fd5a09b366e524bc4347dc036d687f6d04ab2c3fbee": "clu_50550bff0a",
+    "90dfea6c3a99269f80e60e8ea0430e98c5c2c1925e348c723fe843531ccaebd9": "clu_498f583266",
+    "00a4e263aba5de0a4ade278154ee7fc31ea23c7e4af41f95e2de1b3570f14ca1": "clu_20964c4fcb",
+    "516827edafc8f2c7aafd7196b8970666a5be371c062ad5281499a62cdb057d88": "clu_454119d6ad",
+    "603ff4739ba3c4b7eced41c27bc09df7cc77c9977ffb754ce4d6da0d725d3cf7": "clu_652ba7fe5b",
+    "f34003749204fa7b5a613a72e841d012ed42174bdc37649c95012bdac49e0df3": "clu_cdc1e567b9",
+    "04af2e03457f3e876b8a4f8a9828ce7ba64789339d8026fe15d4602300b8b288": "clu_d483eada7a",
+    "e66caae8319ee57b0fe2a3a7098ea18cc4662cdb3203a91f3aa33d851a973f5f": "clu_ca34893618",
+    "b3decc64c44d541f091974392eb48333f7a4536eb0c41f90a7ea84ad61d5826d": "clu_94e99acd84",
+    "0f5dc2274dad556d6e4dd1032a93dea87328a70811c6b205e5fb95ca61179c8a": "clu_e792170d28",
+    "6ae85b2bedad9e89d3d311b22cc93036a2e760f6929f6d2f6af36886fe7752c9": "clu_fd04ad0285",
+    "bafecf3ab93db216b881f5f2d8e43406817db4c647d508857601305fc8355183": "clu_aa2aa0d175",
+    "bf279a16e96b907b39ce5195bd9501a833421d82d01e7a0a54ec58aced8ade75": "clu_900f6cee84",
+    "c6f04fc8ca1212e86efc2e7609b73876ebfa8027725c20054bbe59197d0e53cd": "clu_ae7af67504",
+    "fe5085e7d81e1c0f97b6414503eab189b257a8931123f75b80c65b752b1f36b2": "clu_a1a2c6f9cf",
+    "c5e2bfcab2176192043131e4932a80c3797a73269defb790bb376d2879da10a6": "clu_ba697f1326",
+    "44d7d303b62d54c0d977c044357bb5684e19c38ea6ab53867019e078f3e7f0a8": "clu_b5a944e6e5",
+    "efc85181c95c277a3776bf29eacc5dfec106431486ff2f469ada7710f6ba760e": "clu_7e09327fd8",
+    "44d7550f807c2d5ee25898da5ebcf2da9d6232aa25973a3c5df52f9c7fab3f6a": "clu_677d3c94ea",
+    "09d9f910e3da9c65b51f03f7988ddc99b6cedc5486cf67bc09f64abcfeab1019": "clu_7dc3c01708",
+    "c9b5e654d9c277bbb94cbb95ea78a03c1df91689e5311671e085c760b0856015": "clu_d20946329e",
+    "fb0b50853726ace05bb5f65f2294289960c11981dac1713d6c956aadecc3524c": "clu_19cb9fb65b",
+    "8ffa2023db00948c8995e1362f7b8bc8ea8186ea20c8bb992ae6fbe6b926c702": "clu_1dd2e00d3f",
+    "d47f96ffa68598ba5da4e13514c76ff554102309efbb2959e2920fa6a2692a76": "clu_1fd7cd5b03",
+    "79c647ca92509093cc2b3d08a635f2bdc231b730539a13407df806c44e6cbe76": "clu_9a35c012b2",
+    "57375a179e796f23ea20f9926c625b729ab5521e1943479509c3b9e363e49b68": "clu_972bd1f451",
+    "4db2165e507972dcf86dee5d35187fddccc2dbb807fddf6fd8920fc704750c7e": "clu_a59d3f3a82",
+    "16b2ebfd1fbc0187398bbb53014f97419fe24fcd6ce32af507d2d4155101bc61": "clu_68af0b8a53",
+    "e06a12d96a225bd0b6e381ae87a0c4b8f1b9692bad45e265c9d74421911e709f": "clu_914aa24807",
+    "f06d493803ec5d30e2b87cb7ab9f5308074a7251cd5f044dea7540865413d690": "clu_d9d175f969",
+    "9378a170f508e2aea10f5fdb2d0aeec9130e1424b31973cbe3c5d8a86d0b696a": "clu_9e55d56ba1",
+    "653d4237e08d2fbbcf7dda617d38f0ee736ad3180722d83489132706b8c8820b": "clu_af65fe4604",
+    "0980937c4ccd35386ceee90143b9145809d6f6b663b7b2da231c8b07700f2560": "clu_b91796ea02",
+    "16c4a0ef83cb6cffef22d61c0d439ebb942de9ada161fdb18de092401ce8471a": "clu_3a5652ed82",
+    "6c4a3a470eb12730b91f2999d7b00faf0a363d1b35fc68dc1cc64358eeb17899": "clu_f296bc72a0",
+    "98508fc6c60ec94d2198500e7802508be33ef6220e2ed9d4e620328abb19f7cd": "clu_64e6255da1",
+    "52c019dc2fca3e75845ce10d9ea52b4dc8a7df4eec27d780243d669b1cb1450e": "clu_72cd87daf3",
+    "121c5d1590214278a1fe1332feea3eedf45bdc02cb5b56f94707b1adafa45153": "clu_16943ffa20",
+    "ad144698bd90f5b4c7303d03e47d473acf889f66b9f27b8d79296c0fcef1a6fd": "clu_6154e087f6",
+    "28e45265f96e2579d1bb6d69646fb7f4bdef6405329eae701c71b536c824a5e6": "clu_0092e50673",
+    "92dfc3263b0a08a8e8502fc4f52b70fb2b5384114c9e408df01fb6189d2814b1": "clu_b64c25d2b4",
+    "e992b02dd00776328e593829bb56a06c1a0ed0d4896d3025a138cda648b5da6a": "clu_aa23c0786e",
+    "7b3466a3b43b42c4a79978231cbb94dca5699e4ba8a8873c6702d7c6d2386669": "clu_7425ca279f",
+    "59efd59b18898146482b2c5d879f93a1bca214e7d59cdccf460374536c9dbb2e": "clu_1333d6fb22",
+    "e521b0ab14ec42dbdae2fbc4addaf208d33d22df053bcd1a8a8a5a9e39aa7b7c": "clu_b498e227ac",
+    "73c2283a1ebbab16575cdc5dcb0aa8f5dac1c78f78fc297039a116b8881883cb": "clu_b2a1460a5d",
+    "e402e644047191d09ff004a7f82687238c8fd7f3d84667aefbb56ddeca53d5c4": "clu_3dec602112",
+    "89771f74f2e9e8d0591ea45dd294860c15b8caec6ee3845a8f43fd60c5412f44": "clu_fb6b246766",
+    "3ae90ffb4bc28fda6d18fe91ee8758a9334927caf190c17f66156b301ca00fb0": "clu_be3d92cf6b",
+    "769519d03fe9f885fd60aed84c6e7058cad4727b6f00ec3f0e79918c2cff838d": "clu_0dc1ce83d4",
+    "ad2da43372b5415c2d3c01cc2a9374d45c4cae0fb90962737583bbb2a41d0fa3": "clu_8817b05d55",
+    "6e57138c8ff7e15e73fee82553c13529e2ce786062e8f4ac47634134bf6bae42": "clu_e6faea20c1",
+    "5337bfadc95768488f17779a972c474cbaa332658ee5e44958bff177ec9a7c81": "clu_ee1bee6833",
+    "b1aca7d36c0ffee9457b25ccbb14a08162108da4f8996871303b16e1f852d636": "clu_1476eb4c89",
+    "7e21a1645410bf698c19b36592384ad0e476e77e02ff3a2706485c3c27fd2270": "clu_d69bec5206",
+    "e926ab84e44beff1ed0e1a116080918b96c498d641c94ab4334d62e91ae17b57": "clu_9fb354e7c5",
+    "7902a88cfdaf7b92828b8043b874b6d877f03ebad64ec232085af8ae53ebf426": "clu_0409418a0e",
+    "257435634dd6ec578db9ebd23f93d7efec335a30714cb0ccd7ba1b92bcc4e95e": "clu_821f0ed006",
+    "e921544c45b3e493bf855f13c4ec0a1d285fc0a13f4e5f06ba6bf793ab070e3e": "clu_c946818f12",
+    "f88735d03b754d3a51cee23f4b714b7bc5e16cd4fcf8c88284b6a4f56cfd79b3": "clu_183b679d02",
+    "cc71351ed8b13ece57726e2a99f104ec1746e9e8b16e973d24f2aca5ca8a5edd": "clu_0a2319708e",
+    "e18b9415335516bbca30397133d739827b61a7878c7fc452e85b9137d744b4dc": "clu_1d7ad45893",
+    "5ed238f517fbfc44b1b8b8a7d561459f3922844492e8ec7b1bce23b2b19ac056": "clu_ada62fbd66",
+    "46ed9ef83fda6669bd2315d2e9c35432bd3db1fb3920824402c3adef5dc7e3f2": "clu_c5f7dc8e98",
+    "5bee880d1bfc3d8383af3de8cd52813569710aa29362db348c67425e91b1f219": "clu_1a24a70c56",
+    "ca731379e5f62de094d862630f5fe612ae58f7801486787efb4fd3409c423842": "clu_179bb4337b",
+    "a0f30113849ea817d584002a80591a1dc5cd87cc1453db0b74eee5999c218a59": "clu_1122c9730c",
+    "b045860a068553394996ffdd03f4885c2cc1f0f1262100297f130c760bd00ca1": "clu_317abbb87c",
+    "f6369a8e77007d49e14f0b583549e62816309f824206acf099212679f12bc852": "clu_86d5d6d37b",
+    "46a8682ac7410246647de609d141e4df6da2191eabad2ed4633d9e14e3065656": "clu_acc746509a",
+    "efaf0aeec9b46293f6c7ffb20f9660366087c0bd11805d19a58ed65408153b4f": "clu_c9719c253f",
+    "a9fffea8ca007b7863737a4606538b703f80ac713471501e0dbd54134fc5085a": "clu_a2b5107d83",
+    "5817e0686d375faaa9aafd204ca8d77722a1ff8edc1b6c8c6f4a95cf89d4ea5b": "clu_449c1c60e2",
+    "ff2d59a054b550c6673ec2aaa90ba337fc1d579db45b308509d88b9585b86d5b": "clu_83e555d72f",
+    "1df1b562da760cb3f98fd68f890cca0bdb2972258ca597020d8f09db1f77eecd": "clu_4a775839ec",
+    "112397fc845391435e04252a7c62eb83fb603d839d0cd64c999682d4f7a39ba2": "clu_60882cb849",
+    "686c7aa3632ccd52894644f8ecd219984d3a9e44a542f79397475fda2aa38c66": "clu_2e2fbe6664",
+    "9031450d64d00de3805fe70d29fc78111927d11a30c78b7a65a09095ab385f59": "clu_81fd4faa14",
+    "63bbdeb2191c364a842cd418e1f6e6fc857c3d9942f3bd1ff70efe64f2591c78": "clu_41880cf3ec",
+    "2910fdd00495e121e4bb5b2e72f690dc1191a9e51875bd986ef40be2ce0dd005": "clu_2ff71d9b55",
+    "818e97bb9f97bb990115af9ce2c2c1672097ca77c6bdd7ef327401184e222308": "clu_02561c6189",
+    "ad6d6384339b7fc4f4d94af1ae73f7bca4fef6d234fdd47565e6b6d1adece49d": "clu_dc14e2a95e",
+    "f5dfad04ee67f443b37ef60e73b357436c67c40c3ca0d4ee890c0ba1da99b6e4": "clu_412ef99452",
+    "d41d26aa87b90ec162a0c8064f24ef5966f2c72f2f3a019f7f3f071e16322d63": "clu_03f590cbf0",
+    "bcd333b85a0c169cf76a53cbe5680f1b5ee989ded687d49a600eb99fc92a2b46": "clu_7771e4cc91",
+    "dd941cae2c028b67d7bdbab01bd5106df7ce9636c63ebf4e643f5e8325b5d3da": "clu_a18ddd3410",
+    "6c352d143dabe2652d167c6966cb4e56a09120699f1c48cb22be288df19533b8": "clu_f8bcf61efa",
+    "9105a2be66a6f04ecbbc10f6297f7e2441805fdc6c912ec605abb6f09d5d31c0": "clu_5ce73dfe02",
+    "d73d5cc7bd9cf3fbc3aceac10d107ba8d769fce8319fefdc1fb6cab658da7892": "clu_41a5386f5c",
+    "24b5c3b32b8fef835a5585b38a14a2855f6b07f3056a0bfab0b04b98f76a8d3d": "clu_945e41c2f0",
+    "2c36e556d0d4af8dd0d0d2b14f38a6ae70f4ee1f4a79f5474a367c7b41cb6c77": "clu_6fd33b57c3",
+    "00e7a5a35dbbb4b5058ff65efaf0caa418cb880f23e7b4a21869e05a9c5820a6": "clu_dd5484fa96",
+    "73064471adb690da213db2a452fd72861286591710502318cf50fd26cc0da1f0": "clu_9cfebd2f13",
+    "0eca0ca6e80b585e8f45b1a3e8be9f7cb8bd5e56340645346e72ecc60b13e8df": "clu_4532117ba5",
+    "26427e956e580068c9bade73d7467cf47559a7050af3c029b69ffbe2b989e114": "clu_bfc5029e85",
+    "9ccb6f505978cc9474e42e9ee94986fa52df3389d6b4c09324365d7bc780daf4": "clu_8e9b881f02",
+    "9b8218f7d28b453f8b61273d23827507c147e486c38dcce02ec6fa368a3253d8": "clu_01d1da3483",
+    "2dde24d77d673074be53963556cffa3c48a7ff86a07392f9e6a82597b6b7cf9b": "clu_8e2492c2af",
+    "231876d076d0e1fbd1df4e5618b41b34362b2d81fce4145b96a633d8222325b2": "clu_e9804a6192",
+    "c70424bab901206591521928a88de4a91e5f17a5f1cd7f81e491e1e309ce1af2": "clu_e1650d1e2a",
+    "41fdcbcbdf3879404dea05d9369d975a237aa1f200a6081f6827518e7c2b3120": "clu_9085b25978",
+    "cb3d13efecfd04fe4aeb3696512ca9e8853fa76114e9065d9dab7f1c984e695d": "clu_d4e44679fd",
+    "d64b00d6584a4a3e9e94134b17f35b0283880e554a339db764ee70d77c82a5af": "clu_ff728c60c9",
+    "4aaefba0097711c04d5275a5864f38332822884d87bc9c2ce4702b1a55283e48": "clu_e7880beb85",
+    "cfede2f43ce8026493da14176e19afa302c58d7bb3beb3b1867197ca5b5f0b51": "clu_f97051701a",
+    "8c3a88b7705ac2795d99b80bf826c26e32f5e22a1c31b86a4dea705468a7736a": "clu_4b2d0e90e8",
+    "e8d54edbebe4f4b2cb85640aed7ef296944377d1b1ffc77c6b54de682884f10b": "clu_e2d1775274",
+    "286c99e0e43cfd24dc3c7ffb446bb2687cd0c05219e6a41626a4c52fd6b1d73d": "clu_6a90150313",
+    "cbacf0e077553be5b1262d4b897a8eb64c042a233e908c3d8e3fd996fc498ab6": "clu_d6984d224f",
+    "29d1c1aa47829e759a6b60ef9f230c83d67d4a20315f5c9bdf07a731bf6030da": "clu_083190fb5d",
+    "5993336d1189c0da2d5cf3ef6df6b4250da324b17938fc6093e6267f5121d4df": "clu_3a788aa53e",
+    "687c91178350a25bff402d8bb31169c65d78c0d193458ebfc3e2afdafd44ec96": "clu_05f4b93753",
+    "fd07f35d31690b6fa41bb8bd985d679c7959bb4146fb5e776de91df6661db4b1": "clu_de4f9032cc",
+    "c2677462e05b9d8a38798fd9c5f82dd7442597692ca26d25af3c0aa0bb53ac93": "clu_422dd6dd9d",
+    "4ade39a5142a91ac16852378697ee9eee040c65feeb1f15c98ac0adfa0bf97ce": "clu_b7763dc01f",
+    "103981f53a0edceb6b6ed3a60f4176d6077f708954e67e10f2514668f3854572": "clu_1fb59e284e",
+    "9f6f262acc7b163d203156691cdf151ad717a7a689da202ee94c3a8c7bc01a26": "clu_e1378a9705",
+    "763c0b901f5e1058f3cc3609fea904144c579fd35246847814fe3442098e9d70": "clu_22f0223c6e",
+    "951d4a5245729422b645d7d346d890e5e5c78a1775d1747ba2c3a8d5859c60b6": "clu_43047eda6d",
+    "a55aead3947e48072325e3fb638c09a6ab33029c2eb868a6dc3d974d376bf944": "clu_20bba90401",
+    "e3116cf884f64febc94c684cd5974f9512287ead13537d5342fc7d4aa0621527": "clu_86929e89d9",
+    "12b28cbf997d247285878e01419f26aeeb9e5520d36534d59527eaffa03c4022": "clu_b202390054",
+    "870616ee967cbb04094edc43b86944557cfe7550bcee2897133ef1bd9fe953f5": "clu_e9247a9b8c",
+    "511a0216b313e164223ade7f1cb729cc3264865d9d7544bdd57244416639c653": "clu_90921ebbb5",
+    "3142b75598956c121a51476ee95bdfa9ff41fa67d5e7615a78d78e36627bb655": "clu_f42329f094",
+    "8813f1dec5164d2e8a71ef40ef2482bbaf700610794f7b229ad71d9fc0286ef2": "clu_40bcb7d655",
+    "755e6ad885ef161b1b872c8303ee5f33c7b4019c175af5d6052456e08de949f6": "clu_e08b5110d0",
+    "33e5e8707b873d652cc502e178c351b7bff3a8ffa0f2ed2b315d5d0b61ec63e1": "clu_7ace8c5777",
+    "84b79d0b0c90dd9f112c9d07edd0d7bd9a6be29c36a4b73ddb7ac866c3b496dd": "clu_25627971f7",
+    "360b4b843d0c8cd3c5d892a1bf479b85d993473f10ab59a3e10015c12dc49f1b": "clu_e66bb2fdb1",
+    "2ddddfe3a9f706c513b7ad92927ab4cb3d48c06e515e7e70e5087f4800916ebf": "clu_a9b18bb8ca",
+    "c91ab734af84a65e69c78e5f4dca486f3a3689b6b5339127d1de57a718f0c9b5": "clu_6fe844b10d",
+    "aaacdb9989ce8b6737a4f046771fbf67ecbde899eff797a33f9af68524eeb81d": "clu_e18505f73c",
+    "dc767de455bce7e1d88b2beca13f34b9317aa9d9555ab92ed7866e3a776c0750": "clu_a8f80c78be",
+    "bb584e154c90a941be179d5e5804f3d953ec90a6c9fdfffa03ac8740863bf7dd": "clu_9aa7b44ad7",
+    "2b698430c3f629964bb5e8ac9bcb0b625ebcba880dd1c9b0891b12c7e681bc13": "clu_7f8f0416e2",
+    "5ae1147e4a68dd3f9cc34104c37e18c3d215f54c0a54ae908de7f49763a20833": "clu_0b3a1a4654",
+    "7ed91e2dc21d5ca9ed8b920c0d8a0fea72ad768e39a7d771077bd8fe9de0e215": "clu_af6c83ad19",
+    "88d8b21ff3a2360a5b67323ddf9e1e92323c9e5b6fb0024cf8af7e7d27295d92": "clu_cf7714016a",
+    "92169d899022eea99e929c1456e6c50affd03fdea0698c1eb618c9b2196afd74": "clu_32e1cd09ac",
+    "3ccc1eabc24a1bcac0fa6332670530ac190cdbb5f4fc52a719618452c42ad564": "clu_16a11b177b",
+    "bf027f7f0498a59d1d0a3682b22c844a13d394633cb9e50330a73247b14f1bf6": "clu_2160f78365",
+    "4136f1a01edaee5db9b3ccef6361715b4f736409799dba8a6060f8eccc28be9d": "clu_3bcc23b309",
+    "66f222080df5d1ecc4d3254134280dfc57b3d0efac408cd6738411f8c921dd55": "clu_d1dd4dea28",
+    "7f59c52861dd4e6c9d007006e1059f10ee2fcab94f06597da8812b5aaf40ac71": "clu_fec8b1db9d",
+    "ef231b6d7c5687b57528470c468c674aeb2d51b0af660d877b5caf1ce436d03a": "clu_5a12591417",
+    "a382ebf3412377535ab203afc5e520f512961207c752eb756d5da5dd39a0b360": "clu_6498ba055a",
+    "511fa588d26f08fc0e9885ff0f09779e253083da34629899f3439821fd33b47b": "clu_9e0ce64d92",
+    "ef30fbeb19644f59a9fe825cd4990d2f5f245220ef95d8d91227c2a02cdcd66e": "clu_0ee5d09647",
+    "5d81f63a41aa5cd9852655e471da320159fa5d3c4fb3f87153b00ba40aca265e": "clu_984ab724dd",
+    "53298569ed3c3515bd65755a4046b4a37c9bad07b37d47ea7af1c630327a3268": "clu_349d963cc0",
+    "15876e15baa1c6a937d9e6f00e301d1cc69083421ae397eb17adfe49110f8ea5": "clu_98bb45de2c",
+    "0105fcae1b8928fb9e2cd6ace01956b4d4c5cbbf1eb9fe9b3da195af2d72365e": "clu_74b29ffbbe",
+    "f8794d51c88bd5e371daa68eb00152af6410d8e1877c1443159792759f130a5f": "clu_0c0152733d",
+    "5006a7cc84844b90f28d6857c136aff283c81a20b9528a17d8aa8faf08967f61": "clu_91cbd98fa4",
+    "dee7e87d6585b5b71156f8b6695d1d892e3d9f13e28ac84fbe0d5edc4d5e5b4c": "clu_5bb0b7fd84",
+    "057d671e4d9a4b0ba40a20456a24a5187da508de75603f7f861927bfadca1803": "clu_2d6d99568d",
+    "4dfe909cf31a12999770be19acc04cae16c1e601c7518e35fbcd638b0f7f09d0": "clu_d7f5a744cc",
+    "c1646142e1087f54c36a56037ab8f26ab62a1490e19dc98a2f5eeb5306c2e452": "clu_d9d9169170",
+    "d5b2259c13a896452137cd951591718b283da66f0a7cd1e441e83e9fe3b23ef0": "clu_6b2da46c57",
+    "5bf3150ec01b81ea4c060d1f7250170def2d31a3f95514668345da97079f065b": "clu_97ce245dc1",
+    "5df4bdbf3103f71da0435de7d52616c533ba4e59e0c312a9bf3402935449d8fd": "clu_c728a4fa8a",
+    "b125a5d71f7159d7fab9e048304caa7e7dd34aed3e017cadc0649a79cfa0c184": "clu_d883ed3bed",
+    "f6bb89d00bb4d0256a41e948a463d31310e16b5cb0f18c05414441ad714f9bf1": "clu_a791c15406",
+    "ea9753290addea9f131b4c2bba0bd7e9760af1cc24f9558bf68d770b274aa668": "clu_eefc3683e1",
+    "26d59a81cfde402c2af4a4917eb327d6b197f43b210bd50e1a780c473d1af1c4": "clu_a9151a1e73",
+    "2972d534ae8d836fe4ae96d356a999f3e4f24975cc2f7669102de942fde3efe2": "clu_9c275c0f7e",
+    "ef01682c2d6310cf194dc337343608ffe9eb477989d46275d5dffe381c052b76": "clu_2df0e0ebdc",
+    "4857e55913d9ec04e8145b04d4596214116927a6e6836d9a7d309f0f5b32a9ea": "clu_9dd9a184c9",
+    "dd5520618bdc29f068ec6b69f6cddbf3c91461b30a36015c9f500fd4bb5a01c5": "clu_8c7214ecf1",
+    "312e15b97a93c18900b7e3479a841590b0b297e72a845c47ad18fb5e759046a7": "clu_6e2abfd47f",
+    "b3718972d771c61ee4f8a7ac6a3b31717616ea1a814ee6dc448c5682955f98e1": "clu_2a730a5b5d",
+    "e9fa749a9758ace5c27a520c55eb134b4e332cbefc5cc7a1a982728a36153d1f": "clu_9985b10074",
+    "a64728488d877346a554cc09d57101d4a3053bade3ea5eba513334789df54142": "clu_f48087a37b",
+    "6ed9f71e9fd03e96acd3604058e1577a53644aad2a8f3ca60cd88428aa720f61": "clu_5837efa417",
+    "6f073284e98403c4f84f3cb9edb625b7b2fe8dfa6239d341831310854bfee913": "clu_7cea99d80c",
+    "3f23a4d0d943b2531901b77560cb92cdbc5eb546d381fac7ad1b804356c6b299": "clu_0e77832150",
+    "cd37aef9c712b2e5fbd3c1e903aa80adaa0506fd50a3a383e3bf1142f76c1f19": "clu_eb72654664",
+    "b3ce5dfabf827413308e997fe32af651f3dbdee2ce0bbd7f799826f8c9b7ff19": "clu_a2fce0ec11",
+    "28b1116ea52563e51285f748a13531b648a6e7a70ff50d6ad4946ce1f457d939": "clu_d70faca9d1",
+    "ce45f45fe8b5581ef93e5add1ad1f5f637f5330645c385b56d76fb54ddd76df9": "clu_ecf6065081",
+    "26c0a9eee70130199271cb4b7b5cfec534968b21cea4138b1c084952f831d8cd": "clu_6b60a53ef6",
+    "b5b4440cedbe6454561a3d8a122b7b795a035050337f688acdbae2208ca0fd62": "clu_c33958b3c6",
+    "70e4313ca9ca7d473b7b5f6ac9a802fb4a538b199a9bed1ec176bf270886c971": "clu_0a95ebbd01",
+    "6c1e20a4c23fd42fa12cc8bdd2369af2398c0549af12c0d063c21b8b95873a50": "clu_9fadb78666",
+    "ecb12ff97625e97a9ee8504780caa55f8ce8715005dd22801a75bde2f72cc820": "clu_d4ce72b587",
+    "49116fb7ea6c0851647acf1d65d31755c26bb649758b53f49a9ed5c118ccd3d9": "clu_fd4def7107",
+    "680e5e950d5dfcd3d7c16d72098023df7fd360d30400463d1156bcf367975418": "clu_05752a9b80",
+    "21e388a9b935302056373dc2b0090d656ba1e043d48824efefbcdef572f91309": "clu_6048477358",
+    "e43d1857a2494ffc8830c8c204a6c2a71c9121b43019661822a7ccdf66debefb": "clu_d8dcacc37f",
+    "e2a58f51ed9dc65177dd00efad385c16038bfc095a974607cf6932333f087c89": "clu_9fc2f6a1a8",
+    "39b8c4ac25a70ce6e8993f30af6d542d745d3734bdb3aea0193f16d99d6dded8": "clu_bda165dacc",
+    "6258c42e6ac7f77a01949eb23cfba2abef5b69b181bc998eb3538db82e1c4618": "clu_a80777c894",
+    "8fde79d79cf5b33d4d0da27816fa9f18abef831a0d49c51a2ca00bb4732f79b0": "clu_1380eecd60",
+    "0ae85d3391defa2bc6a729d84ae868f33c23b35b7af684db290f1151cdcf2c77": "clu_78c5a525ef",
+    "d231e54a6d63e6fca034fef0dedcfd165f6cf7f9426dc8f65092b2b607c3111a": "clu_093578f095",
+    "8f278949e648cd735d5b4a538eaf1717a642eb7e0e29f65b986783c2d589c6a6": "clu_4f1f2e1c0e",
+    "79caed299eb9046b4db778abb39f8c105d008b6417a253a51e9c676e43427b7b": "clu_b99b1e0ba9",
+    "7a18b29a50c503feb3b67d9ca713f1e385fdad31531748db69d68bec3cf8552f": "clu_d477da1eaa",
+    "9acc40821203419b631be6a9d72aa90ad1d8df14f3d28b7ad6cdd1cef6cbf5c3": "clu_cf7a229469",
+    "cfff3bc1f04de64d08e85b20b10ab6ef3123ca962ae9c8e8a730f2896ecfd345": "clu_e51b1f8641",
+    "d3af438286a372ae80bf2eff5c9a32c8d0a5d1c9417249ebe7e124b80a6c8fed": "clu_467a61ea2b",
+    "8148663a322ecb442f600d3192ed3cf0fc539b5a19abfecf1fac6afb7a3807cb": "clu_d78544674f",
+    "f027782cc724b1c231902458e9b1bddc197d5cc1e966fe9da13e9dbdaadfad29": "clu_e4d5de6b9b",
+    "cb27c3f77190ebccae4f770a1282ff17bf4ee59009df2e4b6e3e4917853d842a": "clu_5e411b7857",
+    "64ffd13479ce657fae8970f42c8bddcb4cc59d27110c0e00f27ed3812c3e1039": "clu_dc43d2f899",
+    "6fea5c152a607f9461dd7a07bba9601002e6ba3403ac80df660dd0307800fd6d": "clu_e6e87fe8a9",
+    "d8218ecc83e9c1486530564958c2c6f62efcf407b5fa69d0b683dfd65101f31f": "clu_6dba5eb981",
+    "9b2c307631e3517a98573d874248b738800f67bbab2ea94a8926e2632c66e560": "clu_9dbc120a4a",
+    "4ce49ce1e023b6944e9eb1655a702181b03ff8fbdb179250d153304c13b31b01": "clu_8fcce404e6",
+    "0979ea3bacf26774fca69f3e972fc4e711ebc391b84ba4c187dbe1f47aa1d45e": "clu_1ea50864c1",
+    "b908bbb2cb71e30beb9815f0c1ce51420768bef214f4f071229f19b708874dec": "clu_3dd28d3840",
+    "58a859cb3c67fcbe2c4398ae6b95487ee2ba021deb37618341aac9c1955c300c": "clu_7d46c687f4",
+    "48b48e81ba34147991f7ce9f7c1bb2c7a451af632081a4948d92801b343ff9e5": "clu_8453d3b90b",
+    "88be6d100ed65e5d0e1f0d3592427d76ff7eef735f963a07744279ae1a9d9d12": "clu_2740ec3f7f",
+    "0c1ca4798a2b8d2b9fc833900e96e8107dd1628314b95039f4631dd6b8eb43f3": "clu_c4ee69dbc3",
+    "9af466b84b5dffa448796073c92bfda08873f13d9f82bec22137fad6fd2667af": "clu_a42b1f43b2",
+    "42c4b3c68803dc945f2724a8cb93cf0d370f7c443a22bd6ab4791f4e78d34b4e": "clu_5257a6e9b2",
+    "2942b3c8c8342ad35899591ff42e1dacc444318b75e95c5ce9af8386e34a85a9": "clu_7429163d84",
+    "ab4cdd1f3429b2471e7788be943c6d4dbea3cdf170fdc8ccaa2e676e12603d24": "clu_78c678bcbd",
+    "983e55eaad06cb296d5eeb7a8e7d2fb6df5f9e955143801e35a3e28710339c6c": "clu_f5a32bd409",
+    "e293f3926d2ac49cb6cb03b77a0c2da9e85117efb2e26cc29588c98c1f954180": "clu_42f4235645",
+    "2b9ae5a0a3e9856928baeca2a4da5ad9ba1a9a4260e4136ebc10269ebb386930": "clu_7892e8db31",
+    "57637b1ad6a6348b8703ccffde935f559b83729a1ab95ceb3cdef38711e91ab7": "clu_cfa7b0785f",
+    "3988902082004115ffea8e303347dba9f1a3d896c120e4772247218b3446b5f8": "clu_9a8b0d3378",
+    "9ad1a30ef0ffb00774cad90d4a2df45f4da0bd5975fe7e3f01ed73c6548f14e4": "clu_1db8ff138a",
+    "7d338d5c1f9cf763e395a7278c0994157ed57954bef3b8ffd12813bf9ff79eda": "clu_8658fe2b4c",
+    "d9de386e90d40e988ca6848563266fc39469a45045e72fcdd1c317c92c0c0247": "clu_00e8ab8a2a",
+    "280c8a67af93da965ebcf6195fca732a426c244baebf62bedc994720e837c572": "clu_16304ee8e9",
+    "13e524ad1ff9fa3351f349abddf3c5416350417d421dcbbca5462cd54dd434aa": "clu_1df34fb327",
+    "74b879dc642f59e1ce44813e275a0175d2f955d90f77ad2c075350c856ad775d": "clu_9626dafc3c",
+    "52ca2bdf93486053d967565e7b9ab9eaed0af1061a512e485bbf2ea9853e0654": "clu_189ba74687",
+    "2063b202d34d9ebcf66392840e5897329a362ed4db04a7b28a0f4aa416846d22": "clu_f99adf3a58",
+    "d9aa743a057eaa53ecdca8a193f74ab52bc9306d3b315dc647f6985691ee38c0": "clu_9ccade54da",
+    "fcaa461f71c78e5b9f97b8f957e43a99b312df9016dcb122bad508f3f3831b9c": "clu_9aac679ccc",
+    "0590926adaef668615993dc1c549dbd4328d4c2460453f2741dbbcb8d2ac3dcb": "clu_2984a79640",
+    "7e6661f579fe462874c78c53daa9375635f8259fc384070383f9e465aa4e8be8": "clu_c151b68445",
+    "90975b7d699fe6cb532549ea0dc60e000cbc5d682d686658b58473c4151d94e3": "clu_7bbb7fbef6",
+    "014b17ed0ce72b1a7a9ec7309fe7d8a1cf914114e6c9a60dfe53e507c2572380": "clu_131a893d4d",
+    "92e75e99e4cc18d80c218625a42c62689cf148316c0dedad19e3093901a96d6d": "clu_7a72d8d3c5",
+    "5bd9463e95bc8096ad25aff83f0b1f7a7a5731d2095cf1dc15a5968539889f0b": "clu_f27a791740",
+    "8bc65f9152b796db37f868df7ce225fecc1768c3214da4b8e287c9f679b559f7": "clu_9a57a175e9",
+    "d99b551701617c4a32a0b845cb70dfda586bbf5ae7e25b0d682e03447f390b5e": "clu_cfb3aeac06",
+    "553b304efb7ca9364fbd8cd0a4ba24ea235d10b707843bdfc7e5b9acf0a9fb58": "clu_ba20282155",
+    "88dacb3230fc585cba5239f2db734bf8e1421b60fd4ad525f53008a7131281b9": "clu_b03f235fd9",
+    "c1dff9c1005407011800a38fd47d8bd77eb57e83b71acb03900ea989e4ac02c9": "clu_853c52679a",
+    "d0bddd7607241178ab9013dc86d917466d7e4795028e38487011662d87b4e627": "clu_53403ab464",
+    "8182029b649f8bff8c5692f427bf1c632d9d0253b4056b7c7f8bd29fd6817d51": "clu_942b5f4b5f",
+    "5da58e4819eec582a49a18f3da20cb17e8f14b1a81665cc110cadfdd1492f797": "clu_2041dbefc3",
+    "a5bd85f0e89d70c5a7c9148f6753f95aa6f780d3c51099a8f7688e0582c5c2ae": "clu_7ea39cc851",
+    "cdd3fea835346f2eacffd5b67f30fa408649c4e7e0b329a5c8578c6046ce413b": "clu_c98b94941e",
+    "b1693a2d30ecef3412e59c66c05d90cf6ea25e3d40798d7a2d2889ae85741ae2": "clu_765f479bd6",
+    "1bec7b4f26c508beaedf29fad6ee4ab11aa716265220001edf9b2ebe9710d6bb": "clu_78e364ee3e",
+    "add5e561ee2a93e04fa8f8acc666c23a8de2da1b1798bbb58b68bb786757bdc4": "clu_359e93e3da",
+    "fe1698c1cf43d6a75216a73e9a04baa25ba59cfd47c9d153dff574bd232acc2c": "clu_be5a8a219e",
+    "45ecca9ff4de66fbbd4c0911e9547f7ac8dbd52c41d0f5c4aab4f3e231ea044e": "clu_6f5ea93002",
+    "ac4fe71d57152a586d90afb348ce9461e970e57ee315b7f50dfe377459fa8314": "clu_c8e72e0291",
+    "a03a7e59e2d1f44fdf1cb8cafa02612c0605125b998e93d310d7a1c96bf9873d": "clu_79ae205d8e",
+    "eb40998591dbf45d7c4b84287394f454b8e60cb231bbf51e06a7d8cd85fd1d15": "clu_ed26fa4ea1",
+    "114b328ac483e83a7fa52b3dc570188734ec45a660f30683969922252dc5c7d8": "clu_bea9c6b4c8",
+    "99206fc45d78335935d0ea058840f1acce2e3cba398ad6f473ac3496170bcd14": "clu_39e0d84c62",
+    "35629f8368946f569ba91943e00735f9fca526075479320ac80b3c2c741655e4": "clu_2d4cba5da8",
+    "0afa264cef48b97aa2c4009a21cf7e1e0a6401f0decd06a45c55f9ca2a061c46": "clu_b7fecc25c3",
+    "080cd8cede4e03fdf7d282e29e209d752e08ed5c5f7eba48d325ea4802109082": "clu_d16e5803a9",
+    "5d84c2f51a7914e7bc12145348b13e0c65e88475d8ac2635412ea44fb6a34ba0": "clu_ae447acfe1",
+    "911795798ac398f2db85447761d869d01bbbac2db64653204b2c1c4a681c02fb": "clu_be9e880f8d",
+    "0531b95c55cf629f168faacd18c202dbcf44cbd10b6e33707bb9810a69ab22e5": "clu_0e1b93cb9d",
+    "8f503ed9cb15d16577446fd4af3060711f56947cf643e53703a58c3ab41ae7ae": "clu_26b53abc13",
+    "b027f2bb6184951ba317ec3d6edac9511169d9825fc3dd76bc38bf0abcff081d": "clu_243437921d",
+    "f23773ee4e45b66a0fa5c879e93f0da8ef7f6ca98b3ae26177d1a0c08e2bb0bb": "clu_34473be16e",
+    "d882a491bb0660201f280d9f9e462a22dbc06e425b65e08e60cfbe105918288c": "clu_8a3c24c96a",
+    "167ce8221c26f6e1319ab18d1dba61d90808b5e04732da767a8500a4b73630bf": "clu_12e0f64d9c",
+    "de2a01d6fb55b057fbe0f3312d5c2fc7f941d455f5b117bb66a3a011bdfb1dcd": "clu_e80f77cfb1",
+    "fb55a6bfdfeb74de7baeaf1225da8694cb46bebf3c033e0ea34d691d612f1b96": "clu_a46de87582",
+    "9e1fc113d5e005dbbcf678c2f7da8d359db69dbbd21a3999466ad48346e5c208": "clu_116d85a33e",
+    "e3512951e2613279c7bf9d4ed82e67ac3323cfe62b4725aa138b52399a70be1e": "clu_100b2774fc",
+    "2b3490b97d118d6405dc50b4b93794e594adcdaf2ddeb515d461837c2fea7d90": "clu_267a418f37",
+    "1f854ab833da177a572c3253da31eab7447fbd0351ad0a2e9394e3aded1cda47": "clu_ed573da558",
+    "bbc4c16bd4cb2521d7970b6035bbf81fee22ffbf82e12d0183c5ca1207787f6f": "clu_589826ba75",
+    "1a1c1119538a2ef932de452089adb4f3a4d3ccbbc638024dd997def4f3b2fc44": "clu_de6a01e7dc",
+    "94aa93584a26f8a763b06ec64e141561229e57416cacc80064cf6b6357615121": "clu_b56cf17fea",
+    "d129ae0a0d2a9584ade3c957be04047da56a7e05a40ab358d56568c263f2ec41": "clu_e77e4c46e8",
+    "0932ddb1c74b194ede52bdade66192af3749402caea31645741dfe9f9b5717b5": "clu_3cafe9cb48",
+    "7c8c89ee9b8f62194a960031e5fd03889606d4093975e243bf38a5ebccaae84a": "clu_272ee649bd",
+    "2939d8744bf6518f3ca507de1aa262854fe9a8a37f331db01dfc445be2470c4e": "clu_f718689eca",
+    "897b75a18f5246cdfff6b5e712ba3a851813ac6192043a477559e5c54f4f239d": "clu_8f29cd5581",
+    "553eb4e6b98c38dac83e08909aa97e73e4e154251a8df190b595e72cd2ba9385": "clu_8860a0b85f",
+    "0c58240d94530dd6a6dd52a378ecf71a7ee9881b602e35775cdebc234185a245": "clu_114a8982cf",
+    "9aa3ab4ef8c0834fe1e99ea60975e5be87c52370120a99fc0fa615f485b851f2": "clu_cd1ec118da",
+    "d19b3f4c41739f663644ea13d27abcbe4f19f4bf7dd84211d5d58f551e8d6457": "clu_131705a7c7",
+    "9878adb26c86d4049922c40744b8956fd059bc8c37cabc865af3138523d17d84": "clu_ee2f165489",
+    "a37ed336bf71f4459fe0aa0a237facbe73340d2430c6bd6327b4b62fff8a2486": "clu_3a5346f38e",
+    "cfa9e02d8b86a24928a4080d400c2317145b9f52326b443d70205656fa6877c8": "clu_4c79cc567f",
+    "d501796a65d7e6f31f96d2ddd4091392ef1762c1e18eedf2eec2e55d862639c0": "clu_88fbb365c0",
+    "44d72ee88d97f8af95d6cbad3ab10b5749fccca4065a49480c8017127839eafa": "clu_46b50db5ed",
+    "fab940d809e7134b78c15476386b77d16c7cc374226ae1759101d682b073437c": "clu_b4cd6da466",
+    "95067b88845ab38849c016c2c2d4e9cabe1e7ed9b63b1e0608c6b8d800e8ba09": "clu_0e47a51feb",
+    "90cb1973af5f8c6529130342cd3a360ce54a25ee3d40e024fc58a45c89be2e65": "clu_29e1ec31ec",
+    "28e1ec43d8c5b15e663c82076b66f7f2e39aef572f050cd3962a70b8b3097498": "clu_9597be36d2",
+    "3ad484d468967d2e8eab2ec5d81eb35b3ef2cd6b477c29cdbf20f882f40287c4": "clu_c19db2547e",
+    "2613483d5f727a2f5c78bcf0358f34fed08de54b0cecb71af8e7e1738e59db9e": "clu_4d1d73b879",
+    "c6ced16ef5125169c3233256a87f50430b4da26ea17cdb2dd40eb610752c7422": "clu_46102755b9",
+    "28d9b68ad9978d402cb3d345a16d9489b6a0e55c0be4ca8efdf3ea95408b2a73": "clu_ada104ddef",
+    "335da8de6b0619f056349e54c765ec37bcce2183033c8f0f196e5dd94c5355e1": "clu_a705e922d8",
+    "6dc0c42a794a43496e68f7089baa8564935b89f1e7faa354a0c1600dea8d7f6f": "clu_175ac8a95a",
+    "d54b8f261f44779c5a15bcd53dac0ab59c94c182bc29e5a6519f62de7bd60b14": "clu_60008f4145",
+    "947cdd1710b510c9135d5810297e5ad33df9e3f5feed398089b60cdbfcff5f0e": "clu_e6ab71f807",
+    "ca06bd01f98d36e5d08311e4a19ccde9637ccc43b9eed34596efb38405b0ac0a": "clu_93cf79a64d",
+    "50dec80a3a24f07e70ca6bf87ab38d849644f205af5b70045adcc4e930f28832": "clu_b7a94be23d",
+    "e5542b8ab12b4f715569f6d470a486fbd73575a950d5f62102b3d20031703fec": "clu_1826c0a24b",
+    "34952bdbe5fa0a54dd21e079c59f6fc4e820da31253e9087720ad31c16bd6ba4": "clu_4b6190454e",
+    "179b303c5ea9915a9c04ad28cbb76bdc6582f824073c672cf42e52833dc4bf10": "clu_2a073e92f5",
+    "a5ce5d538b6bed52bd30048cafdfaf97d607c84f00ab5781df742336dfa251af": "clu_8c0ac5d683",
+    "c3bf314bad86949516af5296dd02abff93ee9ef3b3984f8a5463cd73ae79d287": "clu_74a6674a4a",
+    "9bf7f89034b721c3aa8f15d39321528a19173189847f93b27105fec017bd350f": "clu_a2bbdb4426",
+    "f9c665d464af5397c1ebef564cacc6416c2e797598735daa0c5dc03ca60f058a": "clu_6777510200",
+    "0cb54621bd346ac2e0ecea8a1cbec87b0feccb2b5a7b28277b546b7ba9d058eb": "clu_3a49f53be2",
+    "4c890e3969f8e70c3f59686394bafb5e78fa4b9ae90e7aa6861cb88d64cf6b70": "clu_cfe00afd5b",
+    "5435dae121a02d7fd6bb3fe8a0274e3c5a0f9fc3ab5794b7c3eb98b242e25e22": "clu_5fc407850a",
+    "3e566fc6b2df359409a2afd222a01e78a4fc5cfe30d7d1b51da67650d2843eba": "clu_26e35ede10",
+    "16cb5344bc31362ca4fa794957ee5d9fef11b8ef1675d529e4a6b10d2c8a52ae": "clu_8464e10fa0",
+    "56fb5721745569f0c55086b5e8e92c810eb1c6b38c9d7e7380db496de99041ce": "clu_a5009bbae6",
+    "6dc86aa6766b5f5a5e95dea52ff12a783209836eb4a4b0a85c2d148f285e9795": "clu_f51971fd7f",
+    "310ef6ccb5961ce515075034736803d43728ca5013c7ea0f1262b1e853883e7f": "clu_dc5a6649f9",
+    "3b7264686ebf5099876db55146fe35352fadab128fc252da73c08b41573c820a": "clu_b02aba4892",
+    "efb48432bffa4a9728062ca40646c503f6c69f794baed95ea47bc2ac305fcafa": "clu_ad982a5eea",
+    "9cf87f3082ae386c8b35999e72cf16fd9eb5a863e9d0f60c530976d34dd7f2e8": "clu_cb4f8cd7c5",
+    "58c22aff6b34c8315ea85af24264225dc1dbc4471a5caf0f7cd6bf836ee26acb": "clu_d2574d2138",
+    "e02003beb7bc960b37683ea97cde06c0e8fb747c35ed9e3f1e47699d8ae76c0e": "clu_62802421b4",
+    "9a7bf52679a496c3b38ed892c39ad2f1ccf19059748d1bd3b9db64375b701365": "clu_bdfb359e8a",
+    "ea21fccaa6989ce3db3b2bc9625c607e20a29746b8aa884900bd6b0bfb8c09e9": "clu_90de5bcd7c",
+    "eb8ab35b87bb49092539d0a1f684214a9cb93634b693cf077425291b1a56a6fc": "clu_a4bf94d4a2",
+    "c533ecd2bb48949994bf0e78ede9b04a7d4656ce7f1e057509b5a86f5d3dcfb8": "clu_f61ee274bb",
+    "077b389a61f4f94fd4db5a90bea763532c727af80b454cd6963814f84349235b": "clu_425bfe8b4c",
+    "938dead0db68d2d3e1209020f857ff61b94f32611018e65a888796dd56f4d249": "clu_01087ded33",
+    "cfe95bdcb1ad527384205ffb5ec6aacb5d31dc060b1f5af6b185838eec67fd33": "clu_3da64a5011",
+    "9cbb1f2558cb77c269ea3bd30312d9cbc2612c709897b6d2b3217a63f9028c35": "clu_d8a3a10331",
+    "ea8a82691a92ae5d54786d21188bd06cee6ab83264aeeb9be8300eeca9ab4004": "clu_88661951b5",
+    "799bdc863a585b09515f0457d18dbc9b02d8b98a2f7bd8b7bf67d30674eee958": "clu_cf8b6c4271",
+    "bd7d7154c00e93aa1d50289f8115876dd22054732bc33801f38aa4d219cbd784": "clu_0ff2333a95",
+    "923b03e75a0356f0d71cae79c96451180e8c431e8c1b0a90a3d8950d1580f0bb": "clu_d88f7a147b",
+    "9769349f5dce83b33864b1defec0b0df95b95389f2970312b33eaa13a1a22096": "clu_35bca443ba",
+    "9e71314fbd59719ccb1d80408a396bf676f3cf554acea8c8b228b607e6055053": "clu_6d685340e3",
+    "21d9186136a793f6486475d62415395c66d3e191dc3dd17ca3918e73d0b6f9ca": "clu_041cbe7d26",
+    "88a6e729d9bd37233edb1cfb455a588ee6c46230c7be1d1de15536db28360ccd": "clu_e648e1e1bc",
+    "7a83b539912ca465eee853c3f9a54adf225c7600469c224291e8cb905ffe8b5d": "clu_2ad6c3c4ea",
+    "f8869ebd2148c0424ff034b8b7fdfc55f0fcbb06a3f765f3b0cfca36d877e72c": "clu_b0936387f7",
+    "a113146c6d9689953cd4c3c195045462d0fface21912da5b2d77b1c0b4700c6c": "clu_4331861b61",
+    "84643c1344e2c2c3cc260a60f03dcacdd1779ff8e5ede0a541253782831c675b": "clu_da27bf7434",
+    "3a21a3c2aad65ee3fb717d8bb08a17a81878952a07d1473ca18542c0de97d786": "clu_63d7fcf4fe",
+    "0f295cac7cae01b70925b3fff3c00509f2dcb2c57ba1987fcf35b6489bafb88d": "clu_efe6e07d58",
+    "2b550aac254a9818c63a15f5dca225c9633604ec3f5aaf115015f72d6f90d61b": "clu_c0001f3f86",
+    "f6c27dd54b823680b5648a0612280f8d076891196c2f0f352b70d50aaa84b0ef": "clu_39b214c501",
+    "dd1098af62267c7067d420d3cf139679245e4bba07a22edcfe530f9925f353ba": "clu_18e688a896",
+    "bdf9454bd672f7cf8db302fdb62e82e1789f5e371971e0a556c1b0e75db4d9a3": "clu_a3896dab44",
+    "29a443eeeb96dd3802b23e1f7800ad7f9bc9204907577a80266a4ae404114f4f": "clu_4d6dbe36fa",
+    "5bb11e6ae61f280ec40397aed1941d49686539d0d2dce5fc847baeb37efc1a7e": "clu_5dcc046a47",
+    "b050ae6390bde0c2f2602353e640a4a1345cecaccf1ccea1e17e0c7db856118b": "clu_a340f3a8c0",
+    "91052fc800462d12abe84911f3e45abb80eed24a8ed762dfcf41e4392a7452ee": "clu_0fa155bc6d",
+    "5eeb0e83cb85bf71232c992bf16e129408ae5b22992bae38e1e123481a2546f0": "clu_1b8e4f8a1d",
+    "50c1af38fcc4ad69acaf00cd0049d8c0eaffbf74ca189dd23ef3f30f540ca858": "clu_f64b72d2ee",
+    "c1e02fb33831c1cb8de81a07508fa2e8cd61136675a77fb86b9441ac37a8f99e": "clu_7c0a408304",
+    "0029a327cc5071268d5b5f142dc70e9411febff7b9bb6a617b7961a70b290962": "clu_ff9b5c5d3f",
+    "0d2d6675f6fe778cd40e7ad7436a1a1ba3bb4892b0b09e1fb19071b0b0ba1c8e": "clu_4c424c09e8",
+    "cdcd0f7c8544fa386b6582d3ebeb8c894249768e12f080806b1213017efb41a0": "clu_01fffa8834",
+    "9b51c12e4ff3d9ef9c3d60c3e977778eb18fb1ddab9a0f461167ab6b01b2ea1a": "clu_5729ad54cd",
+    "72b10a31bee31c1f9d76d915c3ed1e02868f85abb02e8bf2b0260a3bc29dda82": "clu_a023c2314d",
+    "8734c4faad6723884546de128c91a7fe7727b5ff75db5ac9f451d256917a6813": "clu_48572f6113",
+    "6ca89e13ee4840f5e94b72fe2cf66b2c47b603e9dc8d5c6672226ec1afadcba5": "clu_d0218c0f0d",
+    "205b00b0c46206a086a6528c13ea55f2a9016df8c0ef494c3fb33d05cafef0ad": "clu_2f79cdb9d2",
+    "6e30a7ee8e374c0a4f3523578357139433c66e48c9b3911f22d2ebed529f1644": "clu_297e5e2de8",
+    "bb375f363346684425fe95432c3f6db68bb0398727583113206e8a97c1ec50cc": "clu_5ba0585ea5",
+    "4c4cb727716eaaf7a017f7fd08d96b9fddc93d98856cb67bb37dd1a3de309ec7": "clu_84644472d6",
+    "1ba5c06302cbb55987286aa1ea8ce7bb1d9bd63d84f51e8b9c9a277e581fb51d": "clu_a8041e32d6",
+    "a5161328b7be8a08be2d7e2c50bd64a6878e821fa4006336a9dcea6d52a78510": "clu_4bc2163587",
+    "0c833b895938dec223cc025e02b3213921d4e8db3a2a3bdb47df5f3d50fa36f1": "clu_c60cdb4f6b",
+    "5a2ea83ef3a64277af0166db9b492fff2558171875b12a1fc3de5fbc6abe1184": "clu_f96b0ffa6f",
+    "cd0acace5fd00d1b6357a6eeb0e9a570ac073fc4b8ed09971f396f2677d813b8": "clu_ae61ee2dcc",
+    "f853e3e11c55b9f4fa00d91867e2d110299f7ff450637ef362987e47c35d9d7d": "clu_d85334c98a",
+    "9d3873863f14343849a6824f19e2f1a2cc2f60679f7817820d990233fc73acd3": "clu_4b7046f58d",
+    "5f1c1e6adfa292be9b85d86c25e60d25c7264662aa44b3bc7b1de17d30a4607a": "clu_799a18b82e",
+    "7b5787f2bda1473e46eca9387417058a37a2e4d25a6e14f841ab2f1414f37be3": "clu_00790c4263",
+    "e3e4e19b1bfc09013fe8f59ef2989c878c66235c3bb38fd1f8cf7ee4fbdc6af4": "clu_60333ffe00",
+    "b90862154fce5a5f327a23f40540cd653648bd34781448db37d77be42cc8be05": "clu_89c88f078e",
+    "b83577dba87dd705bc8f5fcfd07337e99bb523d93517d76b09b3f4793899a638": "clu_9868252743",
+    "97fd62882bcaca6d7f7c2341d7a761adb3c0b1d3a5974b06d0c61418c2c14dda": "clu_4202f0dfdc",
+    "815a0ebad28dfde0e76d743f5f9a6821051ffb7606a5dadb9d4dbd9b5f9c5d2b": "clu_6b582105e9",
+    "6a9e6435cafe4995ed552f8b936961073c87b979404de9d5dc44284bcb255846": "clu_06909c7569",
+    "549d3551ad797212850cad012a1ca890bea4d35f6e6c99003026e82127323548": "clu_72ad058a6c"
   },
   "by_key": {
     "office of the federal register::certain wireless communication devices and components thereof; notice of a commission determination to review in part a final initial determination finding no violation; commission final determination finding no violation of section 337; termination of the investigation::2026-12-21": "clu_92b0522bbf",
@@ -156,7 +940,399 @@
     "office of the federal register::foreign-trade zone (ftz) 265, notification of proposed production activity; unimacts company; (steel tubes and tube splices); conroe, texas::2026-12-21": "clu_a1b2a06f75",
     "office of the federal register::administrative declaration of an economic injury disaster for the state of new jersey::2026-12-21": "clu_873cc312f8",
     "office of the federal register::responsibilities of sponsors and investigators for clinical investigations of drugs and biological products::2026-12-21": "clu_562f8812ec",
-    "samsung electronics::samsung unveils ‘the first look 2027’ teaser::2026-12-21": "clu_08efced6a0"
+    "samsung electronics::samsung unveils ‘the first look 2027’ teaser::2026-12-21": "clu_08efced6a0",
+    "board of governors of the federal reserve system::federal reserve board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through december 31, 2027, until its final rule revising the requirement takes effect::2026-12-21": "clu_3fdd133f3a",
+    "arxiv::masked video-action prediction::2026-12-21": "clu_c2654b0e51",
+    "arxiv::sam-foundationx: an open-source, end-to-end perception pipeline for millimetre-accurate zero-shot 6-dof pose estimation::2026-12-21": "clu_3f358f85e9",
+    "arxiv::evolog: tracking knowledge evolution with logs for retrieval-augmented generation::2026-12-21": "clu_50550bff0a",
+    "arxiv::caredrive-v2: single-trajectory refinement across driving planners::2026-12-21": "clu_498f583266",
+    "arxiv::where should observations enter? dual-path integration for continuing sensing with recurrent gaussian states::2026-12-21": "clu_20964c4fcb",
+    "arxiv::aspect: agent-specific parameter-efficient core tuning for multi-agent llm workflows::2026-12-21": "clu_454119d6ad",
+    "arxiv::rolt: robot learning with text::2026-12-21": "clu_652ba7fe5b",
+    "arxiv::os-native agents: autonomous task management in the dynamic mobile world::2026-12-21": "clu_cdc1e567b9",
+    "arxiv::aion: agentic intent-driven orchestration for ai-native 6g::2026-12-21": "clu_d483eada7a",
+    "arxiv::settlement-safe serverless compute: verifying exactly-once metering in dyson, and where it still over-bills::2026-12-21": "clu_ca34893618",
+    "arxiv::fockqkan: quantum photonic kolmogorov-arnold networks::2026-12-21": "clu_94e99acd84",
+    "arxiv::deeperswe: same repository, deeper tasks for coding agents::2026-12-21": "clu_e792170d28",
+    "arxiv::frequencies rank, probabilities allocate: calibrated draft trees for drafter-free speculative decoding::2026-12-21": "clu_fd04ad0285",
+    "arxiv::hidden in plain pieces: jailbreaking lvlm-based embodied agents via compositional environment injection::2026-12-21": "clu_aa2aa0d175",
+    "arxiv::damg: difficulty-aware model growth for efficient large language model pre-training::2026-12-21": "clu_900f6cee84",
+    "arxiv::sae-locked lora: edit-specific sparse-feature gradient routing for low-interference knowledge editing::2026-12-21": "clu_ae7af67504",
+    "arxiv::recovering unlearned information in llms via inter-layer guidance decoding::2026-12-21": "clu_a1a2c6f9cf",
+    "arxiv::flux3d: high-fidelity 3d gaussian generation with diffusion-aligned sparse representation::2026-12-21": "clu_ba697f1326",
+    "arxiv::no expert left behind: calibrating moe quantization from the router itself::2026-12-21": "clu_b5a944e6e5",
+    "arxiv::spatialafford: unified spatial context parsing for 3d affordance grounding::2026-12-21": "clu_7e09327fd8",
+    "arxiv::factored q-chunking::2026-12-21": "clu_677d3c94ea",
+    "arxiv::third-arc: diagnosing perceptual bottlenecks of llm agents in interactive games with unknown rules::2026-12-21": "clu_7dc3c01708",
+    "arxiv::scalable search heuristics for inoculation prompting::2026-12-21": "clu_d20946329e",
+    "arxiv::rethinking item response theory for llm evaluation with item-marginalized maximum likelihood::2026-12-21": "clu_19cb9fb65b",
+    "arxiv::a black-box test for assessing concept learning in llms::2026-12-21": "clu_1dd2e00d3f",
+    "arxiv::physics-aligned finite maps: recasting physics-constrained generation as next-state prediction::2026-12-21": "clu_1fd7cd5b03",
+    "arxiv::musical concepts in the latent space of symbolic music llms::2026-12-21": "clu_9a35c012b2",
+    "arxiv::harnessing frontier models for closed-loop driving::2026-12-21": "clu_972bd1f451",
+    "arxiv::sensitivellms: privacy and bias control using ner applied to ai recruitment::2026-12-21": "clu_a59d3f3a82",
+    "arxiv::compiling natural language governance into executable enforcement systems for ai agents::2026-12-21": "clu_68af0b8a53",
+    "arxiv::code as policies via geometry-conditioned branching and evolution::2026-12-21": "clu_914aa24807",
+    "arxiv::where concepts fire: spatially grounded concept bottleneck models::2026-12-21": "clu_d9d175f969",
+    "arxiv::when what to model is unclear: developing social simulations for wicked policy problems::2026-12-21": "clu_9e55d56ba1",
+    "arxiv::conformal preference weighting for label-noise-robust direct preference optimization::2026-12-21": "clu_af65fe4604",
+    "arxiv::eventvla: where actions meet the world::2026-12-21": "clu_b91796ea02",
+    "arxiv::physiological world models need an explicit model of observation::2026-12-21": "clu_3a5652ed82",
+    "arxiv::sparsedflash: dynamic context retrieval for long-video speculative decoding::2026-12-21": "clu_f296bc72a0",
+    "arxiv::bridges to support: understanding practical opportunities and boundaries for ai during mental health crisis::2026-12-21": "clu_64e6255da1",
+    "arxiv::mappedattention: grouping similar keys into virtual pages for sparse attention::2026-12-21": "clu_72cd87daf3",
+    "arxiv::delta steering: can rlvr math reasoning transfer across models?::2026-12-21": "clu_16943ffa20",
+    "arxiv::who holds the wallet? a multivocal review of authorization and recovery disclosures in transactional ai agents::2026-12-21": "clu_6154e087f6",
+    "arxiv::safedarwin: anchored evolution of context-conditioned safety memory for vision-language models::2026-12-21": "clu_0092e50673",
+    "arxiv::docptbench: benchmarking end-to-end photographed document parsing and translation::2026-12-21": "clu_b64c25d2b4",
+    "arxiv::filter-guided evolutionary gene selection with a regularized neural network for colon cancer under unbiased nested evaluation::2026-12-21": "clu_aa23c0786e",
+    "arxiv::triad: a tri-mode autoregressive-diffusion language model::2026-12-21": "clu_7425ca279f",
+    "arxiv::measuring and mitigating chain-of-thought forgery::2026-12-21": "clu_1333d6fb22",
+    "arxiv::beyond codebook uniformity: triplet-level metrics and triplet-driven semantic ids for generative retrieval::2026-12-21": "clu_b498e227ac",
+    "arxiv::agenttackbench: multi-host long-horizon penetration benchmark::2026-12-21": "clu_b2a1460a5d",
+    "arxiv::exact, batch-invariant and fast test-time query optimization for late-interaction retrieval::2026-12-21": "clu_3dec602112",
+    "arxiv::a qualitative test-risk mechanism for scaling behavior in normalized residual networks::2026-12-21": "clu_fb6b246766",
+    "arxiv::machine learning-based physics-guided spectral fusion for glacier detection using landsat-8 imagery::2026-12-21": "clu_be3d92cf6b",
+    "arxiv::can a callee still detect an ai caller's watermark? speech watermarks through telephony codecs::2026-12-21": "clu_0dc1ce83d4",
+    "arxiv::syxplain: a language-model agent system for interpretable equation discovery with symbolic regression::2026-12-21": "clu_8817b05d55",
+    "arxiv::imprint: rethinking retrieval for long-term conversational agent memory::2026-12-21": "clu_e6faea20c1",
+    "arxiv::agentic proofreading for live-cell microscopy tracking::2026-12-21": "clu_ee1bee6833",
+    "arxiv::alpharesearch: a self-evolving agentic approach for alpha mining and optimization::2026-12-21": "clu_1476eb4c89",
+    "arxiv::canvas-vln: from future plans to execution-grounded memories for vision-language navigation::2026-12-21": "clu_d69bec5206",
+    "arxiv::developing a super intelligence (si) agent system for ncnr tools and data::2026-12-21": "clu_9fb354e7c5",
+    "arxiv::physics-guided neural surrogates for tree-canopy electromagnetic responses in sub-6 ghz wireless ray tracing::2026-12-21": "clu_0409418a0e",
+    "arxiv::layer-wise client geometry for personalized federated learning::2026-12-21": "clu_821f0ed006",
+    "arxiv::prism: towards efficient and powerful multivariate time series modeling via frequency-aware partial mixing::2026-12-21": "clu_c946818f12",
+    "arxiv::diffusion integrated gradients: controllable path generation for flexible feature attribution::2026-12-21": "clu_183b679d02",
+    "arxiv::decomposing and quantifying asymmetric coupling between constraint compliance and semantic accuracy under prompt compression::2026-12-21": "clu_0a2319708e",
+    "arxiv::useful, ubiquitous, uneven: findings from google's ai & economy atlas 2.0::2026-12-21": "clu_1d7ad45893",
+    "arxiv::synforge: agentic ai-assisted secured high-level synthesis for integrated circuits::2026-12-21": "clu_ada62fbd66",
+    "arxiv::refactor: reflection-augmented agentic video generation::2026-12-21": "clu_c5f7dc8e98",
+    "arxiv::training-free speedup for retrieval-augmented generation with staged parallel speculation::2026-12-21": "clu_1a24a70c56",
+    "arxiv::quotaaccept: exact and optimal sequential verification for multi-candidate speculative decoding::2026-12-21": "clu_179bb4337b",
+    "日本銀行::【記者会見】植田総裁(12月18日分)::2026-12-21": "clu_1122c9730c",
+    "arxiv::medcobe: diagnosing llms' collaboration failures before clinical deployment::2026-12-21": "clu_317abbb87c",
+    "arxiv::agentic neurosymbolic ai in industry: a nesyops methodology for safe ai deployment::2026-12-21": "clu_86d5d6d37b",
+    "arxiv::humainflow: a no-code tool for socio-technical process simulation and fairness analysis::2026-12-21": "clu_acc746509a",
+    "arxiv::bayesian control for coding agents::2026-12-21": "clu_c9719c253f",
+    "arxiv::strategy discovery, ape-systems and provable separation from planless llms::2026-12-21": "clu_a2b5107d83",
+    "arxiv::designing digital journalistic agents: a three-country experiment on audience preferences for ai interlocutors in the news::2026-12-21": "clu_449c1c60e2",
+    "arxiv::charm: benchmarking capability-to-harm generalization in generalist robot policies::2026-12-21": "clu_83e555d72f",
+    "arxiv::jepath: a world model for first-person navigation::2026-12-21": "clu_4a775839ec",
+    "arxiv::annotatellm: a web application tool for llm-based text annotation::2026-12-21": "clu_60882cb849",
+    "arxiv::graftgs: grafting gaussians by shape inheritance and color harmonization for 3d scene inpainting::2026-12-21": "clu_2e2fbe6664",
+    "arxiv::llm as a privacy agent: investigating interdependent privacy decisions::2026-12-21": "clu_81fd4faa14",
+    "arxiv::spectral perturbation based active learning for tiny object detection::2026-12-21": "clu_41880cf3ec",
+    "arxiv::consistency-driven co-evolution for self-supervised cross-representation learning::2026-12-21": "clu_2ff71d9b55",
+    "arxiv::semantic fidelity, readability, and affective tone in clinical llms::2026-12-21": "clu_02561c6189",
+    "arxiv::the newslabs leaderboard: evaluating language models on the work of journalists::2026-12-21": "clu_dc14e2a95e",
+    "arxiv::continuous select-and-prune incremental learning for encrypted traffic classification in distributed sdn networks::2026-12-21": "clu_412ef99452",
+    "arxiv::from script to speech: contrast-preserving grapheme-to-phoneme frontends and text-to-speech for six languages of nepal::2026-12-21": "clu_03f590cbf0",
+    "arxiv::off the record: demystifying multimodal side-channel inference by frontier models::2026-12-21": "clu_7771e4cc91",
+    "arxiv::learning from last-mile failures in fine-grained robotic manipulation::2026-12-21": "clu_a18ddd3410",
+    "arxiv::primepcb: can autonomous agents achieve physical design closure for circuit boards?::2026-12-21": "clu_f8bcf61efa",
+    "arxiv::consilient persona induction from observed behaviour for user simulation by language models::2026-12-21": "clu_5ce73dfe02",
+    "arxiv::provmem: an authority-to-commit monitor for persistent-memory llm agents::2026-12-21": "clu_41a5386f5c",
+    "arxiv::dynacast: intervention-grounded state for long-horizon language agents::2026-12-21": "clu_945e41c2f0",
+    "arxiv::tinycycle: time-series forecasting in 30 parameters with closed-form fitting::2026-12-21": "clu_6fd33b57c3",
+    "arxiv::decentralized agent swarms: how do agents communicate and coordinate?::2026-12-21": "clu_dd5484fa96",
+    "arxiv::fast, cheap, and faithful: a regional sandbox for autonomous recsys research::2026-12-21": "clu_9cfebd2f13",
+    "arxiv::caps: cascaded adaptive pairwise selection for efficient parallel reasoning::2026-12-21": "clu_4532117ba5",
+    "arxiv::traceconf: visually traceable and calibrated confidence in multimodal large language models::2026-12-21": "clu_bfc5029e85",
+    "arxiv::continual learning via activation modulation::2026-12-21": "clu_8e9b881f02",
+    "arxiv::r3dbridge: structured-latent bridge for 3d restoration::2026-12-21": "clu_01d1da3483",
+    "arxiv::does order matter : connecting the law of robustness to robust generalization::2026-12-21": "clu_8e2492c2af",
+    "arxiv::learning to resist poisoned memories: an empirical analysis::2026-12-21": "clu_e9804a6192",
+    "arxiv::linear token unlearning: a zero-dependency framework for multimodal llm unlearning::2026-12-21": "clu_e1650d1e2a",
+    "日本銀行::(論文)金融研究所dps:金融・財政の連関と意図せざる均衡::2026-12-21": "clu_9085b25978",
+    "arxiv::a gtfs ontology: dual-profiled owl 2 dl and owl 2 rl representations of the general transit feed specification::2026-12-21": "clu_d4e44679fd",
+    "arxiv::controllable synthetic data for data-efficient object detection::2026-12-21": "clu_ff728c60c9",
+    "arxiv::runtime performance introspection for specialized os policies::2026-12-21": "clu_e7880beb85",
+    "arxiv::learning the optimized transformer structure from generalized residual constrained training::2026-12-21": "clu_f97051701a",
+    "arxiv::dispatchevolve: autonomous policy evolution for industrial ride-hailing dispatch engines with multi-objective constraints::2026-12-21": "clu_4b2d0e90e8",
+    "arxiv::community alignment for ai community note writing::2026-12-21": "clu_e2d1775274",
+    "arxiv::polyphonic agents: scaling multi-agent automated discovery with directive divergence and selective convergence::2026-12-21": "clu_6a90150313",
+    "arxiv::spadets: stable pattern-guided delay estimation for multivariate time series forecasting::2026-12-21": "clu_d6984d224f",
+    "arxiv::swan-aisql: relational techniques for efficient semantic query execution::2026-12-21": "clu_083190fb5d",
+    "arxiv::learn in space: on-policy distillation via spatial divergence for vision-centric reasoning::2026-12-21": "clu_3a788aa53e",
+    "arxiv::rubric optimization for llm-based automated grading with data synthesis::2026-12-21": "clu_05f4b93753",
+    "arxiv::do 3d molecular samplers need a neural network output at every step?::2026-12-21": "clu_de4f9032cc",
+    "arxiv::governed generation compared against high-quality instructional materials: an expert test of grade 6 mathematics lessons::2026-12-21": "clu_422dd6dd9d",
+    "arxiv::papercontract: coordinated paper-to-video generation and localized revision via a persistent state::2026-12-21": "clu_b7763dc01f",
+    "arxiv::an analysis of national ai strategies in africa::2026-12-21": "clu_1fb59e284e",
+    "arxiv::newer models, same mistakes: measuring package hallucination across successive language model releases::2026-12-21": "clu_e1378a9705",
+    "arxiv::conversational commitments as lexical priors for gender judgments in large audio-language models::2026-12-21": "clu_22f0223c6e",
+    "arxiv::which answers does option rotation fix? reference-dependent gains after medical vlm fine-tuning::2026-12-21": "clu_43047eda6d",
+    "arxiv::tts-route: query-adaptive test-time scaling graphs on the fly::2026-12-21": "clu_20bba90401",
+    "arxiv::parallax: simulating organizational ai adoption across many worlds::2026-12-21": "clu_86929e89d9",
+    "arxiv::encrypted top-p sampling: an output-distribution audit and a ckks threshold sampler::2026-12-21": "clu_b202390054",
+    "arxiv::confidence coordination: adaptive decomposition and execution of long-horizon tasks::2026-12-21": "clu_e9247a9b8c",
+    "arxiv::semi-implicit belief approximation with learned transport and reweighting for pomdps::2026-12-21": "clu_90921ebbb5",
+    "arxiv::xfract: an agent-driven approach for detecting pathological fractures in paediatric radiology reports::2026-12-21": "clu_f42329f094",
+    "arxiv::llm-based multi-agent coordination for supply chain disruption recovery under partial information::2026-12-21": "clu_40bcb7d655",
+    "日本銀行::金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について::2026-12-21": "clu_e08b5110d0",
+    "arxiv::written under policy, executed later: tool-written files and what it takes to stop them::2026-12-21": "clu_7ace8c5777",
+    "arxiv::encoding move recommendations using hanabi hints::2026-12-21": "clu_25627971f7",
+    "arxiv::aspire: a weight-space programming system via generalized schur-complement absorption::2026-12-21": "clu_e66bb2fdb1",
+    "arxiv::fire: failure-informed recovery post-training for real-time visual combat::2026-12-21": "clu_a9b18bb8ca",
+    "arxiv::lobre: transferable limit order book representations for low-data regimes::2026-12-21": "clu_6fe844b10d",
+    "arxiv::autoir: auto research for image restoration with llm agents::2026-12-21": "clu_e18505f73c",
+    "arxiv::cream: a smoothed augmented lagrangian method for stochastic nonconvex optimization with robust constraints::2026-12-21": "clu_a8f80c78be",
+    "arxiv::enactphys: executing evolving physical processes in video diffusion::2026-12-21": "clu_9aa7b44ad7",
+    "arxiv::reveris: adaptive reference conditioning for few-step visual effect transfer::2026-12-21": "clu_7f8f0416e2",
+    "arxiv::when less generalizes better: walking speed, motion representations and clinical meaning in cross-cohort gait grading::2026-12-21": "clu_0b3a1a4654",
+    "arxiv::omni-safety under cross-modality conflict: vulnerabilities, dynamics mechanisms, and efficient alignment::2026-12-21": "clu_af6c83ad19",
+    "arxiv::a wrong turn in addition: generation, routing, and correction of arithmetic errors in llms::2026-12-21": "clu_cf7714016a",
+    "arxiv::perceived role fidelity of llm-generated internal family systems-inspired inner-part utterances::2026-12-21": "clu_32e1cd09ac",
+    "european commission::daily news 21 / 12 / 2026::2026-12-21": "clu_16a11b177b",
+    "arxiv::dasharena: benchmarking llms on interactive analytic dashboard generation::2026-12-21": "clu_2160f78365",
+    "arxiv::decision-aware bayesian active learning with strictly proper scores::2026-12-21": "clu_3bcc23b309",
+    "arxiv::tokenprint: a calibrated token-space fingerprint for language-model provenance::2026-12-21": "clu_d1dd4dea28",
+    "arxiv::learning from what users do not say: self-evolving assistants by internalizing latent thoughts::2026-12-21": "clu_fec8b1db9d",
+    "arxiv::llm2vm: constrained distillation of llm recommenders into value models::2026-12-21": "clu_5a12591417",
+    "arxiv::acts: controlling evidence acquisition before writing questions for search agents::2026-12-21": "clu_6498ba055a",
+    "arxiv::attribution without action: why gradient-based data curation fails for cross-protein fitness prediction::2026-12-21": "clu_9e0ce64d92",
+    "arxiv::a survey of multimodal ophthalmic diagnostics: from task-specific approaches to foundational models::2026-12-21": "clu_0ee5d09647",
+    "arxiv::thaw: a continuous-time world for cooperative ai research::2026-12-21": "clu_984ab724dd",
+    "arxiv::grecf: generative recommendation via continuous-space collaborative filtering::2026-12-21": "clu_349d963cc0",
+    "arxiv::how many adapters does a mixture-of-experts model need? shared expert adapters for efficient tuning and multi-tenant serving::2026-12-21": "clu_98bb45de2c",
+    "arxiv::grounding partner intent in physical outcomes for cooperative robot support::2026-12-21": "clu_74b29ffbbe",
+    "arxiv::cv-arena: an open benchmark for instructional computer vision problem solving with human-ai collaborative preferences::2026-12-21": "clu_0c0152733d",
+    "arxiv::refuto: testing formalized mathematics by interpretation::2026-12-21": "clu_91cbd98fa4",
+    "arxiv::mofagent: a knowledge-enhanced self-evolving agent for accelerated discovery of metal--organic frameworks::2026-12-21": "clu_5bb0b7fd84",
+    "arxiv::biovirtualcellbench: can llm agents predict how cells respond to genetic perturbation?::2026-12-21": "clu_2d6d99568d",
+    "arxiv::towards coherent mechanistic interpretability through inductive logic::2026-12-21": "clu_d7f5a744cc",
+    "arxiv::multimodal fusion on the boolean lattice: from local context dependence to global higher-order interactions::2026-12-21": "clu_d9d9169170",
+    "arxiv::contextual credit diffusion for llm post-training::2026-12-21": "clu_6b2da46c57",
+    "arxiv::learning to cache lora adapters and route requests for edge llm serving::2026-12-21": "clu_97ce245dc1",
+    "arxiv::bounding the illusion: a formal and empirical account of precision inflation, reproducibility, and robustness in provenance-based intrusion detection::2026-12-21": "clu_c728a4fa8a",
+    "arxiv::virtual life from first principles and recursive self-improvement: eight virtual organs as case studies::2026-12-21": "clu_d883ed3bed",
+    "arxiv::decision certificates without a shared snapshot: budgeted evidence planning for tool-using agents::2026-12-21": "clu_a791c15406",
+    "arxiv::phase-frame-object: pre-execution screening for one-shot imitation learning in robotic manipulation::2026-12-21": "clu_eefc3683e1",
+    "arxiv::discovery of adversarial endgame chess positions::2026-12-21": "clu_a9151a1e73",
+    "arxiv::think smarter, focus wisely: adaptive cognitive allocation for llm reasoning::2026-12-21": "clu_9c275c0f7e",
+    "arxiv::probability-guided reasoning: a new elastic test-time reasoning paradigm::2026-12-21": "clu_2df0e0ebdc",
+    "arxiv::paper2ale: synthesizing verifiable long-horizon agents' last exam-style tasks from research papers::2026-12-21": "clu_9dd9a184c9",
+    "arxiv::time series foundation models can be effective forecasters for irregular time series::2026-12-21": "clu_8c7214ecf1",
+    "arxiv::differentially private model merging::2026-12-21": "clu_6e2abfd47f",
+    "arxiv::baton: cross-model cache reuse for hybrid language models::2026-12-21": "clu_2a730a5b5d",
+    "arxiv::rendermem: rendering as a spatial memory read::2026-12-21": "clu_9985b10074",
+    "arxiv::mind-slam: a microcontroller-deployable neural dense slam::2026-12-21": "clu_f48087a37b",
+    "arxiv::virad: learning 4d radar semantics from vision foundation model with geometric consistency::2026-12-21": "clu_5837efa417",
+    "arxiv::incoherent feedback: eliminating residual-stream massive activations in orthogonalized pretraining::2026-12-21": "clu_7cea99d80c",
+    "arxiv::videotba: building time budget awareness into long-video reasoning agents::2026-12-21": "clu_0e77832150",
+    "arxiv::when does contrastive distillation help? contrastive learning strategy and student architecture in dialogue summarization::2026-12-21": "clu_eb72654664",
+    "arxiv::fred: a multi-modal autonomous driving dataset for flooded road environments::2026-12-21": "clu_a2fce0ec11",
+    "arxiv::understanding the expressive power of gnns with global readout::2026-12-21": "clu_d70faca9d1",
+    "arxiv::evaluation of llms from a preparation for teacher recruitment::2026-12-21": "clu_ecf6065081",
+    "arxiv::execworld: sim-ready world modeling from embodied videos via task-execution feedback::2026-12-21": "clu_6b60a53ef6",
+    "arxiv::culturalsynth: bridging the weird gap for more equitable cross-cultural opinion predictions::2026-12-21": "clu_c33958b3c6",
+    "arxiv::can misalignment spiral out of control in ai agent teams?::2026-12-21": "clu_0a95ebbd01",
+    "arxiv::the halt vector: internalizing a causal steering intervention for efficient reasoning::2026-12-21": "clu_9fadb78666",
+    "arxiv::shipped cutoffs, honest writers: auditing released text-watermark detectors on student essays and code::2026-12-21": "clu_d4ce72b587",
+    "arxiv::history-conditioned apple firmness prediction from smart-apple sensor records: a comparison of recurrent and tabular models::2026-12-21": "clu_fd4def7107",
+    "arxiv::glassbox for a black box: probing small llms' internal signals for better verification and reasoning::2026-12-21": "clu_05752a9b80",
+    "arxiv::cross encoders for natural logic: data and models::2026-12-21": "clu_6048477358",
+    "arxiv::manicycle: closing the loop on policy self-improvement with weight editing::2026-12-21": "clu_d8dcacc37f",
+    "arxiv::proactive memory for ad-hoc recall over streaming dialogues::2026-12-21": "clu_9fc2f6a1a8",
+    "arxiv::benchmarking and developing optimized agentic ai workflows for enterprise customer service in dual-control environments::2026-12-21": "clu_bda165dacc",
+    "arxiv::amnesic orchestration: multi-model agentic mathematical discovery on small token budgets::2026-12-21": "clu_a80777c894",
+    "arxiv::which function first? evaluating code llms for pre-confirmation security review prioritisation::2026-12-21": "clu_1380eecd60",
+    "arxiv::urea: read like a chemist, commit like a compiler::2026-12-21": "clu_78c5a525ef",
+    "arxiv::biasbreakers@cc-mmd 2026: token-level graph reasoning for single-culture misogynous meme detection::2026-12-21": "clu_093578f095",
+    "arxiv::improved lower bounds on binary linear codes via graded construction x, parity extensions, and shared-check puncturing::2026-12-21": "clu_4f1f2e1c0e",
+    "arxiv::patch-bench: evaluating data and privilege minimization in skill-using agents::2026-12-21": "clu_b99b1e0ba9",
+    "arxiv::gevol: graph-guided benchmark evolution for terminal agents::2026-12-21": "clu_d477da1eaa",
+    "arxiv::el agente gr\\'afico: a semantic execution runtime for scientific agents::2026-12-21": "clu_cf7a229469",
+    "arxiv::corticall: a universal intracortical decoder for communication bcis::2026-12-21": "clu_e51b1f8641",
+    "arxiv::affectledger: preserving affective evidence and reconstructing longitudinal context for llm agents::2026-12-21": "clu_467a61ea2b",
+    "arxiv::evaluating cultural knowledge and reasoning in llms through persian allusions::2026-12-21": "clu_d78544674f",
+    "arxiv::solving partially observable safety games via symbolic memory abstractions::2026-12-21": "clu_e4d5de6b9b",
+    "arxiv::the cluster count conundrum: a systematic benchmark and best practices guide for determining the number of clusters::2026-12-21": "clu_5e411b7857",
+    "arxiv::marco: multi-agent research-and-coding for algorithm optimization using external knowledge::2026-12-21": "clu_dc43d2f899",
+    "arxiv::a minimal action-conditioned energy-based predictive model learns a filtering-sufficient latent state from a single scalar observation::2026-12-21": "clu_e6e87fe8a9",
+    "arxiv::acrl: structured multi-context reinforcement learning for complex coverage path planning::2026-12-21": "clu_6dba5eb981",
+    "arxiv::simphysqa: evidence-bound language annotation of physical simulations for grounded scientific question answering::2026-12-21": "clu_9dbc120a4a",
+    "arxiv::rf-repair: evidence-qualified soft installation for wifi csi human activity recognition::2026-12-21": "clu_8fcce404e6",
+    "arxiv::authdiff: measuring and constraining authorization drift in llm agents::2026-12-21": "clu_1ea50864c1",
+    "arxiv::guiding ml research agents through effect prediction and observation::2026-12-21": "clu_3dd28d3840",
+    "arxiv::dual-audiobench: closed-loop evaluation of belief-state synchronization in audio-conditioned voice agents::2026-12-21": "clu_7d46c687f4",
+    "arxiv::fedtasc: global vlm calibration and tail-aware sampling for one-shot federated active learning::2026-12-21": "clu_8453d3b90b",
+    "arxiv::samplevggt: breaking the eviction bias for accurate and efficient long-horizon visual geometry streaming::2026-12-21": "clu_2740ec3f7f",
+    "arxiv::scaling relationships and family resemblance effects in llms across self-knowledge and self-regarding disposition metrics::2026-12-21": "clu_c4ee69dbc3",
+    "arxiv::a steel torrent in the renaissance: learning empire development in balanced civilization vi::2026-12-21": "clu_a42b1f43b2",
+    "arxiv::the responsible xai framework: operationalizing justice assumptions in the technical design and evaluation of explainable ai (xai)::2026-12-21": "clu_5257a6e9b2",
+    "arxiv::generative recommendation is not language processing: decoupling item sequences from discrete tokens in generative retrieval::2026-12-21": "clu_7429163d84",
+    "arxiv::ask less, ask right: evaluating multi-turn history taking in single- and multi-specialty clinical llm agents::2026-12-21": "clu_78c678bcbd",
+    "european commission::president von der leyen visits serbia to express solidarity following the devastating explosion in barič.::2026-12-21": "clu_f5a32bd409",
+    "arxiv::certified taps: private white-box monitoring for agentic supply chains::2026-12-21": "clu_42f4235645",
+    "arxiv::gram-polynomial orthogonalization under a fixed matrix product budget::2026-12-21": "clu_7892e8db31",
+    "arxiv::unlearning mimicry attack: on the limits of black-box unlearning verification::2026-12-21": "clu_cfa7b0785f",
+    "arxiv::a site-resolved representation for language-model reasoning on large crystals::2026-12-21": "clu_9a8b0d3378",
+    "arxiv::measuring solution convergence in ai-assisted programming: author-controlled validation and cross-context evidence::2026-12-21": "clu_1db8ff138a",
+    "arxiv::executable but not composable: diagnosing compositional generalization failures in vision-language-action models::2026-12-21": "clu_8658fe2b4c",
+    "arxiv::let models speak ciphers: multiagent debate through embeddings::2026-12-21": "clu_00e8ab8a2a",
+    "arxiv::image2mua: generative modeling of trial-level macaque mua with area structured visual expert routing::2026-12-21": "clu_16304ee8e9",
+    "arxiv::beyond ai for software engineering: when agent skills leave the codebase::2026-12-21": "clu_1df34fb327",
+    "arxiv::inscribe: internalizing scaffolds through agentic reinforcement learning::2026-12-21": "clu_9626dafc3c",
+    "arxiv::neuro-symbolic ai-augmented bim framework for view-conditioned element selection::2026-12-21": "clu_189ba74687",
+    "arxiv::a four-branch contrastive learning framework for metabolite identification from tandem mass spectra::2026-12-21": "clu_f99adf3a58",
+    "arxiv::internalizing dense recommendation knowledge for generative recommendation via progressive transfer::2026-12-21": "clu_9ccade54da",
+    "arxiv::fast reward evaluation in reinforcement learning via simulation optimization::2026-12-21": "clu_9aac679ccc",
+    "arxiv::thinking slow about ethics: theory of mind and the limits of neural moral reasoning::2026-12-21": "clu_2984a79640",
+    "arxiv::verify before you sign: benchmark sensitivity and tool-output deference in llm portfolio advice::2026-12-21": "clu_c151b68445",
+    "arxiv::small models, safer agents: adaptive runtime supervision for tool-using llms::2026-12-21": "clu_7bbb7fbef6",
+    "arxiv::echoes: a semantically-aligned music deepfake detection dataset::2026-12-21": "clu_131a893d4d",
+    "arxiv::orchelio: priority-aware, prompt-blind routing across local and commercial llms::2026-12-21": "clu_7a72d8d3c5",
+    "arxiv::assessing environmental and sustainability-related responses in large language models::2026-12-21": "clu_f27a791740",
+    "arxiv::breaking the dependency wall: scaling agent swarms via speculative execution::2026-12-21": "clu_9a57a175e9",
+    "arxiv::uncertainty-aware sequential monte carlo for hard-constrained diffusion::2026-12-21": "clu_cfb3aeac06",
+    "arxiv::kwen: from post-trained qwen to fixed-state recurrence::2026-12-21": "clu_ba20282155",
+    "arxiv::kkt-dpo: direct preference optimization with optimality-derived per-prompt $\\beta$::2026-12-21": "clu_b03f235fd9",
+    "arxiv::duetharness: bidirectional policy-harness co-optimization for llm agents::2026-12-21": "clu_853c52679a",
+    "arxiv::where to recompute: learning recoverability for compute-efficient llm reasoning::2026-12-21": "clu_53403ab464",
+    "arxiv::preference-shaped expected hypervolume and r2 improvement: exact computation and monotonicity::2026-12-21": "clu_942b5f4b5f",
+    "arxiv::designing jepas for control: spectral geometry and controllable affine dynamics::2026-12-21": "clu_2041dbefc3",
+    "arxiv::from passive observation to natural conversation with a multimodal fmri foundation model::2026-12-21": "clu_7ea39cc851",
+    "arxiv::combicast: human-in-the-loop multi-agent decision support for combination-therapy partner selection::2026-12-21": "clu_c98b94941e",
+    "arxiv::quantifying the divergence between operation-based complexity metrics and measured energy consumption in edge inference::2026-12-21": "clu_765f479bd6",
+    "arxiv::duogate: action and context control for reliable language agents::2026-12-21": "clu_78e364ee3e",
+    "arxiv::agents don't need a new index: a scientific knowledge layer over lexical search::2026-12-21": "clu_359e93e3da",
+    "arxiv::canvasagent: enabling complex image creation and editing via visual tool orchestration::2026-12-21": "clu_be5a8a219e",
+    "arxiv::ims priority: a resilient scheduler for chains of intelligent microservices::2026-12-21": "clu_6f5ea93002",
+    "arxiv::when signs give the orders: a security analysis of tool hijacking by indirect prompt injection in agentic autonomous driving::2026-12-21": "clu_c8e72e0291",
+    "arxiv::aurorua: training vlms into open-source robot-use agents with reflective fine-tuning::2026-12-21": "clu_79ae205d8e",
+    "arxiv::solo: self-supervised on-policy rl from offline agent interactions::2026-12-21": "clu_ed26fa4ea1",
+    "arxiv::advancing auto-bidding with theory-empowered llms::2026-12-21": "clu_bea9c6b4c8",
+    "arxiv::can visual prompts inherit full fine-tuning?::2026-12-21": "clu_39e0d84c62",
+    "arxiv::avis-mamba: adaptive visual steering of audio state-space dynamics for violence detection::2026-12-21": "clu_2d4cba5da8",
+    "arxiv::should the gate read the agent's explanation? a pre-registered test of correlated failure in llm action gates::2026-12-21": "clu_b7fecc25c3",
+    "arxiv::sonoarena: formulating and benchmarking agentic decision-making in ultrasound examination::2026-12-21": "clu_d16e5803a9",
+    "arxiv::testing the platonic representation hypothesis with life-event models::2026-12-21": "clu_ae447acfe1",
+    "arxiv::evidence-guided scientific agents for molecular photophysics::2026-12-21": "clu_be9e880f8d",
+    "arxiv::villanova-2b: european open multilingual and multimodal language models::2026-12-21": "clu_0e1b93cb9d",
+    "arxiv::cogent: co-evolving a privileged information generator with student feedback for on-policy self-distillation::2026-12-21": "clu_26b53abc13",
+    "arxiv::causal counterfactuals reconsidered::2026-12-21": "clu_243437921d",
+    "arxiv::diffar: intra-block autoregressive decoding for efficient diffusion language models::2026-12-21": "clu_34473be16e",
+    "arxiv::robot design-and-use agent: towards autonomous embodied morphology-control co-design for modular manipulators::2026-12-21": "clu_8a3c24c96a",
+    "arxiv::branch where it matters: adaptive beam search for efficient agentic search::2026-12-21": "clu_12e0f64d9c",
+    "arxiv::lcpo: towards addressing reward degeneration in direct preference optimization::2026-12-21": "clu_e80f77cfb1",
+    "arxiv::dive-bench: codec-style high-fps video understanding::2026-12-21": "clu_a46de87582",
+    "arxiv::a mazing swarm transports a payload to target using embodied and decentralized interactions::2026-12-21": "clu_116d85a33e",
+    "arxiv::from deterministic routing to agentic systems: operational trade-offs in a voicebot::2026-12-21": "clu_100b2774fc",
+    "arxiv::triedecision: a hierarchically decoupled architecture for open-set multimodal decisions::2026-12-21": "clu_267a418f37",
+    "arxiv::benchmarking llms for predictive applications in the intensive care units::2026-12-21": "clu_ed573da558",
+    "arxiv::qqworld: quantile-quantile matching for world model regularization::2026-12-21": "clu_589826ba75",
+    "arxiv::characterizing generative diversity in llm-assisted qualitative assessment: a case-based analysis::2026-12-21": "clu_de6a01e7dc",
+    "arxiv::language-guided manipulation planning with implicit and explicit specifications::2026-12-21": "clu_b56cf17fea",
+    "arxiv::co-authoring interactive 3d scenes with llm agents: editable layout plans and behavior nodes in a running scene::2026-12-21": "clu_e77e4c46e8",
+    "arxiv::activationsmc: sequential monte carlo for optimizing activation steering::2026-12-21": "clu_3cafe9cb48",
+    "arxiv::diagnosing medical domain adaptation in vision-language models via partial information decomposition::2026-12-21": "clu_272ee649bd",
+    "arxiv::rigi-1: hill-climbing medicine::2026-12-21": "clu_f718689eca",
+    "arxiv::nvidia-labs open computer agent (noca): secure, scalable computer use::2026-12-21": "clu_8f29cd5581",
+    "arxiv::sandswap: compute-disk decoupled tinyvm pooling for millisecond ai agent sandboxes::2026-12-21": "clu_8860a0b85f",
+    "arxiv::mohets: long-term time series forecasting with mixture-of-heterogeneous-experts::2026-12-21": "clu_114a8982cf",
+    "arxiv::flyaudit: joint auditing of e-commerce images with a decoy-aware data flywheel::2026-12-21": "clu_cd1ec118da",
+    "arxiv::memento: separating the object from the moment in deformable digital twins::2026-12-21": "clu_131705a7c7",
+    "arxiv::ansight: answer-sensitive, spatially diverse visual token pruning::2026-12-21": "clu_ee2f165489",
+    "arxiv::division-free resultants, all-density modular subset-sum, and algebraic syzygies on elliptic curves::2026-12-21": "clu_3a5346f38e",
+    "arxiv::a scalable architecture for learning economic world models::2026-12-21": "clu_4c79cc567f",
+    "arxiv::do world-action models need dense world context? progressive sparse forcing for action dits::2026-12-21": "clu_88fbb365c0",
+    "arxiv::energy--reliability tradeoffs at the limits of cmos voltage scaling::2026-12-21": "clu_46b50db5ed",
+    "arxiv::ai negotiators on ebay: market data versus general intelligence::2026-12-21": "clu_b4cd6da466",
+    "european commission::statement by the commission on the adoption by the us congress of the match act::2026-12-21": "clu_0e47a51feb",
+    "arxiv::r$^2$-vla: from post-training to representation repair for driving vlas::2026-12-21": "clu_29e1ec31ec",
+    "arxiv::drifting and merging: the dynamics of llm degeneration::2026-12-21": "clu_9597be36d2",
+    "arxiv::mosaic: mode-aware prototypical neurosymbolic ai for concept learning::2026-12-21": "clu_c19db2547e",
+    "arxiv::measuring the model, not the drive: how well do open-loop metrics predict closed-loop driving robustness under visual degradations?::2026-12-21": "clu_4d1d73b879",
+    "日本銀行::(金研ニュースレター)economics of payments xv conference::2026-12-21": "clu_46102755b9",
+    "arxiv::cut generation with large language models and formal verification::2026-12-21": "clu_ada104ddef",
+    "arxiv::openresearchflow: collecting authentic research trajectories through interactive graph annotation::2026-12-21": "clu_a705e922d8",
+    "arxiv::hardware-aware language model quantization for a many-core ai inference accelerator::2026-12-21": "clu_175ac8a95a",
+    "arxiv::disability-conditioned demographic drift: intersectional stereotyping and algorithmic erasure in text-to-image generative models::2026-12-21": "clu_60008f4145",
+    "arxiv::simpersona: learning discrete buyer personas from raw clickstreams for grounded e-commerce agents::2026-12-21": "clu_e6ab71f807",
+    "arxiv::machine-checked polynomial formal verification: tighter adder bounds with ai-written lean proofs::2026-12-21": "clu_93cf79a64d",
+    "arxiv::a unified random-utility view of heterogeneity in direct preference optimization::2026-12-21": "clu_b7a94be23d",
+    "arxiv::unihand2rob: contact-guided cross-morphology latent space for unified hand-to-robot dexterous manipulation::2026-12-21": "clu_1826c0a24b",
+    "日本銀行::(論文)金融研究所dps:グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力:ネットワーク中心性の役割::2026-12-21": "clu_4b6190454e",
+    "arxiv::what if we all just submit the transcripts? provenance and auditability for ai-native research processes::2026-12-21": "clu_2a073e92f5",
+    "arxiv::autohoney: automating, deploying, and evaluating scheming honeypots across production codebases::2026-12-21": "clu_8c0ac5d683",
+    "arxiv::teaching a language model to dose chemotherapy with reinforcement learning::2026-12-21": "clu_74a6674a4a",
+    "arxiv::thinking fast when you have no time: training reasoning llms under time constraints::2026-12-21": "clu_a2bbdb4426",
+    "arxiv::typebridge: bridging electrode geometry and temporal dynamics for continuous semg typing across users::2026-12-21": "clu_6777510200",
+    "ieee::ieee virtual career fair connected 11,000 engineers with jobs::2026-12-21": "clu_3a49f53be2",
+    "arxiv::hall effects by parametric driving::2026-12-21": "clu_cfe00afd5b",
+    "arxiv::dynamics of topological spin textures in disordered fege thin films::2026-12-21": "clu_5fc407850a",
+    "arxiv::chiral altermagnetism in v1/3nbs2::2026-12-21": "clu_26e35ede10",
+    "arxiv::twisted bilayer graphene hot-electron dynamics near the magic angle::2026-12-21": "clu_8464e10fa0",
+    "arxiv::refract: projection-aware diffusion model with radon-domain attention for noise-robust electron backscatter diffraction pattern restoration and crystallographic indexing::2026-12-21": "clu_a5009bbae6",
+    "arxiv::best practices for first-principles modeling of amorphous oxide semiconductors: a statistical framework and application to zn-sn-o::2026-12-21": "clu_f51971fd7f",
+    "arxiv::density functional perturbation theory for meta-gga functionals: commensurate and incommensurate perturbations::2026-12-21": "clu_dc5a6649f9",
+    "arxiv::machine learning interatomic potentials for electrochemistry: merging grace with acks2 charge equilibration::2026-12-21": "clu_b02aba4892",
+    "arxiv::chemical control of competing electronic orders through dilute chain substitution in zrte$_3$::2026-12-21": "clu_ad982a5eea",
+    "arxiv::geometrical, transport and mechanical tortuosities of digital porous rocks: correlations and their limits::2026-12-21": "clu_cb4f8cd7c5",
+    "arxiv::addendum: theory of tunnel magnetoresistance in magnetic tunnel junctions with hexagonal boron nitride barriers: mechanism and application to ferromagnetic alloy electrodes::2026-12-21": "clu_d2574d2138",
+    "arxiv::influence of aln buffer layer texture on nbn and nbtin thin films::2026-12-21": "clu_62802421b4",
+    "arxiv::coexistence of long- and short-range orders in the spin-5/2 triangular-lattice antiferromagnet ba3mnta2o9::2026-12-21": "clu_bdfb359e8a",
+    "arxiv::cryogenic subthreshold spectroscopy of defect states in monolayer mos2 transistors::2026-12-21": "clu_90de5bcd7c",
+    "arxiv::a machine-learned potential for charged defects in chalcogenide semiconductors::2026-12-21": "clu_a4bf94d4a2",
+    "arxiv::spin-orbital liquid state and liquid-gas metamagnetic transition on a pyrochlore lattice::2026-12-21": "clu_f61ee274bb",
+    "arxiv::niobium titanium nitride as a high tensile stress material for nanomechanics::2026-12-21": "clu_425bfe8b4c",
+    "arxiv::controlling magnetization compensation in co/tb ferrimagnetic multilayers by au buffer thickness::2026-12-21": "clu_01087ded33",
+    "arxiv::intersite spin-orbit coupling as a topological band mechanism::2026-12-21": "clu_3da64a5011",
+    "arxiv::rebound suppression mechanisms of particle-filled flexible shells for small body landings::2026-12-21": "clu_d8a3a10331",
+    "arxiv::segmentation of dislocation cell structures in 3d dark-field x-ray microscopy data::2026-12-21": "clu_88661951b5",
+    "arxiv::anisotropic terahertz lattice modes of $\\alpha$-benzophenone::2026-12-21": "clu_cf8b6c4271",
+    "arxiv::evolution of anisotropy fields and curie temperature in ultra-thin self-intercalated fe5gete2 epitaxial films probed by multimode x-ray magnetic circular dichroism::2026-12-21": "clu_0ff2333a95",
+    "arxiv::achieving picometric accuracy with the s-dirac reconstruction method::2026-12-21": "clu_d88f7a147b",
+    "arxiv::pvdf/ag-based flexible and multifunctional pressure sensors with dynamic energy harvesting capability::2026-12-21": "clu_35bca443ba",
+    "arxiv::phononagent: efficient and autonomous phonon calculations via fine-tuning of machine-learned force fields::2026-12-21": "clu_6d685340e3",
+    "arxiv::roton-based unified origin of low-temperature anomalies in srtio$_3$::2026-12-21": "clu_041cbe7d26",
+    "arxiv::engineering asymmetric schottky barriers for enhanced hole-initiated avalanche photodetection in submicron wse$_2$ fets::2026-12-21": "clu_e648e1e1bc",
+    "arxiv::qusager, an agentic workflow for coupled heat and charge transport::2026-12-21": "clu_2ad6c3c4ea",
+    "arxiv::self-organization in binary mixtures of ferromagnetic and antiferromagnetic skyrmions::2026-12-21": "clu_b0936387f7",
+    "ieee::china’s memory-chip makers will take on the world in 2027::2026-12-21": "clu_4331861b61",
+    "arxiv::orbital relaxation sets the regimes of gilbert damping::2026-12-21": "clu_da27bf7434",
+    "ieee::companies race to make their cochlear implants invisible::2026-12-21": "clu_63d7fcf4fe",
+    "the white house::adjusting imports of anthracite coal into the united states::2026-12-21": "clu_efe6e07d58",
+    "arxiv::transient loop currents drive ultrafast angular momentum transfer in solids::2026-12-21": "clu_c0001f3f86",
+    "arxiv::investigation of single graphene quantum dots - hexagonal boron nitride heterostructures::2026-12-21": "clu_39b214c501",
+    "arxiv::imperfections by design: the dmx database of defect physics & chemistry in monolayer 2d materials::2026-12-21": "clu_18e688a896",
+    "arxiv::orbital-order-driven altermagnetism with tunable spin transport and floquet-engineered odd-parity symmetries::2026-12-21": "clu_a3896dab44",
+    "arxiv::chlorine- and bromine-vacancy color centers in diamond::2026-12-21": "clu_4d6dbe36fa",
+    "arxiv::bistable memory effect in noncoplanar antiferromagnet mnte$_2$::2026-12-21": "clu_5dcc046a47",
+    "arxiv::scalable wannier hamiltonian learning with long-range electrostatics for dynamically disordered materials::2026-12-21": "clu_a340f3a8c0",
+    "arxiv::data-efficient inverse design of fatigue-resistant spinodoid metamaterials::2026-12-21": "clu_0fa155bc6d",
+    "arxiv::hydride cycle synthesis and shs hydrogenation of ti-zr-hf-sc alloys: effect of sc addition on phase formation::2026-12-21": "clu_1b8e4f8a1d",
+    "arxiv::nonvolatile ferroelectric switching of the anomalous spin hall effect in mnbi$_{2}$te$_{4}$/in$_{2}$se$_{3}$ heterostructures::2026-12-21": "clu_f64b72d2ee",
+    "arxiv::a population-balance model for bubble breakup in tessari-type foaming of shear-thinning liquids::2026-12-21": "clu_7c0a408304",
+    "arxiv::explainable ml-driven co-optimization of fractional viscoelastic properties and metamaterial geometry for broadband underwater sound absorption::2026-12-21": "clu_ff9b5c5d3f",
+    "arxiv::symmetry-breaking induced spin transport and magneto-optical regulation in 2d altermagnet ru2mose4::2026-12-21": "clu_4c424c09e8",
+    "arxiv::stripe antiferromagnetism in van der waals metal hote3 decoupled from charge density wave order::2026-12-21": "clu_01fffa8834",
+    "arxiv::quantum kinetic theory for the ultrafast dynamics of superconductors::2026-12-21": "clu_5729ad54cd",
+    "arxiv::bond-resolved lattice dynamics across the $\\alpha\\rightarrow\\omega\\rightarrow\\beta$ structural transitions of zirconium probed by exafs::2026-12-21": "clu_a023c2314d",
+    "arxiv::leveraging kinetic limitations to enhance the thermal and mechanical stability of metastable v0.25al0.25n0.50 via oxygen addition::2026-12-21": "clu_48572f6113",
+    "arxiv::analyzing the influence of morphology and connectivity of grain boundaries on their velocity during abnormal grain growth in an aluminum alloy::2026-12-21": "clu_d0218c0f0d",
+    "arxiv::open-circuit voltage profiles of the organic cathode material poly(1,4-anthraquinone) induced by na, mg, and ca binding::2026-12-21": "clu_2f79cdb9d2",
+    "arxiv::microscopic origins of terahertz phonon-polariton dissipation in ferroelectric linbo$_3$::2026-12-21": "clu_297e5e2de8",
+    "arxiv::deep machine learning interatomic potential for vanadium oxide::2026-12-21": "clu_5ba0585ea5",
+    "arxiv::on the effect of kinetic undercooling and interface anisotropy on the occurrence of banding in rapid solidification of alloys::2026-12-21": "clu_84644472d6",
+    "arxiv::thickness-dependent oxidation of 1t-tas2::2026-12-21": "clu_a8041e32d6",
+    "arxiv::dynamical nonrelativistic spin splitting via thz nonlinear phononics::2026-12-21": "clu_4bc2163587",
+    "arxiv::a phase field model of coupled crack and dislocations: energetic onset of dislocations, shielding, and crack deflection::2026-12-21": "clu_c60cdb4f6b",
+    "arxiv::reconfigurable superconducting quantum circuits enabled by microscale liquid-metal interconnects::2026-12-21": "clu_f96b0ffa6f",
+    "arxiv::critical behavior of two-dimensional heisenberg magnets with easy-axis and easy-plane single-ion anisotropy::2026-12-21": "clu_ae61ee2dcc",
+    "nasa::nasa looks ahead to moon base mission control::2026-12-21": "clu_d85334c98a",
+    "nasa::2026: the year of extraordinary science – let’s take a look back::2026-12-21": "clu_4b7046f58d",
+    "u.s. department of war (旧 department of defense)::contracts for dec. 21, 2026::2026-12-21": "clu_799a18b82e",
+    "nasa::nasa learned how to fly spacecraft for decades on single tank of fuel::2026-12-21": "clu_00790c4263",
+    "nasa::curiosity blog, sols 5104-5110: imaging sedimentological features at ‘valle grande’::2026-12-21": "clu_60333ffe00",
+    "nasa::nasa awards contracts to expand moon base development::2026-12-21": "clu_89c88f078e",
+    "nasa::spacex super heavy booster heads to launch pad::2026-12-21": "clu_9868252743",
+    "nasa::nasa odyssey’s final images of mars show cratered landscape::2026-12-21": "clu_4202f0dfdc",
+    "nasa::nasa ‘moon joy’ exhibit shares artemis ii with orlando travelers::2026-12-21": "clu_6b582105e9",
+    "nasa::apod: 2026 december 21 – ngc 1365: the great barred spiral galaxy::2026-12-21": "clu_06909c7569",
+    "nasa::nasa’s hubble data helps crack egg-shaped dwarf planet’s interior::2026-12-21": "clu_72ad058a6c"
   },
   "clusters": {
     "clu_92b0522bbf": {
@@ -616,6 +1792,3534 @@
       ],
       "source_ids": [
         "src_samsung_newsroom"
+      ]
+    },
+    "clu_3fdd133f3a": {
+      "primary_event_id": "evt_20261222_8ace829d85",
+      "event_ids": [
+        "evt_20261222_8ace829d85"
+      ],
+      "source_ids": [
+        "src_us_federal_reserve"
+      ]
+    },
+    "clu_c2654b0e51": {
+      "primary_event_id": "evt_20261222_607355cb43",
+      "event_ids": [
+        "evt_20261222_607355cb43"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3f358f85e9": {
+      "primary_event_id": "evt_20261222_3b85e4c490",
+      "event_ids": [
+        "evt_20261222_3b85e4c490"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_50550bff0a": {
+      "primary_event_id": "evt_20261222_bfebdbbaff",
+      "event_ids": [
+        "evt_20261222_bfebdbbaff"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_498f583266": {
+      "primary_event_id": "evt_20261222_90dfea6c3a",
+      "event_ids": [
+        "evt_20261222_90dfea6c3a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_20964c4fcb": {
+      "primary_event_id": "evt_20261222_00a4e263ab",
+      "event_ids": [
+        "evt_20261222_00a4e263ab"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_454119d6ad": {
+      "primary_event_id": "evt_20261222_516827edaf",
+      "event_ids": [
+        "evt_20261222_516827edaf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_652ba7fe5b": {
+      "primary_event_id": "evt_20261222_603ff4739b",
+      "event_ids": [
+        "evt_20261222_603ff4739b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cdc1e567b9": {
+      "primary_event_id": "evt_20261222_f340037492",
+      "event_ids": [
+        "evt_20261222_f340037492"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d483eada7a": {
+      "primary_event_id": "evt_20261222_04af2e0345",
+      "event_ids": [
+        "evt_20261222_04af2e0345"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ca34893618": {
+      "primary_event_id": "evt_20261222_e66caae831",
+      "event_ids": [
+        "evt_20261222_e66caae831"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_94e99acd84": {
+      "primary_event_id": "evt_20261222_b3decc64c4",
+      "event_ids": [
+        "evt_20261222_b3decc64c4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e792170d28": {
+      "primary_event_id": "evt_20261222_0f5dc2274d",
+      "event_ids": [
+        "evt_20261222_0f5dc2274d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_fd04ad0285": {
+      "primary_event_id": "evt_20261222_6ae85b2bed",
+      "event_ids": [
+        "evt_20261222_6ae85b2bed"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_aa2aa0d175": {
+      "primary_event_id": "evt_20261222_bafecf3ab9",
+      "event_ids": [
+        "evt_20261222_bafecf3ab9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_900f6cee84": {
+      "primary_event_id": "evt_20261222_bf279a16e9",
+      "event_ids": [
+        "evt_20261222_bf279a16e9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ae7af67504": {
+      "primary_event_id": "evt_20261222_c6f04fc8ca",
+      "event_ids": [
+        "evt_20261222_c6f04fc8ca"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a1a2c6f9cf": {
+      "primary_event_id": "evt_20261222_fe5085e7d8",
+      "event_ids": [
+        "evt_20261222_fe5085e7d8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ba697f1326": {
+      "primary_event_id": "evt_20261222_c5e2bfcab2",
+      "event_ids": [
+        "evt_20261222_c5e2bfcab2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b5a944e6e5": {
+      "primary_event_id": "evt_20261222_44d7d303b6",
+      "event_ids": [
+        "evt_20261222_44d7d303b6"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7e09327fd8": {
+      "primary_event_id": "evt_20261222_efc85181c9",
+      "event_ids": [
+        "evt_20261222_efc85181c9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_677d3c94ea": {
+      "primary_event_id": "evt_20261222_44d7550f80",
+      "event_ids": [
+        "evt_20261222_44d7550f80"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7dc3c01708": {
+      "primary_event_id": "evt_20261222_09d9f910e3",
+      "event_ids": [
+        "evt_20261222_09d9f910e3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d20946329e": {
+      "primary_event_id": "evt_20261222_c9b5e654d9",
+      "event_ids": [
+        "evt_20261222_c9b5e654d9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_19cb9fb65b": {
+      "primary_event_id": "evt_20261222_fb0b508537",
+      "event_ids": [
+        "evt_20261222_fb0b508537"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1dd2e00d3f": {
+      "primary_event_id": "evt_20261222_8ffa2023db",
+      "event_ids": [
+        "evt_20261222_8ffa2023db"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1fd7cd5b03": {
+      "primary_event_id": "evt_20261222_d47f96ffa6",
+      "event_ids": [
+        "evt_20261222_d47f96ffa6"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9a35c012b2": {
+      "primary_event_id": "evt_20261222_79c647ca92",
+      "event_ids": [
+        "evt_20261222_79c647ca92"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_972bd1f451": {
+      "primary_event_id": "evt_20261222_57375a179e",
+      "event_ids": [
+        "evt_20261222_57375a179e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a59d3f3a82": {
+      "primary_event_id": "evt_20261222_4db2165e50",
+      "event_ids": [
+        "evt_20261222_4db2165e50"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_68af0b8a53": {
+      "primary_event_id": "evt_20261222_16b2ebfd1f",
+      "event_ids": [
+        "evt_20261222_16b2ebfd1f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_914aa24807": {
+      "primary_event_id": "evt_20261222_e06a12d96a",
+      "event_ids": [
+        "evt_20261222_e06a12d96a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d9d175f969": {
+      "primary_event_id": "evt_20261222_f06d493803",
+      "event_ids": [
+        "evt_20261222_f06d493803"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9e55d56ba1": {
+      "primary_event_id": "evt_20261222_9378a170f5",
+      "event_ids": [
+        "evt_20261222_9378a170f5"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_af65fe4604": {
+      "primary_event_id": "evt_20261222_653d4237e0",
+      "event_ids": [
+        "evt_20261222_653d4237e0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b91796ea02": {
+      "primary_event_id": "evt_20261222_0980937c4c",
+      "event_ids": [
+        "evt_20261222_0980937c4c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3a5652ed82": {
+      "primary_event_id": "evt_20261222_16c4a0ef83",
+      "event_ids": [
+        "evt_20261222_16c4a0ef83"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f296bc72a0": {
+      "primary_event_id": "evt_20261222_6c4a3a470e",
+      "event_ids": [
+        "evt_20261222_6c4a3a470e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_64e6255da1": {
+      "primary_event_id": "evt_20261222_98508fc6c6",
+      "event_ids": [
+        "evt_20261222_98508fc6c6"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_72cd87daf3": {
+      "primary_event_id": "evt_20261222_52c019dc2f",
+      "event_ids": [
+        "evt_20261222_52c019dc2f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_16943ffa20": {
+      "primary_event_id": "evt_20261222_121c5d1590",
+      "event_ids": [
+        "evt_20261222_121c5d1590"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6154e087f6": {
+      "primary_event_id": "evt_20261222_ad144698bd",
+      "event_ids": [
+        "evt_20261222_ad144698bd"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0092e50673": {
+      "primary_event_id": "evt_20261222_28e45265f9",
+      "event_ids": [
+        "evt_20261222_28e45265f9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b64c25d2b4": {
+      "primary_event_id": "evt_20261222_92dfc3263b",
+      "event_ids": [
+        "evt_20261222_92dfc3263b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_aa23c0786e": {
+      "primary_event_id": "evt_20261222_e992b02dd0",
+      "event_ids": [
+        "evt_20261222_e992b02dd0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7425ca279f": {
+      "primary_event_id": "evt_20261222_7b3466a3b4",
+      "event_ids": [
+        "evt_20261222_7b3466a3b4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1333d6fb22": {
+      "primary_event_id": "evt_20261222_59efd59b18",
+      "event_ids": [
+        "evt_20261222_59efd59b18"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b498e227ac": {
+      "primary_event_id": "evt_20261222_e521b0ab14",
+      "event_ids": [
+        "evt_20261222_e521b0ab14"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b2a1460a5d": {
+      "primary_event_id": "evt_20261222_73c2283a1e",
+      "event_ids": [
+        "evt_20261222_73c2283a1e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3dec602112": {
+      "primary_event_id": "evt_20261222_e402e64404",
+      "event_ids": [
+        "evt_20261222_e402e64404"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_fb6b246766": {
+      "primary_event_id": "evt_20261222_89771f74f2",
+      "event_ids": [
+        "evt_20261222_89771f74f2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_be3d92cf6b": {
+      "primary_event_id": "evt_20261222_3ae90ffb4b",
+      "event_ids": [
+        "evt_20261222_3ae90ffb4b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0dc1ce83d4": {
+      "primary_event_id": "evt_20261222_769519d03f",
+      "event_ids": [
+        "evt_20261222_769519d03f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8817b05d55": {
+      "primary_event_id": "evt_20261222_ad2da43372",
+      "event_ids": [
+        "evt_20261222_ad2da43372"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e6faea20c1": {
+      "primary_event_id": "evt_20261222_6e57138c8f",
+      "event_ids": [
+        "evt_20261222_6e57138c8f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ee1bee6833": {
+      "primary_event_id": "evt_20261222_5337bfadc9",
+      "event_ids": [
+        "evt_20261222_5337bfadc9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1476eb4c89": {
+      "primary_event_id": "evt_20261222_b1aca7d36c",
+      "event_ids": [
+        "evt_20261222_b1aca7d36c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d69bec5206": {
+      "primary_event_id": "evt_20261222_7e21a16454",
+      "event_ids": [
+        "evt_20261222_7e21a16454"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9fb354e7c5": {
+      "primary_event_id": "evt_20261222_e926ab84e4",
+      "event_ids": [
+        "evt_20261222_e926ab84e4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0409418a0e": {
+      "primary_event_id": "evt_20261222_7902a88cfd",
+      "event_ids": [
+        "evt_20261222_7902a88cfd"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_821f0ed006": {
+      "primary_event_id": "evt_20261222_257435634d",
+      "event_ids": [
+        "evt_20261222_257435634d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c946818f12": {
+      "primary_event_id": "evt_20261222_e921544c45",
+      "event_ids": [
+        "evt_20261222_e921544c45"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_183b679d02": {
+      "primary_event_id": "evt_20261222_f88735d03b",
+      "event_ids": [
+        "evt_20261222_f88735d03b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0a2319708e": {
+      "primary_event_id": "evt_20261222_cc71351ed8",
+      "event_ids": [
+        "evt_20261222_cc71351ed8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1d7ad45893": {
+      "primary_event_id": "evt_20261222_e18b941533",
+      "event_ids": [
+        "evt_20261222_e18b941533"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ada62fbd66": {
+      "primary_event_id": "evt_20261222_5ed238f517",
+      "event_ids": [
+        "evt_20261222_5ed238f517"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c5f7dc8e98": {
+      "primary_event_id": "evt_20261222_46ed9ef83f",
+      "event_ids": [
+        "evt_20261222_46ed9ef83f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1a24a70c56": {
+      "primary_event_id": "evt_20261222_5bee880d1b",
+      "event_ids": [
+        "evt_20261222_5bee880d1b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_179bb4337b": {
+      "primary_event_id": "evt_20261222_ca731379e5",
+      "event_ids": [
+        "evt_20261222_ca731379e5"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1122c9730c": {
+      "primary_event_id": "evt_20261222_a0f3011384",
+      "event_ids": [
+        "evt_20261222_a0f3011384"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_317abbb87c": {
+      "primary_event_id": "evt_20261222_b045860a06",
+      "event_ids": [
+        "evt_20261222_b045860a06"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_86d5d6d37b": {
+      "primary_event_id": "evt_20261222_f6369a8e77",
+      "event_ids": [
+        "evt_20261222_f6369a8e77"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_acc746509a": {
+      "primary_event_id": "evt_20261222_46a8682ac7",
+      "event_ids": [
+        "evt_20261222_46a8682ac7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c9719c253f": {
+      "primary_event_id": "evt_20261222_efaf0aeec9",
+      "event_ids": [
+        "evt_20261222_efaf0aeec9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a2b5107d83": {
+      "primary_event_id": "evt_20261222_a9fffea8ca",
+      "event_ids": [
+        "evt_20261222_a9fffea8ca"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_449c1c60e2": {
+      "primary_event_id": "evt_20261222_5817e0686d",
+      "event_ids": [
+        "evt_20261222_5817e0686d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_83e555d72f": {
+      "primary_event_id": "evt_20261222_ff2d59a054",
+      "event_ids": [
+        "evt_20261222_ff2d59a054"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4a775839ec": {
+      "primary_event_id": "evt_20261222_1df1b562da",
+      "event_ids": [
+        "evt_20261222_1df1b562da"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_60882cb849": {
+      "primary_event_id": "evt_20261222_112397fc84",
+      "event_ids": [
+        "evt_20261222_112397fc84"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2e2fbe6664": {
+      "primary_event_id": "evt_20261222_686c7aa363",
+      "event_ids": [
+        "evt_20261222_686c7aa363"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_81fd4faa14": {
+      "primary_event_id": "evt_20261222_9031450d64",
+      "event_ids": [
+        "evt_20261222_9031450d64"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_41880cf3ec": {
+      "primary_event_id": "evt_20261222_63bbdeb219",
+      "event_ids": [
+        "evt_20261222_63bbdeb219"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2ff71d9b55": {
+      "primary_event_id": "evt_20261222_2910fdd004",
+      "event_ids": [
+        "evt_20261222_2910fdd004"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_02561c6189": {
+      "primary_event_id": "evt_20261222_818e97bb9f",
+      "event_ids": [
+        "evt_20261222_818e97bb9f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_dc14e2a95e": {
+      "primary_event_id": "evt_20261222_ad6d638433",
+      "event_ids": [
+        "evt_20261222_ad6d638433"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_412ef99452": {
+      "primary_event_id": "evt_20261222_f5dfad04ee",
+      "event_ids": [
+        "evt_20261222_f5dfad04ee"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_03f590cbf0": {
+      "primary_event_id": "evt_20261222_d41d26aa87",
+      "event_ids": [
+        "evt_20261222_d41d26aa87"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7771e4cc91": {
+      "primary_event_id": "evt_20261222_bcd333b85a",
+      "event_ids": [
+        "evt_20261222_bcd333b85a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a18ddd3410": {
+      "primary_event_id": "evt_20261222_dd941cae2c",
+      "event_ids": [
+        "evt_20261222_dd941cae2c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f8bcf61efa": {
+      "primary_event_id": "evt_20261222_6c352d143d",
+      "event_ids": [
+        "evt_20261222_6c352d143d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5ce73dfe02": {
+      "primary_event_id": "evt_20261222_9105a2be66",
+      "event_ids": [
+        "evt_20261222_9105a2be66"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_41a5386f5c": {
+      "primary_event_id": "evt_20261222_d73d5cc7bd",
+      "event_ids": [
+        "evt_20261222_d73d5cc7bd"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_945e41c2f0": {
+      "primary_event_id": "evt_20261222_24b5c3b32b",
+      "event_ids": [
+        "evt_20261222_24b5c3b32b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6fd33b57c3": {
+      "primary_event_id": "evt_20261222_2c36e556d0",
+      "event_ids": [
+        "evt_20261222_2c36e556d0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_dd5484fa96": {
+      "primary_event_id": "evt_20261222_00e7a5a35d",
+      "event_ids": [
+        "evt_20261222_00e7a5a35d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9cfebd2f13": {
+      "primary_event_id": "evt_20261222_73064471ad",
+      "event_ids": [
+        "evt_20261222_73064471ad"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4532117ba5": {
+      "primary_event_id": "evt_20261222_0eca0ca6e8",
+      "event_ids": [
+        "evt_20261222_0eca0ca6e8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_bfc5029e85": {
+      "primary_event_id": "evt_20261222_26427e956e",
+      "event_ids": [
+        "evt_20261222_26427e956e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8e9b881f02": {
+      "primary_event_id": "evt_20261222_9ccb6f5059",
+      "event_ids": [
+        "evt_20261222_9ccb6f5059"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_01d1da3483": {
+      "primary_event_id": "evt_20261222_9b8218f7d2",
+      "event_ids": [
+        "evt_20261222_9b8218f7d2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8e2492c2af": {
+      "primary_event_id": "evt_20261222_2dde24d77d",
+      "event_ids": [
+        "evt_20261222_2dde24d77d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e9804a6192": {
+      "primary_event_id": "evt_20261222_231876d076",
+      "event_ids": [
+        "evt_20261222_231876d076"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e1650d1e2a": {
+      "primary_event_id": "evt_20261222_c70424bab9",
+      "event_ids": [
+        "evt_20261222_c70424bab9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9085b25978": {
+      "primary_event_id": "evt_20261222_41fdcbcbdf",
+      "event_ids": [
+        "evt_20261222_41fdcbcbdf"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_d4e44679fd": {
+      "primary_event_id": "evt_20261222_cb3d13efec",
+      "event_ids": [
+        "evt_20261222_cb3d13efec"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ff728c60c9": {
+      "primary_event_id": "evt_20261222_d64b00d658",
+      "event_ids": [
+        "evt_20261222_d64b00d658"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e7880beb85": {
+      "primary_event_id": "evt_20261222_4aaefba009",
+      "event_ids": [
+        "evt_20261222_4aaefba009"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f97051701a": {
+      "primary_event_id": "evt_20261222_cfede2f43c",
+      "event_ids": [
+        "evt_20261222_cfede2f43c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4b2d0e90e8": {
+      "primary_event_id": "evt_20261222_8c3a88b770",
+      "event_ids": [
+        "evt_20261222_8c3a88b770"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e2d1775274": {
+      "primary_event_id": "evt_20261222_e8d54edbeb",
+      "event_ids": [
+        "evt_20261222_e8d54edbeb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6a90150313": {
+      "primary_event_id": "evt_20261222_286c99e0e4",
+      "event_ids": [
+        "evt_20261222_286c99e0e4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d6984d224f": {
+      "primary_event_id": "evt_20261222_cbacf0e077",
+      "event_ids": [
+        "evt_20261222_cbacf0e077"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_083190fb5d": {
+      "primary_event_id": "evt_20261222_29d1c1aa47",
+      "event_ids": [
+        "evt_20261222_29d1c1aa47"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3a788aa53e": {
+      "primary_event_id": "evt_20261222_5993336d11",
+      "event_ids": [
+        "evt_20261222_5993336d11"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_05f4b93753": {
+      "primary_event_id": "evt_20261222_687c911783",
+      "event_ids": [
+        "evt_20261222_687c911783"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_de4f9032cc": {
+      "primary_event_id": "evt_20261222_fd07f35d31",
+      "event_ids": [
+        "evt_20261222_fd07f35d31"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_422dd6dd9d": {
+      "primary_event_id": "evt_20261222_c2677462e0",
+      "event_ids": [
+        "evt_20261222_c2677462e0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b7763dc01f": {
+      "primary_event_id": "evt_20261222_4ade39a514",
+      "event_ids": [
+        "evt_20261222_4ade39a514"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1fb59e284e": {
+      "primary_event_id": "evt_20261222_103981f53a",
+      "event_ids": [
+        "evt_20261222_103981f53a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e1378a9705": {
+      "primary_event_id": "evt_20261222_9f6f262acc",
+      "event_ids": [
+        "evt_20261222_9f6f262acc"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_22f0223c6e": {
+      "primary_event_id": "evt_20261222_763c0b901f",
+      "event_ids": [
+        "evt_20261222_763c0b901f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_43047eda6d": {
+      "primary_event_id": "evt_20261222_951d4a5245",
+      "event_ids": [
+        "evt_20261222_951d4a5245"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_20bba90401": {
+      "primary_event_id": "evt_20261222_a55aead394",
+      "event_ids": [
+        "evt_20261222_a55aead394"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_86929e89d9": {
+      "primary_event_id": "evt_20261222_e3116cf884",
+      "event_ids": [
+        "evt_20261222_e3116cf884"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b202390054": {
+      "primary_event_id": "evt_20261222_12b28cbf99",
+      "event_ids": [
+        "evt_20261222_12b28cbf99"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e9247a9b8c": {
+      "primary_event_id": "evt_20261222_870616ee96",
+      "event_ids": [
+        "evt_20261222_870616ee96"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_90921ebbb5": {
+      "primary_event_id": "evt_20261222_511a0216b3",
+      "event_ids": [
+        "evt_20261222_511a0216b3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f42329f094": {
+      "primary_event_id": "evt_20261222_3142b75598",
+      "event_ids": [
+        "evt_20261222_3142b75598"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_40bcb7d655": {
+      "primary_event_id": "evt_20261222_8813f1dec5",
+      "event_ids": [
+        "evt_20261222_8813f1dec5"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e08b5110d0": {
+      "primary_event_id": "evt_20261222_755e6ad885",
+      "event_ids": [
+        "evt_20261222_755e6ad885"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_7ace8c5777": {
+      "primary_event_id": "evt_20261222_33e5e8707b",
+      "event_ids": [
+        "evt_20261222_33e5e8707b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_25627971f7": {
+      "primary_event_id": "evt_20261222_84b79d0b0c",
+      "event_ids": [
+        "evt_20261222_84b79d0b0c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e66bb2fdb1": {
+      "primary_event_id": "evt_20261222_360b4b843d",
+      "event_ids": [
+        "evt_20261222_360b4b843d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a9b18bb8ca": {
+      "primary_event_id": "evt_20261222_2ddddfe3a9",
+      "event_ids": [
+        "evt_20261222_2ddddfe3a9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6fe844b10d": {
+      "primary_event_id": "evt_20261222_c91ab734af",
+      "event_ids": [
+        "evt_20261222_c91ab734af"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e18505f73c": {
+      "primary_event_id": "evt_20261222_aaacdb9989",
+      "event_ids": [
+        "evt_20261222_aaacdb9989"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a8f80c78be": {
+      "primary_event_id": "evt_20261222_dc767de455",
+      "event_ids": [
+        "evt_20261222_dc767de455"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9aa7b44ad7": {
+      "primary_event_id": "evt_20261222_bb584e154c",
+      "event_ids": [
+        "evt_20261222_bb584e154c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7f8f0416e2": {
+      "primary_event_id": "evt_20261222_2b698430c3",
+      "event_ids": [
+        "evt_20261222_2b698430c3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0b3a1a4654": {
+      "primary_event_id": "evt_20261222_5ae1147e4a",
+      "event_ids": [
+        "evt_20261222_5ae1147e4a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_af6c83ad19": {
+      "primary_event_id": "evt_20261222_7ed91e2dc2",
+      "event_ids": [
+        "evt_20261222_7ed91e2dc2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cf7714016a": {
+      "primary_event_id": "evt_20261222_88d8b21ff3",
+      "event_ids": [
+        "evt_20261222_88d8b21ff3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_32e1cd09ac": {
+      "primary_event_id": "evt_20261222_92169d8990",
+      "event_ids": [
+        "evt_20261222_92169d8990"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_16a11b177b": {
+      "primary_event_id": "evt_20261222_3ccc1eabc2",
+      "event_ids": [
+        "evt_20261222_3ccc1eabc2"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_2160f78365": {
+      "primary_event_id": "evt_20261222_bf027f7f04",
+      "event_ids": [
+        "evt_20261222_bf027f7f04"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3bcc23b309": {
+      "primary_event_id": "evt_20261222_4136f1a01e",
+      "event_ids": [
+        "evt_20261222_4136f1a01e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d1dd4dea28": {
+      "primary_event_id": "evt_20261222_66f222080d",
+      "event_ids": [
+        "evt_20261222_66f222080d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_fec8b1db9d": {
+      "primary_event_id": "evt_20261222_7f59c52861",
+      "event_ids": [
+        "evt_20261222_7f59c52861"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5a12591417": {
+      "primary_event_id": "evt_20261222_ef231b6d7c",
+      "event_ids": [
+        "evt_20261222_ef231b6d7c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6498ba055a": {
+      "primary_event_id": "evt_20261222_a382ebf341",
+      "event_ids": [
+        "evt_20261222_a382ebf341"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9e0ce64d92": {
+      "primary_event_id": "evt_20261222_511fa588d2",
+      "event_ids": [
+        "evt_20261222_511fa588d2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0ee5d09647": {
+      "primary_event_id": "evt_20261222_ef30fbeb19",
+      "event_ids": [
+        "evt_20261222_ef30fbeb19"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_984ab724dd": {
+      "primary_event_id": "evt_20261222_5d81f63a41",
+      "event_ids": [
+        "evt_20261222_5d81f63a41"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_349d963cc0": {
+      "primary_event_id": "evt_20261222_53298569ed",
+      "event_ids": [
+        "evt_20261222_53298569ed"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_98bb45de2c": {
+      "primary_event_id": "evt_20261222_15876e15ba",
+      "event_ids": [
+        "evt_20261222_15876e15ba"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_74b29ffbbe": {
+      "primary_event_id": "evt_20261222_0105fcae1b",
+      "event_ids": [
+        "evt_20261222_0105fcae1b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0c0152733d": {
+      "primary_event_id": "evt_20261222_f8794d51c8",
+      "event_ids": [
+        "evt_20261222_f8794d51c8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_91cbd98fa4": {
+      "primary_event_id": "evt_20261222_5006a7cc84",
+      "event_ids": [
+        "evt_20261222_5006a7cc84"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5bb0b7fd84": {
+      "primary_event_id": "evt_20261222_dee7e87d65",
+      "event_ids": [
+        "evt_20261222_dee7e87d65"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2d6d99568d": {
+      "primary_event_id": "evt_20261222_057d671e4d",
+      "event_ids": [
+        "evt_20261222_057d671e4d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d7f5a744cc": {
+      "primary_event_id": "evt_20261222_4dfe909cf3",
+      "event_ids": [
+        "evt_20261222_4dfe909cf3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d9d9169170": {
+      "primary_event_id": "evt_20261222_c1646142e1",
+      "event_ids": [
+        "evt_20261222_c1646142e1"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6b2da46c57": {
+      "primary_event_id": "evt_20261222_d5b2259c13",
+      "event_ids": [
+        "evt_20261222_d5b2259c13"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_97ce245dc1": {
+      "primary_event_id": "evt_20261222_5bf3150ec0",
+      "event_ids": [
+        "evt_20261222_5bf3150ec0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c728a4fa8a": {
+      "primary_event_id": "evt_20261222_5df4bdbf31",
+      "event_ids": [
+        "evt_20261222_5df4bdbf31"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d883ed3bed": {
+      "primary_event_id": "evt_20261222_b125a5d71f",
+      "event_ids": [
+        "evt_20261222_b125a5d71f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a791c15406": {
+      "primary_event_id": "evt_20261222_f6bb89d00b",
+      "event_ids": [
+        "evt_20261222_f6bb89d00b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_eefc3683e1": {
+      "primary_event_id": "evt_20261222_ea9753290a",
+      "event_ids": [
+        "evt_20261222_ea9753290a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a9151a1e73": {
+      "primary_event_id": "evt_20261222_26d59a81cf",
+      "event_ids": [
+        "evt_20261222_26d59a81cf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9c275c0f7e": {
+      "primary_event_id": "evt_20261222_2972d534ae",
+      "event_ids": [
+        "evt_20261222_2972d534ae"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2df0e0ebdc": {
+      "primary_event_id": "evt_20261222_ef01682c2d",
+      "event_ids": [
+        "evt_20261222_ef01682c2d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9dd9a184c9": {
+      "primary_event_id": "evt_20261222_4857e55913",
+      "event_ids": [
+        "evt_20261222_4857e55913"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8c7214ecf1": {
+      "primary_event_id": "evt_20261222_dd5520618b",
+      "event_ids": [
+        "evt_20261222_dd5520618b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6e2abfd47f": {
+      "primary_event_id": "evt_20261222_312e15b97a",
+      "event_ids": [
+        "evt_20261222_312e15b97a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2a730a5b5d": {
+      "primary_event_id": "evt_20261222_b3718972d7",
+      "event_ids": [
+        "evt_20261222_b3718972d7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9985b10074": {
+      "primary_event_id": "evt_20261222_e9fa749a97",
+      "event_ids": [
+        "evt_20261222_e9fa749a97"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f48087a37b": {
+      "primary_event_id": "evt_20261222_a64728488d",
+      "event_ids": [
+        "evt_20261222_a64728488d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5837efa417": {
+      "primary_event_id": "evt_20261222_6ed9f71e9f",
+      "event_ids": [
+        "evt_20261222_6ed9f71e9f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7cea99d80c": {
+      "primary_event_id": "evt_20261222_6f073284e9",
+      "event_ids": [
+        "evt_20261222_6f073284e9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0e77832150": {
+      "primary_event_id": "evt_20261222_3f23a4d0d9",
+      "event_ids": [
+        "evt_20261222_3f23a4d0d9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_eb72654664": {
+      "primary_event_id": "evt_20261222_cd37aef9c7",
+      "event_ids": [
+        "evt_20261222_cd37aef9c7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a2fce0ec11": {
+      "primary_event_id": "evt_20261222_b3ce5dfabf",
+      "event_ids": [
+        "evt_20261222_b3ce5dfabf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d70faca9d1": {
+      "primary_event_id": "evt_20261222_28b1116ea5",
+      "event_ids": [
+        "evt_20261222_28b1116ea5"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ecf6065081": {
+      "primary_event_id": "evt_20261222_ce45f45fe8",
+      "event_ids": [
+        "evt_20261222_ce45f45fe8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6b60a53ef6": {
+      "primary_event_id": "evt_20261222_26c0a9eee7",
+      "event_ids": [
+        "evt_20261222_26c0a9eee7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c33958b3c6": {
+      "primary_event_id": "evt_20261222_b5b4440ced",
+      "event_ids": [
+        "evt_20261222_b5b4440ced"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0a95ebbd01": {
+      "primary_event_id": "evt_20261222_70e4313ca9",
+      "event_ids": [
+        "evt_20261222_70e4313ca9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9fadb78666": {
+      "primary_event_id": "evt_20261222_6c1e20a4c2",
+      "event_ids": [
+        "evt_20261222_6c1e20a4c2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d4ce72b587": {
+      "primary_event_id": "evt_20261222_ecb12ff976",
+      "event_ids": [
+        "evt_20261222_ecb12ff976"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_fd4def7107": {
+      "primary_event_id": "evt_20261222_49116fb7ea",
+      "event_ids": [
+        "evt_20261222_49116fb7ea"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_05752a9b80": {
+      "primary_event_id": "evt_20261222_680e5e950d",
+      "event_ids": [
+        "evt_20261222_680e5e950d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6048477358": {
+      "primary_event_id": "evt_20261222_21e388a9b9",
+      "event_ids": [
+        "evt_20261222_21e388a9b9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d8dcacc37f": {
+      "primary_event_id": "evt_20261222_e43d1857a2",
+      "event_ids": [
+        "evt_20261222_e43d1857a2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9fc2f6a1a8": {
+      "primary_event_id": "evt_20261222_e2a58f51ed",
+      "event_ids": [
+        "evt_20261222_e2a58f51ed"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_bda165dacc": {
+      "primary_event_id": "evt_20261222_39b8c4ac25",
+      "event_ids": [
+        "evt_20261222_39b8c4ac25"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a80777c894": {
+      "primary_event_id": "evt_20261222_6258c42e6a",
+      "event_ids": [
+        "evt_20261222_6258c42e6a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1380eecd60": {
+      "primary_event_id": "evt_20261222_8fde79d79c",
+      "event_ids": [
+        "evt_20261222_8fde79d79c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_78c5a525ef": {
+      "primary_event_id": "evt_20261222_0ae85d3391",
+      "event_ids": [
+        "evt_20261222_0ae85d3391"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_093578f095": {
+      "primary_event_id": "evt_20261222_d231e54a6d",
+      "event_ids": [
+        "evt_20261222_d231e54a6d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4f1f2e1c0e": {
+      "primary_event_id": "evt_20261222_8f278949e6",
+      "event_ids": [
+        "evt_20261222_8f278949e6"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b99b1e0ba9": {
+      "primary_event_id": "evt_20261222_79caed299e",
+      "event_ids": [
+        "evt_20261222_79caed299e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d477da1eaa": {
+      "primary_event_id": "evt_20261222_7a18b29a50",
+      "event_ids": [
+        "evt_20261222_7a18b29a50"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cf7a229469": {
+      "primary_event_id": "evt_20261222_9acc408212",
+      "event_ids": [
+        "evt_20261222_9acc408212"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e51b1f8641": {
+      "primary_event_id": "evt_20261222_cfff3bc1f0",
+      "event_ids": [
+        "evt_20261222_cfff3bc1f0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_467a61ea2b": {
+      "primary_event_id": "evt_20261222_d3af438286",
+      "event_ids": [
+        "evt_20261222_d3af438286"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d78544674f": {
+      "primary_event_id": "evt_20261222_8148663a32",
+      "event_ids": [
+        "evt_20261222_8148663a32"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e4d5de6b9b": {
+      "primary_event_id": "evt_20261222_f027782cc7",
+      "event_ids": [
+        "evt_20261222_f027782cc7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5e411b7857": {
+      "primary_event_id": "evt_20261222_cb27c3f771",
+      "event_ids": [
+        "evt_20261222_cb27c3f771"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_dc43d2f899": {
+      "primary_event_id": "evt_20261222_64ffd13479",
+      "event_ids": [
+        "evt_20261222_64ffd13479"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e6e87fe8a9": {
+      "primary_event_id": "evt_20261222_6fea5c152a",
+      "event_ids": [
+        "evt_20261222_6fea5c152a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6dba5eb981": {
+      "primary_event_id": "evt_20261222_d8218ecc83",
+      "event_ids": [
+        "evt_20261222_d8218ecc83"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9dbc120a4a": {
+      "primary_event_id": "evt_20261222_9b2c307631",
+      "event_ids": [
+        "evt_20261222_9b2c307631"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8fcce404e6": {
+      "primary_event_id": "evt_20261222_4ce49ce1e0",
+      "event_ids": [
+        "evt_20261222_4ce49ce1e0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1ea50864c1": {
+      "primary_event_id": "evt_20261222_0979ea3bac",
+      "event_ids": [
+        "evt_20261222_0979ea3bac"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3dd28d3840": {
+      "primary_event_id": "evt_20261222_b908bbb2cb",
+      "event_ids": [
+        "evt_20261222_b908bbb2cb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7d46c687f4": {
+      "primary_event_id": "evt_20261222_58a859cb3c",
+      "event_ids": [
+        "evt_20261222_58a859cb3c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8453d3b90b": {
+      "primary_event_id": "evt_20261222_48b48e81ba",
+      "event_ids": [
+        "evt_20261222_48b48e81ba"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2740ec3f7f": {
+      "primary_event_id": "evt_20261222_88be6d100e",
+      "event_ids": [
+        "evt_20261222_88be6d100e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c4ee69dbc3": {
+      "primary_event_id": "evt_20261222_0c1ca4798a",
+      "event_ids": [
+        "evt_20261222_0c1ca4798a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a42b1f43b2": {
+      "primary_event_id": "evt_20261222_9af466b84b",
+      "event_ids": [
+        "evt_20261222_9af466b84b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_5257a6e9b2": {
+      "primary_event_id": "evt_20261222_42c4b3c688",
+      "event_ids": [
+        "evt_20261222_42c4b3c688"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7429163d84": {
+      "primary_event_id": "evt_20261222_2942b3c8c8",
+      "event_ids": [
+        "evt_20261222_2942b3c8c8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_78c678bcbd": {
+      "primary_event_id": "evt_20261222_ab4cdd1f34",
+      "event_ids": [
+        "evt_20261222_ab4cdd1f34"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f5a32bd409": {
+      "primary_event_id": "evt_20261222_983e55eaad",
+      "event_ids": [
+        "evt_20261222_983e55eaad"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_42f4235645": {
+      "primary_event_id": "evt_20261222_e293f3926d",
+      "event_ids": [
+        "evt_20261222_e293f3926d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7892e8db31": {
+      "primary_event_id": "evt_20261222_2b9ae5a0a3",
+      "event_ids": [
+        "evt_20261222_2b9ae5a0a3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cfa7b0785f": {
+      "primary_event_id": "evt_20261222_57637b1ad6",
+      "event_ids": [
+        "evt_20261222_57637b1ad6"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9a8b0d3378": {
+      "primary_event_id": "evt_20261222_3988902082",
+      "event_ids": [
+        "evt_20261222_3988902082"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1db8ff138a": {
+      "primary_event_id": "evt_20261222_9ad1a30ef0",
+      "event_ids": [
+        "evt_20261222_9ad1a30ef0"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8658fe2b4c": {
+      "primary_event_id": "evt_20261222_7d338d5c1f",
+      "event_ids": [
+        "evt_20261222_7d338d5c1f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_00e8ab8a2a": {
+      "primary_event_id": "evt_20261222_d9de386e90",
+      "event_ids": [
+        "evt_20261222_d9de386e90"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_16304ee8e9": {
+      "primary_event_id": "evt_20261222_280c8a67af",
+      "event_ids": [
+        "evt_20261222_280c8a67af"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1df34fb327": {
+      "primary_event_id": "evt_20261222_13e524ad1f",
+      "event_ids": [
+        "evt_20261222_13e524ad1f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9626dafc3c": {
+      "primary_event_id": "evt_20261222_74b879dc64",
+      "event_ids": [
+        "evt_20261222_74b879dc64"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_189ba74687": {
+      "primary_event_id": "evt_20261222_52ca2bdf93",
+      "event_ids": [
+        "evt_20261222_52ca2bdf93"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f99adf3a58": {
+      "primary_event_id": "evt_20261222_2063b202d3",
+      "event_ids": [
+        "evt_20261222_2063b202d3"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9ccade54da": {
+      "primary_event_id": "evt_20261222_d9aa743a05",
+      "event_ids": [
+        "evt_20261222_d9aa743a05"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9aac679ccc": {
+      "primary_event_id": "evt_20261222_fcaa461f71",
+      "event_ids": [
+        "evt_20261222_fcaa461f71"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2984a79640": {
+      "primary_event_id": "evt_20261222_0590926ada",
+      "event_ids": [
+        "evt_20261222_0590926ada"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c151b68445": {
+      "primary_event_id": "evt_20261222_7e6661f579",
+      "event_ids": [
+        "evt_20261222_7e6661f579"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7bbb7fbef6": {
+      "primary_event_id": "evt_20261222_90975b7d69",
+      "event_ids": [
+        "evt_20261222_90975b7d69"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_131a893d4d": {
+      "primary_event_id": "evt_20261222_014b17ed0c",
+      "event_ids": [
+        "evt_20261222_014b17ed0c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7a72d8d3c5": {
+      "primary_event_id": "evt_20261222_92e75e99e4",
+      "event_ids": [
+        "evt_20261222_92e75e99e4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f27a791740": {
+      "primary_event_id": "evt_20261222_5bd9463e95",
+      "event_ids": [
+        "evt_20261222_5bd9463e95"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9a57a175e9": {
+      "primary_event_id": "evt_20261222_8bc65f9152",
+      "event_ids": [
+        "evt_20261222_8bc65f9152"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cfb3aeac06": {
+      "primary_event_id": "evt_20261222_d99b551701",
+      "event_ids": [
+        "evt_20261222_d99b551701"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ba20282155": {
+      "primary_event_id": "evt_20261222_553b304efb",
+      "event_ids": [
+        "evt_20261222_553b304efb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b03f235fd9": {
+      "primary_event_id": "evt_20261222_88dacb3230",
+      "event_ids": [
+        "evt_20261222_88dacb3230"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_853c52679a": {
+      "primary_event_id": "evt_20261222_c1dff9c100",
+      "event_ids": [
+        "evt_20261222_c1dff9c100"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_53403ab464": {
+      "primary_event_id": "evt_20261222_d0bddd7607",
+      "event_ids": [
+        "evt_20261222_d0bddd7607"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_942b5f4b5f": {
+      "primary_event_id": "evt_20261222_8182029b64",
+      "event_ids": [
+        "evt_20261222_8182029b64"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2041dbefc3": {
+      "primary_event_id": "evt_20261222_5da58e4819",
+      "event_ids": [
+        "evt_20261222_5da58e4819"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_7ea39cc851": {
+      "primary_event_id": "evt_20261222_a5bd85f0e8",
+      "event_ids": [
+        "evt_20261222_a5bd85f0e8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c98b94941e": {
+      "primary_event_id": "evt_20261222_cdd3fea835",
+      "event_ids": [
+        "evt_20261222_cdd3fea835"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_765f479bd6": {
+      "primary_event_id": "evt_20261222_b1693a2d30",
+      "event_ids": [
+        "evt_20261222_b1693a2d30"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_78e364ee3e": {
+      "primary_event_id": "evt_20261222_1bec7b4f26",
+      "event_ids": [
+        "evt_20261222_1bec7b4f26"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_359e93e3da": {
+      "primary_event_id": "evt_20261222_add5e561ee",
+      "event_ids": [
+        "evt_20261222_add5e561ee"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_be5a8a219e": {
+      "primary_event_id": "evt_20261222_fe1698c1cf",
+      "event_ids": [
+        "evt_20261222_fe1698c1cf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6f5ea93002": {
+      "primary_event_id": "evt_20261222_45ecca9ff4",
+      "event_ids": [
+        "evt_20261222_45ecca9ff4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c8e72e0291": {
+      "primary_event_id": "evt_20261222_ac4fe71d57",
+      "event_ids": [
+        "evt_20261222_ac4fe71d57"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_79ae205d8e": {
+      "primary_event_id": "evt_20261222_a03a7e59e2",
+      "event_ids": [
+        "evt_20261222_a03a7e59e2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ed26fa4ea1": {
+      "primary_event_id": "evt_20261222_eb40998591",
+      "event_ids": [
+        "evt_20261222_eb40998591"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_bea9c6b4c8": {
+      "primary_event_id": "evt_20261222_114b328ac4",
+      "event_ids": [
+        "evt_20261222_114b328ac4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_39e0d84c62": {
+      "primary_event_id": "evt_20261222_99206fc45d",
+      "event_ids": [
+        "evt_20261222_99206fc45d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_2d4cba5da8": {
+      "primary_event_id": "evt_20261222_35629f8368",
+      "event_ids": [
+        "evt_20261222_35629f8368"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b7fecc25c3": {
+      "primary_event_id": "evt_20261222_0afa264cef",
+      "event_ids": [
+        "evt_20261222_0afa264cef"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_d16e5803a9": {
+      "primary_event_id": "evt_20261222_080cd8cede",
+      "event_ids": [
+        "evt_20261222_080cd8cede"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ae447acfe1": {
+      "primary_event_id": "evt_20261222_5d84c2f51a",
+      "event_ids": [
+        "evt_20261222_5d84c2f51a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_be9e880f8d": {
+      "primary_event_id": "evt_20261222_911795798a",
+      "event_ids": [
+        "evt_20261222_911795798a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0e1b93cb9d": {
+      "primary_event_id": "evt_20261222_0531b95c55",
+      "event_ids": [
+        "evt_20261222_0531b95c55"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_26b53abc13": {
+      "primary_event_id": "evt_20261222_8f503ed9cb",
+      "event_ids": [
+        "evt_20261222_8f503ed9cb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_243437921d": {
+      "primary_event_id": "evt_20261222_b027f2bb61",
+      "event_ids": [
+        "evt_20261222_b027f2bb61"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_34473be16e": {
+      "primary_event_id": "evt_20261222_f23773ee4e",
+      "event_ids": [
+        "evt_20261222_f23773ee4e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8a3c24c96a": {
+      "primary_event_id": "evt_20261222_d882a491bb",
+      "event_ids": [
+        "evt_20261222_d882a491bb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_12e0f64d9c": {
+      "primary_event_id": "evt_20261222_167ce8221c",
+      "event_ids": [
+        "evt_20261222_167ce8221c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e80f77cfb1": {
+      "primary_event_id": "evt_20261222_de2a01d6fb",
+      "event_ids": [
+        "evt_20261222_de2a01d6fb"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a46de87582": {
+      "primary_event_id": "evt_20261222_fb55a6bfdf",
+      "event_ids": [
+        "evt_20261222_fb55a6bfdf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_116d85a33e": {
+      "primary_event_id": "evt_20261222_9e1fc113d5",
+      "event_ids": [
+        "evt_20261222_9e1fc113d5"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_100b2774fc": {
+      "primary_event_id": "evt_20261222_e3512951e2",
+      "event_ids": [
+        "evt_20261222_e3512951e2"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_267a418f37": {
+      "primary_event_id": "evt_20261222_2b3490b97d",
+      "event_ids": [
+        "evt_20261222_2b3490b97d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ed573da558": {
+      "primary_event_id": "evt_20261222_1f854ab833",
+      "event_ids": [
+        "evt_20261222_1f854ab833"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_589826ba75": {
+      "primary_event_id": "evt_20261222_bbc4c16bd4",
+      "event_ids": [
+        "evt_20261222_bbc4c16bd4"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_de6a01e7dc": {
+      "primary_event_id": "evt_20261222_1a1c111953",
+      "event_ids": [
+        "evt_20261222_1a1c111953"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b56cf17fea": {
+      "primary_event_id": "evt_20261222_94aa93584a",
+      "event_ids": [
+        "evt_20261222_94aa93584a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e77e4c46e8": {
+      "primary_event_id": "evt_20261222_d129ae0a0d",
+      "event_ids": [
+        "evt_20261222_d129ae0a0d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3cafe9cb48": {
+      "primary_event_id": "evt_20261222_0932ddb1c7",
+      "event_ids": [
+        "evt_20261222_0932ddb1c7"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_272ee649bd": {
+      "primary_event_id": "evt_20261222_7c8c89ee9b",
+      "event_ids": [
+        "evt_20261222_7c8c89ee9b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_f718689eca": {
+      "primary_event_id": "evt_20261222_2939d8744b",
+      "event_ids": [
+        "evt_20261222_2939d8744b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8f29cd5581": {
+      "primary_event_id": "evt_20261222_897b75a18f",
+      "event_ids": [
+        "evt_20261222_897b75a18f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8860a0b85f": {
+      "primary_event_id": "evt_20261222_553eb4e6b9",
+      "event_ids": [
+        "evt_20261222_553eb4e6b9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_114a8982cf": {
+      "primary_event_id": "evt_20261222_0c58240d94",
+      "event_ids": [
+        "evt_20261222_0c58240d94"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_cd1ec118da": {
+      "primary_event_id": "evt_20261222_9aa3ab4ef8",
+      "event_ids": [
+        "evt_20261222_9aa3ab4ef8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_131705a7c7": {
+      "primary_event_id": "evt_20261222_d19b3f4c41",
+      "event_ids": [
+        "evt_20261222_d19b3f4c41"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_ee2f165489": {
+      "primary_event_id": "evt_20261222_9878adb26c",
+      "event_ids": [
+        "evt_20261222_9878adb26c"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3a5346f38e": {
+      "primary_event_id": "evt_20261222_a37ed336bf",
+      "event_ids": [
+        "evt_20261222_a37ed336bf"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4c79cc567f": {
+      "primary_event_id": "evt_20261222_cfa9e02d8b",
+      "event_ids": [
+        "evt_20261222_cfa9e02d8b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_88fbb365c0": {
+      "primary_event_id": "evt_20261222_d501796a65",
+      "event_ids": [
+        "evt_20261222_d501796a65"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_46b50db5ed": {
+      "primary_event_id": "evt_20261222_44d72ee88d",
+      "event_ids": [
+        "evt_20261222_44d72ee88d"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b4cd6da466": {
+      "primary_event_id": "evt_20261222_fab940d809",
+      "event_ids": [
+        "evt_20261222_fab940d809"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_0e47a51feb": {
+      "primary_event_id": "evt_20261222_95067b8884",
+      "event_ids": [
+        "evt_20261222_95067b8884"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_29e1ec31ec": {
+      "primary_event_id": "evt_20261222_90cb1973af",
+      "event_ids": [
+        "evt_20261222_90cb1973af"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_9597be36d2": {
+      "primary_event_id": "evt_20261222_28e1ec43d8",
+      "event_ids": [
+        "evt_20261222_28e1ec43d8"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_c19db2547e": {
+      "primary_event_id": "evt_20261222_3ad484d468",
+      "event_ids": [
+        "evt_20261222_3ad484d468"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4d1d73b879": {
+      "primary_event_id": "evt_20261222_2613483d5f",
+      "event_ids": [
+        "evt_20261222_2613483d5f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_46102755b9": {
+      "primary_event_id": "evt_20261222_c6ced16ef5",
+      "event_ids": [
+        "evt_20261222_c6ced16ef5"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_ada104ddef": {
+      "primary_event_id": "evt_20261222_28d9b68ad9",
+      "event_ids": [
+        "evt_20261222_28d9b68ad9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a705e922d8": {
+      "primary_event_id": "evt_20261222_335da8de6b",
+      "event_ids": [
+        "evt_20261222_335da8de6b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_175ac8a95a": {
+      "primary_event_id": "evt_20261222_6dc0c42a79",
+      "event_ids": [
+        "evt_20261222_6dc0c42a79"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_60008f4145": {
+      "primary_event_id": "evt_20261222_d54b8f261f",
+      "event_ids": [
+        "evt_20261222_d54b8f261f"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_e6ab71f807": {
+      "primary_event_id": "evt_20261222_947cdd1710",
+      "event_ids": [
+        "evt_20261222_947cdd1710"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_93cf79a64d": {
+      "primary_event_id": "evt_20261222_ca06bd01f9",
+      "event_ids": [
+        "evt_20261222_ca06bd01f9"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_b7a94be23d": {
+      "primary_event_id": "evt_20261222_50dec80a3a",
+      "event_ids": [
+        "evt_20261222_50dec80a3a"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_1826c0a24b": {
+      "primary_event_id": "evt_20261222_e5542b8ab1",
+      "event_ids": [
+        "evt_20261222_e5542b8ab1"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_4b6190454e": {
+      "primary_event_id": "evt_20261222_34952bdbe5",
+      "event_ids": [
+        "evt_20261222_34952bdbe5"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_2a073e92f5": {
+      "primary_event_id": "evt_20261222_179b303c5e",
+      "event_ids": [
+        "evt_20261222_179b303c5e"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_8c0ac5d683": {
+      "primary_event_id": "evt_20261222_a5ce5d538b",
+      "event_ids": [
+        "evt_20261222_a5ce5d538b"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_74a6674a4a": {
+      "primary_event_id": "evt_20261222_c3bf314bad",
+      "event_ids": [
+        "evt_20261222_c3bf314bad"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_a2bbdb4426": {
+      "primary_event_id": "evt_20261222_9bf7f89034",
+      "event_ids": [
+        "evt_20261222_9bf7f89034"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_6777510200": {
+      "primary_event_id": "evt_20261222_f9c665d464",
+      "event_ids": [
+        "evt_20261222_f9c665d464"
+      ],
+      "source_ids": [
+        "src_arxiv_cs_ai"
+      ]
+    },
+    "clu_3a49f53be2": {
+      "primary_event_id": "evt_20261222_0cb54621bd",
+      "event_ids": [
+        "evt_20261222_0cb54621bd"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_cfe00afd5b": {
+      "primary_event_id": "evt_20261222_4c890e3969",
+      "event_ids": [
+        "evt_20261222_4c890e3969"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_5fc407850a": {
+      "primary_event_id": "evt_20261222_5435dae121",
+      "event_ids": [
+        "evt_20261222_5435dae121"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_26e35ede10": {
+      "primary_event_id": "evt_20261222_3e566fc6b2",
+      "event_ids": [
+        "evt_20261222_3e566fc6b2"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_8464e10fa0": {
+      "primary_event_id": "evt_20261222_16cb5344bc",
+      "event_ids": [
+        "evt_20261222_16cb5344bc"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a5009bbae6": {
+      "primary_event_id": "evt_20261222_56fb572174",
+      "event_ids": [
+        "evt_20261222_56fb572174"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_f51971fd7f": {
+      "primary_event_id": "evt_20261222_6dc86aa676",
+      "event_ids": [
+        "evt_20261222_6dc86aa676"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_dc5a6649f9": {
+      "primary_event_id": "evt_20261222_310ef6ccb5",
+      "event_ids": [
+        "evt_20261222_310ef6ccb5"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_b02aba4892": {
+      "primary_event_id": "evt_20261222_3b7264686e",
+      "event_ids": [
+        "evt_20261222_3b7264686e"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_ad982a5eea": {
+      "primary_event_id": "evt_20261222_efb48432bf",
+      "event_ids": [
+        "evt_20261222_efb48432bf"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_cb4f8cd7c5": {
+      "primary_event_id": "evt_20261222_9cf87f3082",
+      "event_ids": [
+        "evt_20261222_9cf87f3082"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_d2574d2138": {
+      "primary_event_id": "evt_20261222_58c22aff6b",
+      "event_ids": [
+        "evt_20261222_58c22aff6b"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_62802421b4": {
+      "primary_event_id": "evt_20261222_e02003beb7",
+      "event_ids": [
+        "evt_20261222_e02003beb7"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_bdfb359e8a": {
+      "primary_event_id": "evt_20261222_9a7bf52679",
+      "event_ids": [
+        "evt_20261222_9a7bf52679"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_90de5bcd7c": {
+      "primary_event_id": "evt_20261222_ea21fccaa6",
+      "event_ids": [
+        "evt_20261222_ea21fccaa6"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a4bf94d4a2": {
+      "primary_event_id": "evt_20261222_eb8ab35b87",
+      "event_ids": [
+        "evt_20261222_eb8ab35b87"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_f61ee274bb": {
+      "primary_event_id": "evt_20261222_c533ecd2bb",
+      "event_ids": [
+        "evt_20261222_c533ecd2bb"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_425bfe8b4c": {
+      "primary_event_id": "evt_20261222_077b389a61",
+      "event_ids": [
+        "evt_20261222_077b389a61"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_01087ded33": {
+      "primary_event_id": "evt_20261222_938dead0db",
+      "event_ids": [
+        "evt_20261222_938dead0db"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_3da64a5011": {
+      "primary_event_id": "evt_20261222_cfe95bdcb1",
+      "event_ids": [
+        "evt_20261222_cfe95bdcb1"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_d8a3a10331": {
+      "primary_event_id": "evt_20261222_9cbb1f2558",
+      "event_ids": [
+        "evt_20261222_9cbb1f2558"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_88661951b5": {
+      "primary_event_id": "evt_20261222_ea8a82691a",
+      "event_ids": [
+        "evt_20261222_ea8a82691a"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_cf8b6c4271": {
+      "primary_event_id": "evt_20261222_799bdc863a",
+      "event_ids": [
+        "evt_20261222_799bdc863a"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_0ff2333a95": {
+      "primary_event_id": "evt_20261222_bd7d7154c0",
+      "event_ids": [
+        "evt_20261222_bd7d7154c0"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_d88f7a147b": {
+      "primary_event_id": "evt_20261222_923b03e75a",
+      "event_ids": [
+        "evt_20261222_923b03e75a"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_35bca443ba": {
+      "primary_event_id": "evt_20261222_9769349f5d",
+      "event_ids": [
+        "evt_20261222_9769349f5d"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_6d685340e3": {
+      "primary_event_id": "evt_20261222_9e71314fbd",
+      "event_ids": [
+        "evt_20261222_9e71314fbd"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_041cbe7d26": {
+      "primary_event_id": "evt_20261222_21d9186136",
+      "event_ids": [
+        "evt_20261222_21d9186136"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_e648e1e1bc": {
+      "primary_event_id": "evt_20261222_88a6e729d9",
+      "event_ids": [
+        "evt_20261222_88a6e729d9"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_2ad6c3c4ea": {
+      "primary_event_id": "evt_20261222_7a83b53991",
+      "event_ids": [
+        "evt_20261222_7a83b53991"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_b0936387f7": {
+      "primary_event_id": "evt_20261222_f8869ebd21",
+      "event_ids": [
+        "evt_20261222_f8869ebd21"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_4331861b61": {
+      "primary_event_id": "evt_20261222_a113146c6d",
+      "event_ids": [
+        "evt_20261222_a113146c6d"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_da27bf7434": {
+      "primary_event_id": "evt_20261222_84643c1344",
+      "event_ids": [
+        "evt_20261222_84643c1344"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_63d7fcf4fe": {
+      "primary_event_id": "evt_20261222_3a21a3c2aa",
+      "event_ids": [
+        "evt_20261222_3a21a3c2aa"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
+      ]
+    },
+    "clu_efe6e07d58": {
+      "primary_event_id": "evt_20261222_0f295cac7c",
+      "event_ids": [
+        "evt_20261222_0f295cac7c"
+      ],
+      "source_ids": [
+        "src_us_presidential_actions"
+      ]
+    },
+    "clu_c0001f3f86": {
+      "primary_event_id": "evt_20261222_2b550aac25",
+      "event_ids": [
+        "evt_20261222_2b550aac25"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_39b214c501": {
+      "primary_event_id": "evt_20261222_f6c27dd54b",
+      "event_ids": [
+        "evt_20261222_f6c27dd54b"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_18e688a896": {
+      "primary_event_id": "evt_20261222_dd1098af62",
+      "event_ids": [
+        "evt_20261222_dd1098af62"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a3896dab44": {
+      "primary_event_id": "evt_20261222_bdf9454bd6",
+      "event_ids": [
+        "evt_20261222_bdf9454bd6"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_4d6dbe36fa": {
+      "primary_event_id": "evt_20261222_29a443eeeb",
+      "event_ids": [
+        "evt_20261222_29a443eeeb"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_5dcc046a47": {
+      "primary_event_id": "evt_20261222_5bb11e6ae6",
+      "event_ids": [
+        "evt_20261222_5bb11e6ae6"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a340f3a8c0": {
+      "primary_event_id": "evt_20261222_b050ae6390",
+      "event_ids": [
+        "evt_20261222_b050ae6390"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_0fa155bc6d": {
+      "primary_event_id": "evt_20261222_91052fc800",
+      "event_ids": [
+        "evt_20261222_91052fc800"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_1b8e4f8a1d": {
+      "primary_event_id": "evt_20261222_5eeb0e83cb",
+      "event_ids": [
+        "evt_20261222_5eeb0e83cb"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_f64b72d2ee": {
+      "primary_event_id": "evt_20261222_50c1af38fc",
+      "event_ids": [
+        "evt_20261222_50c1af38fc"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_7c0a408304": {
+      "primary_event_id": "evt_20261222_c1e02fb338",
+      "event_ids": [
+        "evt_20261222_c1e02fb338"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_ff9b5c5d3f": {
+      "primary_event_id": "evt_20261222_0029a327cc",
+      "event_ids": [
+        "evt_20261222_0029a327cc"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_4c424c09e8": {
+      "primary_event_id": "evt_20261222_0d2d6675f6",
+      "event_ids": [
+        "evt_20261222_0d2d6675f6"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_01fffa8834": {
+      "primary_event_id": "evt_20261222_cdcd0f7c85",
+      "event_ids": [
+        "evt_20261222_cdcd0f7c85"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_5729ad54cd": {
+      "primary_event_id": "evt_20261222_9b51c12e4f",
+      "event_ids": [
+        "evt_20261222_9b51c12e4f"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a023c2314d": {
+      "primary_event_id": "evt_20261222_72b10a31be",
+      "event_ids": [
+        "evt_20261222_72b10a31be"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_48572f6113": {
+      "primary_event_id": "evt_20261222_8734c4faad",
+      "event_ids": [
+        "evt_20261222_8734c4faad"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_d0218c0f0d": {
+      "primary_event_id": "evt_20261222_6ca89e13ee",
+      "event_ids": [
+        "evt_20261222_6ca89e13ee"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_2f79cdb9d2": {
+      "primary_event_id": "evt_20261222_205b00b0c4",
+      "event_ids": [
+        "evt_20261222_205b00b0c4"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_297e5e2de8": {
+      "primary_event_id": "evt_20261222_6e30a7ee8e",
+      "event_ids": [
+        "evt_20261222_6e30a7ee8e"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_5ba0585ea5": {
+      "primary_event_id": "evt_20261222_bb375f3633",
+      "event_ids": [
+        "evt_20261222_bb375f3633"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_84644472d6": {
+      "primary_event_id": "evt_20261222_4c4cb72771",
+      "event_ids": [
+        "evt_20261222_4c4cb72771"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_a8041e32d6": {
+      "primary_event_id": "evt_20261222_1ba5c06302",
+      "event_ids": [
+        "evt_20261222_1ba5c06302"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_4bc2163587": {
+      "primary_event_id": "evt_20261222_a5161328b7",
+      "event_ids": [
+        "evt_20261222_a5161328b7"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_c60cdb4f6b": {
+      "primary_event_id": "evt_20261222_0c833b8959",
+      "event_ids": [
+        "evt_20261222_0c833b8959"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_f96b0ffa6f": {
+      "primary_event_id": "evt_20261222_5a2ea83ef3",
+      "event_ids": [
+        "evt_20261222_5a2ea83ef3"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_ae61ee2dcc": {
+      "primary_event_id": "evt_20261222_cd0acace5f",
+      "event_ids": [
+        "evt_20261222_cd0acace5f"
+      ],
+      "source_ids": [
+        "src_arxiv_materials"
+      ]
+    },
+    "clu_d85334c98a": {
+      "primary_event_id": "evt_20261222_f853e3e11c",
+      "event_ids": [
+        "evt_20261222_f853e3e11c"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_4b7046f58d": {
+      "primary_event_id": "evt_20261222_9d3873863f",
+      "event_ids": [
+        "evt_20261222_9d3873863f"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_799a18b82e": {
+      "primary_event_id": "evt_20261222_5f1c1e6adf",
+      "event_ids": [
+        "evt_20261222_5f1c1e6adf"
+      ],
+      "source_ids": [
+        "src_us_defense_contracts"
+      ]
+    },
+    "clu_00790c4263": {
+      "primary_event_id": "evt_20261222_7b5787f2bd",
+      "event_ids": [
+        "evt_20261222_7b5787f2bd"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_60333ffe00": {
+      "primary_event_id": "evt_20261222_e3e4e19b1b",
+      "event_ids": [
+        "evt_20261222_e3e4e19b1b"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_89c88f078e": {
+      "primary_event_id": "evt_20261222_b90862154f",
+      "event_ids": [
+        "evt_20261222_b90862154f"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_9868252743": {
+      "primary_event_id": "evt_20261222_b83577dba8",
+      "event_ids": [
+        "evt_20261222_b83577dba8"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_4202f0dfdc": {
+      "primary_event_id": "evt_20261222_97fd62882b",
+      "event_ids": [
+        "evt_20261222_97fd62882b"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_6b582105e9": {
+      "primary_event_id": "evt_20261222_815a0ebad2",
+      "event_ids": [
+        "evt_20261222_815a0ebad2"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_06909c7569": {
+      "primary_event_id": "evt_20261222_6a9e6435ca",
+      "event_ids": [
+        "evt_20261222_6a9e6435ca"
+      ],
+      "source_ids": [
+        "src_nasa_news"
+      ]
+    },
+    "clu_72ad058a6c": {
+      "primary_event_id": "evt_20261222_549d3551ad",
+      "event_ids": [
+        "evt_20261222_549d3551ad"
+      ],
+      "source_ids": [
+        "src_nasa_news"
       ]
     }
   }
