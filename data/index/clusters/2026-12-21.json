@@ -442,7 +442,11 @@
     "https://nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape": "clu_4202f0dfdc",
     "https://nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers": "clu_6b582105e9",
     "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy": "clu_06909c7569",
-    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior": "clu_72ad058a6c"
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior": "clu_72ad058a6c",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2898": "clu_939c0c3f90",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2891": "clu_93643ed5aa",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2905": "clu_485429810d",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2886": "clu_8fb55846f6"
   },
   "by_hash": {
     "5224a65f3157507af2419dd9e8289fd6e5a445136d9625de126e75a09686af38": "clu_92b0522bbf",
@@ -887,7 +891,11 @@
     "97fd62882bcaca6d7f7c2341d7a761adb3c0b1d3a5974b06d0c61418c2c14dda": "clu_4202f0dfdc",
     "815a0ebad28dfde0e76d743f5f9a6821051ffb7606a5dadb9d4dbd9b5f9c5d2b": "clu_6b582105e9",
     "6a9e6435cafe4995ed552f8b936961073c87b979404de9d5dc44284bcb255846": "clu_06909c7569",
-    "549d3551ad797212850cad012a1ca890bea4d35f6e6c99003026e82127323548": "clu_72ad058a6c"
+    "549d3551ad797212850cad012a1ca890bea4d35f6e6c99003026e82127323548": "clu_72ad058a6c",
+    "1978bb14296923e05655d17eee1c370ad5eda7c6dc3f3596299d477c858bd7df": "clu_939c0c3f90",
+    "2c86a7347e8c4c7ce07ab57396e3c43261d0920b7c7428b15326363faae8ee56": "clu_93643ed5aa",
+    "af41cee8fdd7ce84498f91b0c3ce7a50a16fa38d161b36284bf8cf4c2adafd26": "clu_485429810d",
+    "bc254ba3907b6ba801ed3d759510cbdae59f84b3e658afdd11bc005a7d91c79c": "clu_8fb55846f6"
   },
   "by_key": {
     "office of the federal register::certain wireless communication devices and components thereof; notice of a commission determination to review in part a final initial determination finding no violation; commission final determination finding no violation of section 337; termination of the investigation::2026-12-21": "clu_92b0522bbf",
@@ -1332,7 +1340,11 @@
     "nasa::nasa odyssey’s final images of mars show cratered landscape::2026-12-21": "clu_4202f0dfdc",
     "nasa::nasa ‘moon joy’ exhibit shares artemis ii with orlando travelers::2026-12-21": "clu_6b582105e9",
     "nasa::apod: 2026 december 21 – ngc 1365: the great barred spiral galaxy::2026-12-21": "clu_06909c7569",
-    "nasa::nasa’s hubble data helps crack egg-shaped dwarf planet’s interior::2026-12-21": "clu_72ad058a6c"
+    "nasa::nasa’s hubble data helps crack egg-shaped dwarf planet’s interior::2026-12-21": "clu_72ad058a6c",
+    "european commission::commission disburses nearly €10 billion to ukraine under the €90 billion ukraine support loan*::2026-12-21": "clu_939c0c3f90",
+    "european commission::commission approves czech state aid for construction and operation of two new nuclear units in dukovany::2026-12-21": "clu_93643ed5aa",
+    "european commission::commission disburses more than €29 billion to belgium, cyprus, ireland, lithuania, malta, portugal, spain and slovenia under nextgenerationeu::2026-12-21": "clu_485429810d",
+    "european commission::commission partially registers a european citizens' initiative on the extension of the scope of the european disability card::2026-12-21": "clu_8fb55846f6"
   },
   "clusters": {
     "clu_92b0522bbf": {
@@ -5320,6 +5332,42 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_939c0c3f90": {
+      "primary_event_id": "evt_20261223_1978bb1429",
+      "event_ids": [
+        "evt_20261223_1978bb1429"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_93643ed5aa": {
+      "primary_event_id": "evt_20261223_2c86a7347e",
+      "event_ids": [
+        "evt_20261223_2c86a7347e"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_485429810d": {
+      "primary_event_id": "evt_20261223_af41cee8fd",
+      "event_ids": [
+        "evt_20261223_af41cee8fd"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
+      ]
+    },
+    "clu_8fb55846f6": {
+      "primary_event_id": "evt_20261223_bc254ba390",
+      "event_ids": [
+        "evt_20261223_bc254ba390"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

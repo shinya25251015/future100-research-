@@ -1,0 +1,118 @@
+{
+  "by_url": {
+    "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television": "clu_72315c1b3a",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=2%E5%B9%B4": "clu_e18d98c33d",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=5%E5%B9%B4": "clu_d48888c10c",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=10%E5%B9%B4": "clu_23a5bc56a4",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=20%E5%B9%B4": "clu_08bb9e757d",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=3%E3%81%8B%E6%9C%88": "clu_7bc7802a0c",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-22&tenor=30%E5%B9%B4": "clu_51cbe5b520",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-21&series=debt_held_public_amt": "clu_c640d08120",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-21&series=tot_pub_debt_out_amt": "clu_391759597b"
+  },
+  "by_hash": {
+    "6fcfa1889184f583005dcdc76d663afe0ce715849f08d41c7c8874b79d8b6f1a": "clu_72315c1b3a",
+    "c228bed090d0cb9378fc2cc3d0ad2d49abbea2842c2d2190bd0229362b912f9c": "clu_e18d98c33d",
+    "e294da82ec61fc786c66d8cf1ab7f4bcc7f12212dc9a3799a8cb67502a33553e": "clu_d48888c10c",
+    "1836758363231e60b96a6eabe18455c79257f6e3a88b755db8b512bc171f9aca": "clu_23a5bc56a4",
+    "80dda603dfc14e3887ef8ba84c27cd9d42141ad7543e4e16d04279899a1bb53a": "clu_08bb9e757d",
+    "51f0f05cab3f30189386fec1e86ae48c485798dfe8c404721fff43cdd07808b0": "clu_7bc7802a0c",
+    "043e4dbd6f1185c6ee06b4b6e077e22f15c4b4474c2d402c81454894f04bf78a": "clu_51cbe5b520",
+    "81a812c3a59761b9d85009eb0dae10eb4ad53a0e38faf5d6de2f7a25f2059bbd": "clu_c640d08120",
+    "14b3b66c777de7daf3cd9829e8f974d78bd2dd32e5513477b249e898a0a5f48d": "clu_391759597b"
+  },
+  "by_key": {
+    "samsung electronics::[infographic] from smart tv to ai screens: samsung opens a new chapter for television::2026-12-23": "clu_72315c1b3a",
+    "u.s. department of the treasury::米国債利回り 2年 2026-12-22: 4.85 %::2026-12-23": "clu_e18d98c33d",
+    "u.s. department of the treasury::米国債利回り 5年 2026-12-22: 4.86 %::2026-12-23": "clu_d48888c10c",
+    "u.s. department of the treasury::米国債利回り 10年 2026-12-22: 5.02 %::2026-12-23": "clu_23a5bc56a4",
+    "u.s. department of the treasury::米国債利回り 20年 2026-12-22: 5.44 %::2026-12-23": "clu_08bb9e757d",
+    "u.s. department of the treasury::米国債利回り 3か月 2026-12-22: 4.45 %::2026-12-23": "clu_7bc7802a0c",
+    "u.s. department of the treasury::米国債利回り 30年 2026-12-22: 5.41 %::2026-12-23": "clu_51cbe5b520",
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-21: 33,078,249,092,256.75 usd::2026-12-23": "clu_c640d08120",
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-21: 40,866,811,799,353.391 usd::2026-12-23": "clu_391759597b"
+  },
+  "clusters": {
+    "clu_72315c1b3a": {
+      "primary_event_id": "evt_20261223_6fcfa18891",
+      "event_ids": [
+        "evt_20261223_6fcfa18891"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
+      ]
+    },
+    "clu_e18d98c33d": {
+      "primary_event_id": "evt_20261223_c228bed090",
+      "event_ids": [
+        "evt_20261223_c228bed090"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_d48888c10c": {
+      "primary_event_id": "evt_20261223_e294da82ec",
+      "event_ids": [
+        "evt_20261223_e294da82ec"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_23a5bc56a4": {
+      "primary_event_id": "evt_20261223_1836758363",
+      "event_ids": [
+        "evt_20261223_1836758363"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_08bb9e757d": {
+      "primary_event_id": "evt_20261223_80dda603df",
+      "event_ids": [
+        "evt_20261223_80dda603df"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_7bc7802a0c": {
+      "primary_event_id": "evt_20261223_51f0f05cab",
+      "event_ids": [
+        "evt_20261223_51f0f05cab"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_51cbe5b520": {
+      "primary_event_id": "evt_20261223_043e4dbd6f",
+      "event_ids": [
+        "evt_20261223_043e4dbd6f"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_c640d08120": {
+      "primary_event_id": "evt_20261223_81a812c3a5",
+      "event_ids": [
+        "evt_20261223_81a812c3a5"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    },
+    "clu_391759597b": {
+      "primary_event_id": "evt_20261223_14b3b66c77",
+      "event_ids": [
+        "evt_20261223_14b3b66c77"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    }
+  }
+}
