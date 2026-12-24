@@ -873,7 +873,8 @@
     "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia": "clu_6f5d6c156c",
     "https://nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage": "clu_9d3bceda50",
     "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-09": "clu_fbd6a7ec3b",
-    "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-05": "clu_2861d3ee15"
+    "https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem?keys=TOTAL%2FGWH%2FEU27_2020&period=2026-05": "clu_2861d3ee15",
+    "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2911": "clu_a13d5380b9"
   },
   "by_hash": {
     "c57a87f9628185e16b2cd6f0da6c4c53b6bd3a34a26ae5b3617b03aafb4cc5ec": "clu_81ccc21850",
@@ -1749,7 +1750,8 @@
     "1906b92ecbb546ff2f18807a370c7380910d52b4b83d6ba05286d84cb32669b8": "clu_6f5d6c156c",
     "d2a2e974d869e1a108e1a4075b8d26d7ba7d88801ff8805402502d6c594c4e09": "clu_9d3bceda50",
     "304d7e6e9d70c3ad3011a1ed1ae0af11493ad28afe093295c286738609cb168f": "clu_fbd6a7ec3b",
-    "551d3cc51b5a72ab7671c664a065af56e3e5f0053a543a3452eb7847f242b9e1": "clu_2861d3ee15"
+    "551d3cc51b5a72ab7671c664a065af56e3e5f0053a543a3452eb7847f242b9e1": "clu_2861d3ee15",
+    "b7e8fd33baba77b455c3a3da8d88e7a5437808f378910a4828f025c45378ee05": "clu_a13d5380b9"
   },
   "by_key": {
     "日本銀行::営業毎旬報告(12月20日現在)::2026-12-22": "clu_81ccc21850",
@@ -2625,7 +2627,8 @@
     "nasa::apod: 2026 december 22 – stars dance and sing with gaia::2026-12-22": "clu_6f5d6c156c",
     "nasa::nasa sets artemis iii short stack rollout, tanking test coverage::2026-12-22": "clu_9d3bceda50",
     "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-09: 211,208.024 gwh::2026-12-22": "clu_fbd6a7ec3b",
-    "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-05: 210,584.431 gwh::2026-12-22": "clu_2861d3ee15"
+    "european commission (eurostat)::net electricity generation by type of fuel - monthly data(total, european union - 27 countries (from 2020)) 2026-05: 210,584.431 gwh::2026-12-22": "clu_2861d3ee15",
+    "european commission::commission reports on partner countries' compliance with visa-free travel requirements::2026-12-22": "clu_a13d5380b9"
   },
   "clusters": {
     "clu_81ccc21850": {
@@ -10492,6 +10495,15 @@
       ],
       "source_ids": [
         "src_eurostat_industry_energy"
+      ]
+    },
+    "clu_a13d5380b9": {
+      "primary_event_id": "evt_20261224_b7e8fd33ba",
+      "event_ids": [
+        "evt_20261224_b7e8fd33ba"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

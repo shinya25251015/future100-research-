@@ -1,0 +1,130 @@
+{
+  "by_url": {
+    "http://boj.or.jp/about/press/koen_2026/ko261224b.htm": "clu_a9434d2068",
+    "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries": "clu_c9d8adbbfa",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=20%E5%B9%B4": "clu_9bc3c04dd3",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=2%E5%B9%B4": "clu_70d57f20bb",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=3%E3%81%8B%E6%9C%88": "clu_927925d17b",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=5%E5%B9%B4": "clu_5d81d0ae8c",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=30%E5%B9%B4": "clu_24730a954d",
+    "https://home.treasury.gov/resource-center/data-chart-center/interest-rates?data=daily_treasury_yield_curve&period=2026-12-23&tenor=10%E5%B9%B4": "clu_6deab382e9",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-22&series=debt_held_public_amt": "clu_5630ab9864",
+    "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny?period=2026-12-22&series=tot_pub_debt_out_amt": "clu_fce0aedd3b"
+  },
+  "by_hash": {
+    "052f574d5be1fdc1d7c6aa6536c5575eb9aae717e723e1908a5de03cb81798f8": "clu_a9434d2068",
+    "ce718460ddad5fa3265f48469536316c17a0a5c64369f1fd37621336abe249d0": "clu_c9d8adbbfa",
+    "d92ad1768fb03e0e265fb3b460c89747f257b63c8bd5d4908c7880ac30f36822": "clu_9bc3c04dd3",
+    "259c3105be07025bbc395ea6d7e86d6ec325d626e7815446a1910d7d6d1ed51a": "clu_70d57f20bb",
+    "2551d6f0018bbd15b7d06006152a8ee12b32d7641947e62b28af74a32f60c51e": "clu_927925d17b",
+    "5413afb24b454798f75b7f1c4183e616669b890ccd3c9071c8cc9fdfc5da5b1d": "clu_5d81d0ae8c",
+    "02122f8f99c253e24caf0c3825d5a167fae2baad116e1c7b24bf4c2aac54c864": "clu_24730a954d",
+    "c5f4949f01d2869c9ea51f7d9048f38122e24bf10430b0e1b688046f5ab5e7b3": "clu_6deab382e9",
+    "b7d299a28c4485ee129a30d26219ba784b8dda6d60f02b0039cb4170224d964d": "clu_5630ab9864",
+    "59badc881b9d086062e408cff262f6e6a7bb8b9bf9457bdba8b6d0c22bfc89df": "clu_fce0aedd3b"
+  },
+  "by_key": {
+    "日本銀行::【挨拶】神山理事「踊り場から階段へ」(第12回中央銀行デジタル通貨に関する連絡協議会)::2026-12-24": "clu_a9434d2068",
+    "samsung electronics::samsung tv plus brings ‘the nutcracker’ and ‘nanta’ to 30 countries::2026-12-24": "clu_c9d8adbbfa",
+    "u.s. department of the treasury::米国債利回り 20年 2026-12-23: 5.45 %::2026-12-24": "clu_9bc3c04dd3",
+    "u.s. department of the treasury::米国債利回り 2年 2026-12-23: 4.86 %::2026-12-24": "clu_70d57f20bb",
+    "u.s. department of the treasury::米国債利回り 3か月 2026-12-23: 4.46 %::2026-12-24": "clu_927925d17b",
+    "u.s. department of the treasury::米国債利回り 5年 2026-12-23: 4.87 %::2026-12-24": "clu_5d81d0ae8c",
+    "u.s. department of the treasury::米国債利回り 30年 2026-12-23: 5.42 %::2026-12-24": "clu_24730a954d",
+    "u.s. department of the treasury::米国債利回り 10年 2026-12-23: 5.03 %::2026-12-24": "clu_6deab382e9",
+    "u.s. department of the treasury (fiscal service)::米国 民間保有債務残高 2026-12-22: 33,058,462,227,029.141 usd::2026-12-24": "clu_5630ab9864",
+    "u.s. department of the treasury (fiscal service)::米国 公的債務残高 2026-12-22: 40,865,066,749,677.992 usd::2026-12-24": "clu_fce0aedd3b"
+  },
+  "clusters": {
+    "clu_a9434d2068": {
+      "primary_event_id": "evt_20261224_052f574d5b",
+      "event_ids": [
+        "evt_20261224_052f574d5b"
+      ],
+      "source_ids": [
+        "src_jp_boj"
+      ]
+    },
+    "clu_c9d8adbbfa": {
+      "primary_event_id": "evt_20261224_ce718460dd",
+      "event_ids": [
+        "evt_20261224_ce718460dd"
+      ],
+      "source_ids": [
+        "src_samsung_newsroom"
+      ]
+    },
+    "clu_9bc3c04dd3": {
+      "primary_event_id": "evt_20261224_d92ad1768f",
+      "event_ids": [
+        "evt_20261224_d92ad1768f"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_70d57f20bb": {
+      "primary_event_id": "evt_20261224_259c3105be",
+      "event_ids": [
+        "evt_20261224_259c3105be"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_927925d17b": {
+      "primary_event_id": "evt_20261224_2551d6f001",
+      "event_ids": [
+        "evt_20261224_2551d6f001"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_5d81d0ae8c": {
+      "primary_event_id": "evt_20261224_5413afb24b",
+      "event_ids": [
+        "evt_20261224_5413afb24b"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_24730a954d": {
+      "primary_event_id": "evt_20261224_02122f8f99",
+      "event_ids": [
+        "evt_20261224_02122f8f99"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_6deab382e9": {
+      "primary_event_id": "evt_20261224_c5f4949f01",
+      "event_ids": [
+        "evt_20261224_c5f4949f01"
+      ],
+      "source_ids": [
+        "src_us_treasury_yield_curve"
+      ]
+    },
+    "clu_5630ab9864": {
+      "primary_event_id": "evt_20261224_b7d299a28c",
+      "event_ids": [
+        "evt_20261224_b7d299a28c"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    },
+    "clu_fce0aedd3b": {
+      "primary_event_id": "evt_20261224_59badc881b",
+      "event_ids": [
+        "evt_20261224_59badc881b"
+      ],
+      "source_ids": [
+        "src_us_treasury_debt"
+      ]
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "window_id": "sig_semiconductor_20261224",
+  "as_of": "2026-12-24T01:44:09Z",
+  "window": {
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "baseline_start": "2026-11-20",
+    "baseline_end": "2026-12-17"
+  },
+  "topic": {
+    "label": "半導体",
+    "keywords": [
+      "semiconductor",
+      "foundry",
+      "wafer",
+      "lithography",
+      "euv",
+      "hbm",
+      "chip fab",
+      "半導体",
+      "前工程",
+      "後工程",
+      "露光装置"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_semiconductor"
+  },
+  "counts": [
+    {
+      "signal_type": "new_standard",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261222_a113146c6d"
+      ]
+    },
+    {
+      "signal_type": "paper",
+      "count": 22,
+      "baseline_count": 22.5,
+      "event_ids": [
+        "evt_20261219_e43bfbd3d4",
+        "evt_20261219_ec7e98fed3",
+        "evt_20261219_0d295bf3f5",
+        "evt_20261219_6817eeec12",
+        "evt_20261219_b22b0e9535",
+        "evt_20261219_a7cea16e2a",
+        "evt_20261222_6dc86aa676",
+        "evt_20261222_eb8ab35b87",
+        "evt_20261223_5e1b5d0fc9",
+        "evt_20261223_72485ffccc",
+        "evt_20261223_9e8bf7397f",
+        "evt_20261223_3feb64fa46",
+        "evt_20261223_a9ee635fc8",
+        "evt_20261223_a06c763cf3",
+        "evt_20261224_1b9625677a",
+        "evt_20261224_ff4b5a36ea",
+        "evt_20261224_d3db052834",
+        "evt_20261224_63c01ad455",
+        "evt_20261224_6d674d6867",
+        "evt_20261224_470f7003ff",
+        "evt_20261224_3082451e61",
+        "evt_20261224_f81d1f8428"
+      ],
+      "delta_ratio": -0.022
+    },
+    {
+      "signal_type": "patent",
+      "count": 1,
+      "baseline_count": 0.0,
+      "event_ids": [
+        "evt_20261222_a113146c6d"
+      ]
+    }
+  ],
+  "coverage": {
+    "baseline_covered": false,
+    "sources": [],
+    "note": "baseline 期間より後に観測を開始したソースが含まれる。増加はこのソースの取り込み開始に由来する可能性があり、シグナルとして扱わない。"
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 0,
+    "distinct_sources": 0,
+    "distinct_regions": 0,
+    "score": 0.0,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "観測期間が baseline に届いていないため判定を保留する（増加が実体か取り込み開始かを区別できない）。"
+  },
+  "schema_version": "1.0"
+}
