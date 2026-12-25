@@ -520,7 +520,8 @@
     "https://nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl": "clu_8e3e7195dc",
     "https://nasa.gov/image-article/christmas-in-low-earth-orbit": "clu_33336fecaa",
     "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars": "clu_6d22c80a6a",
-    "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7": "clu_b1562ff4ff"
+    "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7": "clu_b1562ff4ff",
+    "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925": "clu_5da958d45b"
   },
   "by_hash": {
     "6fcfa1889184f583005dcdc76d663afe0ce715849f08d41c7c8874b79d8b6f1a": "clu_72315c1b3a",
@@ -1043,7 +1044,8 @@
     "1e80458d1e86215e9a6f53b0b95ac7b744e85845e95e79591413f00dd12d248b": "clu_8e3e7195dc",
     "b2654dd2a575e3ea0078e0f4ab944780d15e310076d2a2c37c905015fc219586": "clu_33336fecaa",
     "8bb3f6a81867e4dbddde34121284ad19a5603b718ad599ac3eb09b73afedea48": "clu_6d22c80a6a",
-    "749cd03b27642299c0e61803fd91d39c644ca09fe0633c60882fd20cbeb92432": "clu_b1562ff4ff"
+    "749cd03b27642299c0e61803fd91d39c644ca09fe0633c60882fd20cbeb92432": "clu_b1562ff4ff",
+    "fc240d1b667f8509a53c31d355d5fc9ad19d824b34c6897f4e31be4b1bd223e5": "clu_5da958d45b"
   },
   "by_key": {
     "samsung electronics::[infographic] from smart tv to ai screens: samsung opens a new chapter for television::2026-12-23": "clu_72315c1b3a",
@@ -1566,7 +1568,8 @@
     "nasa::nasa’s moonfall lunar drones taking shape at jpl::2026-12-23": "clu_8e3e7195dc",
     "nasa::christmas in low earth orbit::2026-12-23": "clu_33336fecaa",
     "nasa::curiosity blog, sols 5111-5124: rover-joyed this holiday season on mars::2026-12-23": "clu_6d22c80a6a",
-    "nasa::apod: 2026 december 23 – the missing corpse in snr g156.2+5.7::2026-12-23": "clu_b1562ff4ff"
+    "nasa::apod: 2026 december 23 – the missing corpse in snr g156.2+5.7::2026-12-23": "clu_b1562ff4ff",
+    "european commission::statement by the president of the european commission, the president of the european council, the president of france, the chancellor of germany, the president of the council of ministers of italy, and the prime ministers of poland and the united kingdom::2026-12-23": "clu_5da958d45b"
   },
   "clusters": {
     "clu_72315c1b3a": {
@@ -6256,6 +6259,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_5da958d45b": {
+      "primary_event_id": "evt_20261225_fc240d1b66",
+      "event_ids": [
+        "evt_20261225_fc240d1b66"
+      ],
+      "source_ids": [
+        "src_eu_commission_press"
       ]
     }
   }

@@ -1,0 +1,86 @@
+{
+  "window_id": "sig_space_20261225",
+  "as_of": "2026-12-25T01:37:33Z",
+  "window": {
+    "start": "2026-12-19",
+    "end": "2026-12-25",
+    "baseline_start": "2026-11-21",
+    "baseline_end": "2026-12-18"
+  },
+  "topic": {
+    "label": "宇宙",
+    "keywords": [
+      "spacecraft",
+      "satellite",
+      "launch vehicle",
+      "space agency",
+      "space station",
+      "orbital launch",
+      "宇宙開発",
+      "人工衛星",
+      "打ち上げ"
+    ],
+    "is_new_concept": false,
+    "sector_id": "sec_space"
+  },
+  "counts": [
+    {
+      "signal_type": "paper",
+      "count": 9,
+      "baseline_count": 8.75,
+      "event_ids": [
+        "evt_20261222_3ae90ffb4b",
+        "evt_20261223_4782c3b661",
+        "evt_20261223_ccf027b831",
+        "evt_20261223_ab7648ee31",
+        "evt_20261224_782366dc02",
+        "evt_20261224_b0d4bad5eb",
+        "evt_20261224_c2ffaa4d99",
+        "evt_20261225_0113d256bd",
+        "evt_20261225_7f6d544415"
+      ],
+      "delta_ratio": 0.029
+    },
+    {
+      "signal_type": "patent",
+      "count": 0,
+      "baseline_count": 0.25,
+      "event_ids": [],
+      "delta_ratio": -1.0
+    },
+    {
+      "signal_type": "procurement",
+      "count": 0,
+      "baseline_count": 0.25,
+      "event_ids": [],
+      "delta_ratio": -1.0
+    }
+  ],
+  "coverage": {
+    "baseline_covered": true,
+    "sources": [
+      {
+        "source_id": "src_arxiv_cs_ai",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      },
+      {
+        "source_id": "src_arxiv_materials",
+        "observation_start": "2026-07-11T00:00:00Z",
+        "covers_baseline": true
+      }
+    ]
+  },
+  "co_occurrence": {
+    "distinct_signal_types": 1,
+    "distinct_sources": 2,
+    "distinct_regions": 1,
+    "score": 34.2,
+    "threshold_met": false
+  },
+  "promotion": {
+    "promoted": false,
+    "rationale": "同時増加のしきい値を満たさない。"
+  },
+  "schema_version": "1.0"
+}
