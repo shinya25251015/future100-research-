@@ -426,7 +426,8 @@
     "https://arxiv.org/abs/2612.39254": "clu_ed1d6f6412",
     "https://whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs": "clu_7ab4749b34",
     "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays": "clu_f1a31e22e6",
-    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere": "clu_19e68adf37"
+    "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere": "clu_19e68adf37",
+    "https://spectrum.ieee.org/ieee-150-years-telephone": "clu_0a29118033"
   },
   "by_hash": {
     "052f574d5be1fdc1d7c6aa6536c5575eb9aae717e723e1908a5de03cb81798f8": "clu_a9434d2068",
@@ -855,7 +856,8 @@
     "052e6269b4d50ebcc8e6617eaf1018d54452bf85039aad7b9bd99a0cd68369cb": "clu_ed1d6f6412",
     "39e6079c51df8830da8561fef50e2276ec6d1454d78dfb30d4da762e5eeef349": "clu_7ab4749b34",
     "24aee3704022ddd5786d82a10cc1f5a6a3fbf0cc59c894e0e2e6b75ce6f28086": "clu_f1a31e22e6",
-    "e35151081d75ea4108b43f2fe33b8ad5e13f85bb6231b01c5b72a1bee34a1271": "clu_19e68adf37"
+    "e35151081d75ea4108b43f2fe33b8ad5e13f85bb6231b01c5b72a1bee34a1271": "clu_19e68adf37",
+    "6a3b67e374dc0025f2449130eb3e0fd55171a17a5fec2aca33fd6cdc18846aab": "clu_0a29118033"
   },
   "by_key": {
     "日本銀行::【挨拶】神山理事「踊り場から階段へ」(第12回中央銀行デジタル通貨に関する連絡協議会)::2026-12-24": "clu_a9434d2068",
@@ -1284,7 +1286,8 @@
     "arxiv::mv-jepa: a world model for planning across observation conditions::2026-12-24": "clu_ed1d6f6412",
     "the white house::protecting american workers from the corporate offshoring of white-collar jobs::2026-12-24": "clu_7ab4749b34",
     "nasa::apod: 2026 december 24 – a christmas tree star cluster in x-rays::2026-12-24": "clu_f1a31e22e6",
-    "nasa::nasa’s hubble telescope spots host star stripping planet’s atmosphere::2026-12-24": "clu_19e68adf37"
+    "nasa::nasa’s hubble telescope spots host star stripping planet’s atmosphere::2026-12-24": "clu_19e68adf37",
+    "ieee::ieee commemorates 150 years of the telephone::2026-12-24": "clu_0a29118033"
   },
   "clusters": {
     "clu_a9434d2068": {
@@ -5128,6 +5131,15 @@
       ],
       "source_ids": [
         "src_nasa_news"
+      ]
+    },
+    "clu_0a29118033": {
+      "primary_event_id": "evt_20261226_6a3b67e374",
+      "event_ids": [
+        "evt_20261226_6a3b67e374"
+      ],
+      "source_ids": [
+        "src_ieee_spectrum"
       ]
     }
   }
